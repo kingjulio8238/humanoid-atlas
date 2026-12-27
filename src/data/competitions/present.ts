@@ -81,7 +81,14 @@ export function disciplineWinner(event: CompetitionEvent, disciplineId: string):
 }
 
 export function featuredWinner(event: CompetitionEvent): CompetitionResult | null {
+  if (event.disciplines.length === 0) return null;
   return disciplineWinner(event, featuredDiscipline(event).id);
+}
+
+/** True when the event has not finished and no results are recorded yet. */
+export function isUpcomingEvent(event: CompetitionEvent, today = new Date().toISOString().slice(0, 10)): boolean {
+  if (event.results.length > 0) return false;
+  return event.startDate > today || event.endDate >= today;
 }
 
 export function podiumFor(event: CompetitionEvent, disciplineId: string): CompetitionResult[] {

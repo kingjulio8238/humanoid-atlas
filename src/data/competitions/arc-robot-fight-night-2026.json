@@ -1,0 +1,33 @@
+{
+  "id": "arc-robot-fight-night-2026",
+  "name": "ARC Robot Fight Night, presented by NinjaTrader",
+  "seriesId": "arc-robot-fight",
+  "seriesName": "ARC Robot Fight Night",
+  "year": 2026,
+  "startDate": "2026-12-18",
+  "endDate": "2026-12-18",
+  "timezone": "America/New_York",
+  "location": {
+    "city": "New York",
+    "country": "US"
+  },
+  "organizers": [
+    "ARC",
+    "NinjaTrader"
+  ],
+  "sources": [
+    {
+      "label": "PR Newswire, 22 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/pro-fighters-pilot-humanoid-robots-in-front-of-a-full-house-at-arc-robot-fight-night-presented-by-ninjatrader-302973461.html"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "fight-night",
+      "name": "Piloted humanoid fight night",
+      "category": "combat"
+    }
+  ],
+  "results": [],
+  "notes": "Four combat athletes piloted humanoid robots with full-body motion capture. The published report does not name an overall winner."
+}

@@ -7965,6 +7965,12 @@ body:has(.se-page)::-webkit-scrollbar { display: none; }
   border-color: var(--border-hover);
 }
 
+.comp-badge--upcoming {
+  color: var(--text);
+  background: var(--bg-muted);
+  border-color: var(--border-hover);
+}
+
 .comp-hero__title {
   font-size: clamp(28px, 4vw, 42px);
   font-weight: 500;

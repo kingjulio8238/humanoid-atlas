@@ -17,6 +17,7 @@ import {
   extraSources,
   featuredDiscipline,
   featuredWinner,
+  isUpcomingEvent,
   matchesCategory,
   noteParagraphs,
   officialSite,
@@ -103,16 +104,25 @@ function RobotThumb({
 }
 
 function WinnerStrip({ event }: { event: CompetitionEvent }) {
-  const winner = featuredWinner(event);
+  const upcoming = isUpcomingEvent(event);
+  const winner = upcoming ? null : featuredWinner(event);
   const company = atlasRobot(winner?.robotId);
   return (
     <div className="comp-winner">
-      <RobotThumb result={winner} size="card" />
+      {upcoming ? (
+        <div className="comp-thumb comp-thumb--card comp-thumb--fallback" aria-hidden="true">
+          <span>UP</span>
+        </div>
+      ) : (
+        <RobotThumb result={winner} size="card" />
+      )}
       <div className="comp-winner__meta">
-        <span className="comp-winner__kicker">Winner</span>
-        <span className="comp-winner__robot">{winner ? winnerLabel(winner) : 'Winner not published'}</span>
+        <span className="comp-winner__kicker">{upcoming ? 'Upcoming' : 'Winner'}</span>
+        <span className="comp-winner__robot">
+          {upcoming ? 'Results after the event' : winner ? winnerLabel(winner) : 'Winner not published'}
+        </span>
         <span className="comp-winner__team">
-          {company?.name || teamLabel(winner) || 'Team not listed'}
+          {upcoming ? 'Scheduled' : company?.name || teamLabel(winner) || 'Team not listed'}
         </span>
       </div>
     </div>
@@ -248,14 +258,23 @@ function Matchup({ rows }: { rows: CompetitionResult[] }) {
 }
 
 function Podium({ event, disciplineId }: { event: CompetitionEvent; disciplineId: string }) {
+  const upcoming = isUpcomingEvent(event);
   const podium = podiumFor(event, disciplineId);
   const winner = disciplineWinner(event, disciplineId);
   const rows = podium.length > 0 ? podium : winner ? [winner] : [];
+  if (upcoming) {
+    return (
+      <section className="comp-podium">
+        <h2 className="comp-section-title">Upcoming</h2>
+        <p className="comp-note">This event has not finished. Results will appear here after they are published.</p>
+      </section>
+    );
+  }
   if (rows.length === 0) {
     return (
       <section className="comp-podium">
         <h2 className="comp-section-title">Winner spotlight</h2>
-        <p className="comp-note">No ranked winner is published for the featured track.</p>
+        <p className="comp-note">Winner not published.</p>
       </section>
     );
   }
@@ -335,6 +354,7 @@ function EventDetail({ event, disciplineId }: { event: CompetitionEvent; discipl
             <span key={id} className="comp-badge">{COMPETITION_CATEGORY_LABEL[id]}</span>
           ))}
           <span className="comp-badge comp-badge--sub">{copy.subDiscipline}</span>
+          {isUpcomingEvent(event) && <span className="comp-badge comp-badge--upcoming">Upcoming</span>}
         </div>
         <h1 className="comp-hero__title">{copy.title}</h1>
         {copy.originalTitle && copy.originalTitle !== copy.title && (
@@ -493,7 +513,9 @@ function DisciplineResults({
         <p key={index} className="comp-note">{line}</p>
       ))}
       {rows.length === 0 ? (
-        <p className="comp-note">No results recorded for this track.</p>
+        <p className="comp-note">
+          {isUpcomingEvent(event) ? 'Results will be added after the event.' : 'No results recorded for this track.'}
+        </p>
       ) : isMatchup(rows) ? (
         <Matchup rows={rows} />
       ) : (
@@ -616,6 +638,7 @@ function EventList() {
                     <span key={id} className="comp-badge">{COMPETITION_CATEGORY_LABEL[id]}</span>
                   ))}
                   <span className="comp-badge comp-badge--sub">{copy.subDiscipline}</span>
+                  {isUpcomingEvent(event) && <span className="comp-badge comp-badge--upcoming">Upcoming</span>}
                 </div>
                 <h2 className="comp-card__title">{copy.title}</h2>
                 {copy.originalTitle && copy.originalTitle !== copy.title && (

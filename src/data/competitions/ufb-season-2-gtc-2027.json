@@ -1,0 +1,34 @@
+{
+  "id": "ufb-season-2-gtc-2027",
+  "name": "Ultimate Bots Season 2: Nvidia GTC",
+  "seriesId": "ultimate-fighting-bots",
+  "seriesName": "Ultimate Fighting Bots (UFB)",
+  "edition": "Season 2, Nvidia GTC",
+  "year": 2027,
+  "startDate": "2027-03-15",
+  "endDate": "2027-03-17",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "city": "San Jose",
+    "country": "US"
+  },
+  "organizers": [
+    "Ultimate Fighting Bots (Ultimate Bots / UFB)"
+  ],
+  "url": "https://www.ultimatebots.com/schedule",
+  "sources": [
+    {
+      "label": "Ultimate Bots, official schedule, retrieved 27 Dec 2026",
+      "url": "https://www.ultimatebots.com/schedule"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "tournament",
+      "name": "Season 2 stop (piloted humanoids)",
+      "category": "combat"
+    }
+  ],
+  "results": [],
+  "notes": "Upcoming Season 2 stop. The official schedule says tickets are not yet available. No results yet."
+}

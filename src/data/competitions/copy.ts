@@ -248,6 +248,67 @@ const COPY: Record<string, CompetitionCopy> = {
     subDiscipline: 'Multi-event games',
     categories: ['race', 'fight', 'sports', 'tools'],
   },
+  'ufb-season-2-ieee-humanoids-2026': {
+    title: 'Ultimate Bots Season 2: IEEE Humanoids',
+    summary: 'UFB Season 2 stop in Santa Clara. The event is complete, and no winner has been published.',
+    subDiscipline: 'Piloted combat',
+    categories: ['fight'],
+  },
+  'maanshan-real-world-skills-2026': {
+    title: '2026 Humanoid Real-World Skills Challenge',
+    summary: 'Ma’anshan challenge with more than 100 teams across 13 real-world humanoid disciplines.',
+    subDiscipline: 'Real-world tasks',
+    categories: ['tools'],
+  },
+  'rcap-changsha-invitational-2026': {
+    title: 'RoboCup Asia-Pacific Changsha Invitational 2026',
+    summary: 'Changsha invitational covering humanoid football plus industrial and household tasks.',
+    subDiscipline: 'Humanoid soccer',
+    categories: ['sports', 'tools'],
+  },
+  'arc-robot-fight-night-2026': {
+    title: 'ARC Robot Fight Night 2026',
+    summary: 'New York fight night where combat athletes piloted humanoids with full-body motion capture.',
+    subDiscipline: 'Piloted combat',
+    categories: ['fight'],
+  },
+  'ufb-season-2-ces-2027': {
+    title: 'Ultimate Bots Season 2: CES Las Vegas 2027',
+    summary: 'Invite-only UFB Season 2 stop in Las Vegas, scheduled for January 2027.',
+    subDiscipline: 'Piloted combat',
+    categories: ['fight'],
+  },
+  'arc-ninjatrader-cup-final-2027': {
+    title: 'ARC NinjaTrader Cup Final 2027',
+    summary: 'New York final weekend for the ARC NinjaTrader Cup, with semi-finals and the final in January.',
+    subDiscipline: 'Piloted combat',
+    categories: ['fight'],
+  },
+  'ufb-season-2-big-game-2027': {
+    title: 'Ultimate Bots Season 2: Big Game Weekend',
+    summary: 'UFB Season 2 stop in Los Angeles in February 2027. Tickets are not yet on sale.',
+    subDiscipline: 'Piloted combat',
+    categories: ['fight'],
+  },
+  'ufb-season-2-gtc-2027': {
+    title: 'Ultimate Bots Season 2: Nvidia GTC',
+    summary: 'UFB Season 2 stop in San Jose in March 2027. Tickets are not yet on sale.',
+    subDiscipline: 'Piloted combat',
+    categories: ['fight'],
+  },
+  'beijing-humanoid-half-marathon-2027': {
+    title: 'Beijing Humanoid Robot Half Marathon 2027',
+    originalTitle: '北京亦庄半程马拉松暨人形机器人半程马拉松',
+    summary: '2027 Beijing humanoid half marathon, with registration open and new height and no-swap rules.',
+    subDiscipline: 'Half marathon',
+    categories: ['race'],
+  },
+  'robocup-2027': {
+    title: 'RoboCup 2027',
+    summary: 'RoboCup world championship in Nuremberg, including the humanoid soccer leagues.',
+    subDiscipline: 'Humanoid soccer',
+    categories: ['sports'],
+  },
 };
 
 function categoriesFromDisciplines(event: CompetitionEvent): CompetitionCategoryId[] {

@@ -1,0 +1,34 @@
+{
+  "id": "ufb-season-2-ces-2027",
+  "name": "Ultimate Bots Season 2: CES Las Vegas 2027",
+  "seriesId": "ultimate-fighting-bots",
+  "seriesName": "Ultimate Fighting Bots (UFB)",
+  "edition": "Season 2, CES",
+  "year": 2027,
+  "startDate": "2027-01-05",
+  "endDate": "2027-01-07",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "city": "Las Vegas",
+    "country": "US"
+  },
+  "organizers": [
+    "Ultimate Fighting Bots (Ultimate Bots / UFB)"
+  ],
+  "url": "https://www.ultimatebots.com/schedule",
+  "sources": [
+    {
+      "label": "Ultimate Bots, official schedule, retrieved 27 Dec 2026",
+      "url": "https://www.ultimatebots.com/schedule"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "tournament",
+      "name": "Season 2 stop (piloted humanoids)",
+      "category": "combat"
+    }
+  ],
+  "results": [],
+  "notes": "Upcoming invite-only Season 2 stop on the official UFB schedule. No results yet."
+}

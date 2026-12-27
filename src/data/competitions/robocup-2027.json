@@ -1,0 +1,33 @@
+{
+  "id": "robocup-2027",
+  "name": "RoboCup 2027",
+  "seriesId": "robocup",
+  "seriesName": "RoboCup",
+  "year": 2027,
+  "startDate": "2027-06-17",
+  "endDate": "2027-06-21",
+  "timezone": "Europe/Berlin",
+  "location": {
+    "city": "Nuremberg",
+    "country": "DE"
+  },
+  "organizers": [
+    "RoboCup Federation"
+  ],
+  "url": "https://2027.robocup.org/",
+  "sources": [
+    {
+      "label": "RoboCup 2027 official site, retrieved 27 Dec 2026",
+      "url": "https://2027.robocup.org/"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "humanoid-soccer",
+      "name": "Humanoid soccer",
+      "category": "football"
+    }
+  ],
+  "results": [],
+  "notes": "Upcoming. Dates follow the official RoboCup 2027 site, 17–21 June 2027. A German RoboCup page lists 15–21 June 2027; this entry uses the official event site."
+}

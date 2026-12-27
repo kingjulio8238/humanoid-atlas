@@ -1,0 +1,34 @@
+{
+  "id": "arc-ninjatrader-cup-final-2027",
+  "name": "ARC NinjaTrader Cup Final Weekend",
+  "seriesId": "arc-robot-fight",
+  "seriesName": "ARC Robot Fight Night",
+  "edition": "NinjaTrader Cup final",
+  "year": 2027,
+  "startDate": "2027-01-08",
+  "endDate": "2027-01-09",
+  "timezone": "America/New_York",
+  "location": {
+    "city": "New York",
+    "country": "US"
+  },
+  "organizers": [
+    "ARC",
+    "NinjaTrader"
+  ],
+  "sources": [
+    {
+      "label": "PR Newswire, 22 Dec 2026",
+      "url": "https://www.prnewswire.com/news-releases/pro-fighters-pilot-humanoid-robots-in-front-of-a-full-house-at-arc-robot-fight-night-presented-by-ninjatrader-302973461.html"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "final",
+      "name": "NinjaTrader Cup final weekend",
+      "category": "combat"
+    }
+  ],
+  "results": [],
+  "notes": "Upcoming. Semi-finals on 8 Jan 2027 and the final on 9 Jan 2027, with prize money of up to $10,000."
+}

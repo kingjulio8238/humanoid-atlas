@@ -1,5 +1,498 @@
 [
   {
+    "title": "UBTECH rolls out its 5,000th industrial humanoid",
+    "summary": "UBTECH says a Walker S3 left its Liuzhou plant on 26 December, marking the company’s 5,000th industrial humanoid.",
+    "url": "https://k.sina.cn/article_7517400647_1c0126e4705909h5qm.html",
+    "source": "Sina",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-27T08:00:00Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "robotIds": [
+      "ubtech"
+    ],
+    "oemIds": [
+      "ubtech"
+    ],
+    "id": "910e1ed8b9f2c132",
+    "via": "manual"
+  },
+  {
+    "title": "Axibo shows five humanoid prototypes and plans Junior shipments for January",
+    "summary": "Axibo showed five humanoid prototypes on a shared platform and said it plans to start shipping its Junior research robot in January 2027.",
+    "url": "https://robotics.world/news/axibo-five-humanoid-prototypes-junior-january-2027",
+    "source": "Robotics.world News",
+    "sourceCountry": "IT",
+    "publishedAt": "2026-12-26T12:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "id": "1ecb923f575b9d55",
+    "via": "manual"
+  },
+  {
+    "title": "EngineAI demonstrates autonomous escalator use with AWKN",
+    "summary": "EngineAI says its robots, using the AWKN model, can ride escalators up and down without a human operator.",
+    "url": "https://x.com/engineairobot/status/2136360171115049073",
+    "source": "EngineAI",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-25T16:00:00Z",
+    "category": "news",
+    "tags": [
+      "locomotion",
+      "ai-for-robots"
+    ],
+    "oemIds": [
+      "engineai"
+    ],
+    "id": "da94443389b1f8b7",
+    "via": "manual"
+  },
+  {
+    "title": "XPeng vice chairman sells $10 million in shares to invest in robotics unit",
+    "summary": "XPeng vice chairman Brian Gu sold about $10.1 million of shares and, according to the company, put the proceeds into newly issued shares of its robotics business.",
+    "url": "https://www.caixinglobal.com/2026-12-25/xpeng-vice-chairman-sells-10-million-in-shares-to-invest-in-robotics-unit-102519113.html",
+    "source": "Caixin Global",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-25T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business"
+    ],
+    "oemIds": [
+      "xpeng"
+    ],
+    "id": "8f2fae9af8950aaa",
+    "via": "manual"
+  },
+  {
+    "title": "Humanoid’s factory robots are set to start 16-hour days in Germany",
+    "summary": "The UK startup Humanoid is due to test its robots for three to six months in two German Schaeffler plants from January 2027, with shifts of 16 hours a day.",
+    "url": "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
+    "source": "TechSpot",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-25T12:00:00Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "id": "e93b01c67cabba54",
+    "via": "manual"
+  },
+  {
+    "title": "AGIBOT and Chimelong start a daily robot parade with a 101-robot finale",
+    "summary": "AGIBOT began a daily robot parade at Chimelong Spaceship Park in Zhuhai, using 33 X2 humanoids and closing with 101 dancing robots.",
+    "url": "https://x.com/AGIBOTofficial/status/2136288307403473164",
+    "source": "AGIBOT",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-25T10:00:00Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "robotIds": [
+      "agibot"
+    ],
+    "oemIds": [
+      "agibot"
+    ],
+    "id": "72e68f380e3febe7",
+    "via": "manual"
+  },
+  {
+    "title": "Unitree deploys a G1-D dual-arm humanoid on an auto parts line",
+    "summary": "Unitree said on 23 December that its dual-arm G1-D is loading and unloading parts on an automotive supplier’s production line.",
+    "url": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading",
+    "source": "Pandaily",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-24T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "oemIds": [
+      "unitree"
+    ],
+    "id": "bd58f4e957a82f96",
+    "via": "manual"
+  },
+  {
+    "title": "Renesas to develop chips for humanoid robots with a Tokyo startup",
+    "summary": "Renesas plans to develop semiconductors for humanoid robots with Atom, a startup based in Tokyo.",
+    "url": "https://www.nippon.com/en/articles/-/59504",
+    "source": "Nippon.com",
+    "sourceCountry": "JP",
+    "publishedAt": "2026-12-24T10:00:00Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "id": "5e2ab5a945b02523",
+    "via": "manual"
+  },
+  {
+    "title": "Tesla gets approval to buy German assets for Optimus",
+    "summary": "Germany’s cartel office cleared Tesla’s planned purchase of parts of machine-tool maker EMAG, a deal Tesla says could help ramp Optimus production.",
+    "url": "https://teslanorth.com/2026/12/23/tesla-emag-germany-optimus-acquisition-approved/",
+    "source": "TeslaNorth",
+    "sourceCountry": null,
+    "publishedAt": "2026-12-23T16:00:00Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus",
+      "funding-business",
+      "production-deployment"
+    ],
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ],
+    "id": "63a0087ecb27c114",
+    "via": "manual"
+  },
+  {
+    "title": "Booster Robotics opens presale for the BOOSTER 1 home humanoid",
+    "summary": "Booster opened presales for BOOSTER 1, a 95 cm home companion with 23 degrees of freedom. The company has not yet published a retail price.",
+    "url": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
+    "source": "Pandaily",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-23T12:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "oemIds": [
+      "booster"
+    ],
+    "id": "e988c8a4f4b22fb4",
+    "via": "manual"
+  },
+  {
+    "title": "Figure introduces The Loop for fleet-scale real-world reinforcement learning",
+    "summary": "Figure opened The Loop, a research site where 400 robots learn around the clock at sinks and dishwashers through reinforcement learning.",
+    "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+    "source": "Figure",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-22T15:00:00Z",
+    "category": "research",
+    "tags": [
+      "ai-for-robots",
+      "hands-manipulation"
+    ],
+    "robotIds": [
+      "figure"
+    ],
+    "oemIds": [
+      "figure"
+    ],
+    "id": "24b680a3ad1702bd",
+    "via": "manual"
+  },
+  {
+    "title": "X-Humanoid launches a $447 million plan to boost embodied AI",
+    "summary": "X-Humanoid announced a five-year programme worth 3 billion yuan, about $447 million, for embodied AI, including 1,000 robots for universities in 2027.",
+    "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b290737e4b03ebf851a399b.html",
+    "source": "China Daily",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-21T12:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business",
+      "ai-for-robots"
+    ],
+    "id": "44380e68b573b59a",
+    "via": "manual"
+  },
+  {
+    "title": "X-Humanoid unveils the TianYi 3.0 wheeled humanoid in Beijing",
+    "summary": "X-Humanoid unveiled TianYi 3.0, a wheeled humanoid robot, in Beijing on 19 December.",
+    "url": "https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100/",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-12-20T12:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "id": "7a442129c2fa662d",
+    "via": "manual"
+  },
+  {
+    "title": "UBTECH introduces Thinker-RSI for humanoid whole-body control",
+    "summary": "UBTECH presented Thinker-RSI, a whole-body control framework that predicts action outcomes and corrects errors while a humanoid is moving.",
+    "url": "https://x.com/UBTECHRobotics/status/2134665135914652136",
+    "source": "UBTECH",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-20T10:00:00Z",
+    "category": "research",
+    "tags": [
+      "ai-for-robots",
+      "locomotion"
+    ],
+    "robotIds": [
+      "ubtech"
+    ],
+    "oemIds": [
+      "ubtech"
+    ],
+    "id": "034feb2ed715fa6c",
+    "via": "manual"
+  },
+  {
+    "title": "China unveils a standards roadmap for the humanoid robot industry",
+    "summary": "China published guidelines for a national standards system for humanoid robots and said it aims to draft at least 100 core standards by 2028.",
+    "url": "https://www.globaltimes.cn/page/202612/1376531.shtml",
+    "source": "Global Times",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-19T12:00:00Z",
+    "category": "news",
+    "tags": [
+      "safety-policy"
+    ],
+    "id": "d2e157dc9daddced",
+    "via": "manual"
+  },
+  {
+    "title": "EngineAI T800 performs a triple somersault",
+    "summary": "EngineAI released video of its T800 completing a triple somersault and said it is the first mass-produced full-size humanoid to do so.",
+    "url": "https://x.com/engineairobot/status/2133988047868092624",
+    "source": "EngineAI",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-18T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "locomotion",
+      "humanoid-hardware"
+    ],
+    "robotIds": [
+      "engineai"
+    ],
+    "oemIds": [
+      "engineai"
+    ],
+    "id": "57f4e64df6ed8fb6",
+    "via": "manual"
+  },
+  {
+    "title": "Atlas completes an end-to-end sequencing pilot at Hyundai Metaplant America",
+    "summary": "Boston Dynamics said an Atlas pilot at Hyundai’s US plant finished a run in which the robot scanned barcodes, worked with factory systems, and picked up dropped parts on its own.",
+    "url": "https://x.com/BostonDynamics/status/2133216674631303508",
+    "source": "Boston Dynamics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-16T16:00:00Z",
+    "category": "news",
+    "tags": [
+      "production-deployment",
+      "hands-manipulation"
+    ],
+    "robotIds": [
+      "boston_dynamics"
+    ],
+    "oemIds": [
+      "boston_dynamics"
+    ],
+    "id": "7a405af40fa02c6e",
+    "via": "manual"
+  },
+  {
+    "title": "Agility Robotics issues a business update on expansion and Digit 5",
+    "summary": "Agility Robotics published a business update covering commercial expansion, physical AI development, and progress on Digit 5.",
+    "url": "https://x.com/agilityrobotics/status/2133307740932243600",
+    "source": "Agility Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-16T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business"
+    ],
+    "robotIds": [
+      "agility"
+    ],
+    "oemIds": [
+      "agility"
+    ],
+    "id": "23a9557059095980",
+    "via": "manual"
+  },
+  {
+    "title": "Musk backs the idea of Optimus cleaning Cybercabs",
+    "summary": "Elon Musk endorsed an investor forecast that Optimus could be cleaning Cybercabs at Tesla charging stations by the end of 2027.",
+    "url": "https://teslanorth.com/2026/12/15/elon-musk-optimus-cleaning-cybercabs/",
+    "source": "TeslaNorth",
+    "sourceCountry": null,
+    "publishedAt": "2026-12-16T02:02:00Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus"
+    ],
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ],
+    "id": "80fec2fd3c7de62a",
+    "via": "manual"
+  },
+  {
+    "title": "Agility Robotics to showcase Digit 5 at CES 2027",
+    "summary": "Agility Robotics said Digit 5 will make its world premiere at CES 2027 in Las Vegas, 6–9 January.",
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+    "source": "Agility Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-15T15:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "robotIds": [
+      "agility"
+    ],
+    "oemIds": [
+      "agility"
+    ],
+    "id": "21626023c3bb8b5c",
+    "via": "manual"
+  },
+  {
+    "title": "WIRobotics to debut the ALLEX-02 mobile humanoid at CES 2027",
+    "summary": "WIRobotics plans to show ALLEX-02, its mobile humanoid, for the first time at CES 2027.",
+    "url": "https://www.prnewswire.com/news-releases/wirobotics-to-debut-allex-02-mobile-humanoid-at-ces-2027-302966177.html",
+    "source": "PR Newswire",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-14T14:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "id": "919bffeb19c981f2",
+    "via": "manual"
+  },
+  {
+    "title": "UBTECH Walker S3 takes part in a rescue drill",
+    "summary": "UBTECH showed Walker S3 in a skills test during a rescue drill alongside human responders, and said the robot was not on a regular deployment.",
+    "url": "https://x.com/UBTECHRobotics/status/2132099713671606544",
+    "source": "UBTECH",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-13T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "safety-policy",
+      "locomotion"
+    ],
+    "robotIds": [
+      "ubtech"
+    ],
+    "oemIds": [
+      "ubtech"
+    ],
+    "id": "2912caf1e4c5d8d7",
+    "via": "manual"
+  },
+  {
+    "title": "REK announces its own battle robot, BR0, for 2027",
+    "summary": "The robot combat league REK said it will introduce its own fighting robot, BR0 or Battle Robot Zero, in 2027.",
+    "url": "https://x.com/REK/status/2131907331848036772",
+    "source": "REK",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-13T00:21:00Z",
+    "category": "product",
+    "tags": [
+      "competitions",
+      "humanoid-hardware"
+    ],
+    "id": "48834a4cdb944831",
+    "via": "manual"
+  },
+  {
+    "title": "Unitree open-sources RobotSkills and says it will keep updating the stack",
+    "summary": "Unitree released RobotSkills as open source and said the framework is meant to let robots such as the R1-A7-D carry out tasks autonomously.",
+    "url": "https://x.com/UnitreeRobotics/status/2131336838388515136",
+    "source": "Unitree",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-11T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "software-simulation",
+      "ai-for-robots"
+    ],
+    "oemIds": [
+      "unitree"
+    ],
+    "id": "01d9a7f6c4075c70",
+    "via": "manual"
+  },
+  {
+    "title": "Galbot unveils AstraBrain and a next-generation full-size humanoid",
+    "summary": "Galbot introduced its AstraBrain embodied AI stack in Beijing on 9 December, along with an unnamed full-size humanoid.",
+    "url": "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid",
+    "source": "Pandaily",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-10T14:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware",
+      "robot-foundation-models"
+    ],
+    "id": "3add31906ef59c75",
+    "via": "manual"
+  },
+  {
+    "title": "Black Forest Labs acquires mimic robotics",
+    "summary": "Black Forest Labs acquired mimic robotics, a Zurich company working on robot learning.",
+    "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+    "source": "Black Forest Labs",
+    "sourceCountry": "DE",
+    "publishedAt": "2026-12-10T10:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business",
+      "ai-for-robots"
+    ],
+    "id": "75ed641f9f7d07b3",
+    "via": "manual"
+  },
+  {
+    "title": "Panasonic invests in US humanoid developer Noble Machines",
+    "summary": "Panasonic invested in Noble Machines, a US humanoid robot developer, through the Panasonic Kurashi Visionary Fund.",
+    "url": "https://news.panasonic.com/global/press/en261209-2",
+    "source": "Panasonic News",
+    "sourceCountry": "JP",
+    "publishedAt": "2026-12-09T12:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business"
+    ],
+    "id": "045018158a94ce91",
+    "via": "manual"
+  },
+  {
+    "title": "AGIBOT ranks first in global humanoid shipments in Q3 2026",
+    "summary": "AGIBOT says Counterpoint Research ranked it first in worldwide humanoid shipments in the third quarter of 2026, with a 28.8% share.",
+    "url": "https://x.com/AGIBOTofficial/status/2129934590429290795",
+    "source": "AGIBOT",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business",
+      "production-deployment"
+    ],
+    "robotIds": [
+      "agibot"
+    ],
+    "oemIds": [
+      "agibot"
+    ],
+    "id": "a7dba4b0743b1e94",
+    "via": "manual"
+  },
+  {
     "id": "c087791ab6b11f4b",
     "title": "BRISA Reading Group 09 - RoboStriker: Hierarchical Decision-Making for Autonomous Humanoid Boxing — Berlin, Germany",
     "summary": "Mon, 07 Dec 2026 17:30 UTC · BRISA. BRISA’s reading group examines how a humanoid robot learns boxing movements and tactics through hierarchical decision-making and self-play.",
@@ -687,20 +1180,6 @@
     "via": "other"
   },
   {
-    "id": "0b38bb0f7b9dedad",
-    "title": "Editorial: Innovative strategies and interfaces for physically assistive robots in healthcare",
-    "summary": "",
-    "url": "https://www.frontiersin.org/articles/10.3389/frobt.2026.2046997",
-    "source": "Frontiers Robotics & AI",
-    "sourceCountry": "CH",
-    "publishedAt": "2026-12-02T00:55:34Z",
-    "category": "news",
-    "tags": [
-      "humanoid-hardware"
-    ],
-    "via": "other"
-  },
-  {
     "id": "4f510a59d2d3189d",
     "title": "Ankle-inclusive relief is necessary but not sufficient to restore gait stability under multi-joint impedance perturbations in a feedforward bipedal locomotion policy",
     "summary": "When several joints of a limb are simultaneously impaired, which joint must be relieved to restore function is a recurring question in rehabilitation, and it can be posed under fully controlled conditions in a simulated controller. We applied two joint-level impedance…",
@@ -711,6 +1190,20 @@
     "category": "news",
     "tags": [
       "locomotion"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "0b38bb0f7b9dedad",
+    "title": "Editorial: Innovative strategies and interfaces for physically assistive robots in healthcare",
+    "summary": "",
+    "url": "https://www.frontiersin.org/articles/10.3389/frobt.2026.2046997",
+    "source": "Frontiers Robotics & AI",
+    "sourceCountry": "CH",
+    "publishedAt": "2026-12-02T00:55:34Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
     ],
     "via": "other"
   },
