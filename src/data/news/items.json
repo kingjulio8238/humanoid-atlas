@@ -1,0 +1,2135 @@
+[
+  {
+    "title": "UBTECH rolls out its 5,000th industrial humanoid",
+    "summary": "UBTECH says a Walker S3 left its Liuzhou plant on 26 December, marking the company’s 5,000th industrial humanoid.",
+    "url": "https://k.sina.cn/article_7517400647_1c0126e4705909h5qm.html",
+    "source": "Sina",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-27T08:00:00Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "robotIds": [
+      "ubtech"
+    ],
+    "oemIds": [
+      "ubtech"
+    ],
+    "id": "910e1ed8b9f2c132",
+    "via": "manual"
+  },
+  {
+    "title": "Axibo shows five humanoid prototypes and plans Junior shipments for January",
+    "summary": "Axibo showed five humanoid prototypes on a shared platform and said it plans to start shipping its Junior research robot in January 2027.",
+    "url": "https://robotics.world/news/axibo-five-humanoid-prototypes-junior-january-2027",
+    "source": "Robotics.world News",
+    "sourceCountry": "IT",
+    "publishedAt": "2026-12-26T12:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "id": "1ecb923f575b9d55",
+    "via": "manual"
+  },
+  {
+    "title": "EngineAI demonstrates autonomous escalator use with AWKN",
+    "summary": "EngineAI says its robots, using the AWKN model, can ride escalators up and down without a human operator.",
+    "url": "https://x.com/engineairobot/status/2136360171115049073",
+    "source": "EngineAI",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-25T16:00:00Z",
+    "category": "news",
+    "tags": [
+      "locomotion",
+      "ai-for-robots"
+    ],
+    "oemIds": [
+      "engineai"
+    ],
+    "id": "da94443389b1f8b7",
+    "via": "manual"
+  },
+  {
+    "title": "XPeng vice chairman sells $10 million in shares to invest in robotics unit",
+    "summary": "XPeng vice chairman Brian Gu sold about $10.1 million of shares and, according to the company, put the proceeds into newly issued shares of its robotics business.",
+    "url": "https://www.caixinglobal.com/2026-12-25/xpeng-vice-chairman-sells-10-million-in-shares-to-invest-in-robotics-unit-102519113.html",
+    "source": "Caixin Global",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-25T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business"
+    ],
+    "oemIds": [
+      "xpeng"
+    ],
+    "id": "8f2fae9af8950aaa",
+    "via": "manual"
+  },
+  {
+    "title": "Humanoid’s factory robots are set to start 16-hour days in Germany",
+    "summary": "The UK startup Humanoid is due to test its robots for three to six months in two German Schaeffler plants from January 2027, with shifts of 16 hours a day.",
+    "url": "https://www.techspot.com/news/115105-humanoid-factory-robots-about-start-16-hour-days.html",
+    "source": "TechSpot",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-25T12:00:00Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "id": "e93b01c67cabba54",
+    "via": "manual"
+  },
+  {
+    "title": "AGIBOT and Chimelong start a daily robot parade with a 101-robot finale",
+    "summary": "AGIBOT began a daily robot parade at Chimelong Spaceship Park in Zhuhai, using 33 X2 humanoids and closing with 101 dancing robots.",
+    "url": "https://x.com/AGIBOTofficial/status/2136288307403473164",
+    "source": "AGIBOT",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-25T10:00:00Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "robotIds": [
+      "agibot"
+    ],
+    "oemIds": [
+      "agibot"
+    ],
+    "id": "72e68f380e3febe7",
+    "via": "manual"
+  },
+  {
+    "title": "Unitree deploys a G1-D dual-arm humanoid on an auto parts line",
+    "summary": "Unitree said on 23 December that its dual-arm G1-D is loading and unloading parts on an automotive supplier’s production line.",
+    "url": "https://pandaily.com/unitree-g1-d-dual-arm-humanoid-auto-parts-production-line-loading-unloading",
+    "source": "Pandaily",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-24T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "oemIds": [
+      "unitree"
+    ],
+    "id": "bd58f4e957a82f96",
+    "via": "manual"
+  },
+  {
+    "title": "Renesas to develop chips for humanoid robots with a Tokyo startup",
+    "summary": "Renesas plans to develop semiconductors for humanoid robots with Atom, a startup based in Tokyo.",
+    "url": "https://www.nippon.com/en/articles/-/59504",
+    "source": "Nippon.com",
+    "sourceCountry": "JP",
+    "publishedAt": "2026-12-24T10:00:00Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "id": "5e2ab5a945b02523",
+    "via": "manual"
+  },
+  {
+    "title": "Tesla gets approval to buy German assets for Optimus",
+    "summary": "Germany’s cartel office cleared Tesla’s planned purchase of parts of machine-tool maker EMAG, a deal Tesla says could help ramp Optimus production.",
+    "url": "https://teslanorth.com/2026/12/23/tesla-emag-germany-optimus-acquisition-approved/",
+    "source": "TeslaNorth",
+    "sourceCountry": null,
+    "publishedAt": "2026-12-23T16:00:00Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus",
+      "funding-business",
+      "production-deployment"
+    ],
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ],
+    "id": "63a0087ecb27c114",
+    "via": "manual"
+  },
+  {
+    "title": "Booster Robotics opens presale for the BOOSTER 1 home humanoid",
+    "summary": "Booster opened presales for BOOSTER 1, a 95 cm home companion with 23 degrees of freedom. The company has not yet published a retail price.",
+    "url": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
+    "source": "Pandaily",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-23T12:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "oemIds": [
+      "booster"
+    ],
+    "id": "e988c8a4f4b22fb4",
+    "via": "manual"
+  },
+  {
+    "title": "Figure introduces The Loop for fleet-scale real-world reinforcement learning",
+    "summary": "Figure opened The Loop, a research site where 400 robots learn around the clock at sinks and dishwashers through reinforcement learning.",
+    "url": "https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale",
+    "source": "Figure",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-22T15:00:00Z",
+    "category": "research",
+    "tags": [
+      "ai-for-robots",
+      "hands-manipulation"
+    ],
+    "robotIds": [
+      "figure"
+    ],
+    "oemIds": [
+      "figure"
+    ],
+    "id": "24b680a3ad1702bd",
+    "via": "manual"
+  },
+  {
+    "title": "X-Humanoid launches a $447 million plan to boost embodied AI",
+    "summary": "X-Humanoid announced a five-year programme worth 3 billion yuan, about $447 million, for embodied AI, including 1,000 robots for universities in 2027.",
+    "url": "https://www.chinadaily.com.cn/a/202612/21/WS6b290737e4b03ebf851a399b.html",
+    "source": "China Daily",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-21T12:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business",
+      "ai-for-robots"
+    ],
+    "id": "44380e68b573b59a",
+    "via": "manual"
+  },
+  {
+    "title": "X-Humanoid unveils the TianYi 3.0 wheeled humanoid in Beijing",
+    "summary": "X-Humanoid unveiled TianYi 3.0, a wheeled humanoid robot, in Beijing on 19 December.",
+    "url": "https://roboticsandautomationnews.com/2026/12/20/x-humanoid-unveils-tianyi-3-0-wheeled-humanoid-robot-in-beijing/109100/",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-12-20T12:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "id": "7a442129c2fa662d",
+    "via": "manual"
+  },
+  {
+    "title": "UBTECH introduces Thinker-RSI for humanoid whole-body control",
+    "summary": "UBTECH presented Thinker-RSI, a whole-body control framework that predicts action outcomes and corrects errors while a humanoid is moving.",
+    "url": "https://x.com/UBTECHRobotics/status/2134665135914652136",
+    "source": "UBTECH",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-20T10:00:00Z",
+    "category": "research",
+    "tags": [
+      "ai-for-robots",
+      "locomotion"
+    ],
+    "robotIds": [
+      "ubtech"
+    ],
+    "oemIds": [
+      "ubtech"
+    ],
+    "id": "034feb2ed715fa6c",
+    "via": "manual"
+  },
+  {
+    "title": "China unveils a standards roadmap for the humanoid robot industry",
+    "summary": "China published guidelines for a national standards system for humanoid robots and said it aims to draft at least 100 core standards by 2028.",
+    "url": "https://www.globaltimes.cn/page/202612/1376531.shtml",
+    "source": "Global Times",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-19T12:00:00Z",
+    "category": "news",
+    "tags": [
+      "safety-policy"
+    ],
+    "id": "d2e157dc9daddced",
+    "via": "manual"
+  },
+  {
+    "title": "EngineAI T800 performs a triple somersault",
+    "summary": "EngineAI released video of its T800 completing a triple somersault and said it is the first mass-produced full-size humanoid to do so.",
+    "url": "https://x.com/engineairobot/status/2133988047868092624",
+    "source": "EngineAI",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-18T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "locomotion",
+      "humanoid-hardware"
+    ],
+    "robotIds": [
+      "engineai"
+    ],
+    "oemIds": [
+      "engineai"
+    ],
+    "id": "57f4e64df6ed8fb6",
+    "via": "manual"
+  },
+  {
+    "title": "Atlas completes an end-to-end sequencing pilot at Hyundai Metaplant America",
+    "summary": "Boston Dynamics said an Atlas pilot at Hyundai’s US plant finished a run in which the robot scanned barcodes, worked with factory systems, and picked up dropped parts on its own.",
+    "url": "https://x.com/BostonDynamics/status/2133216674631303508",
+    "source": "Boston Dynamics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-16T16:00:00Z",
+    "category": "news",
+    "tags": [
+      "production-deployment",
+      "hands-manipulation"
+    ],
+    "robotIds": [
+      "boston_dynamics"
+    ],
+    "oemIds": [
+      "boston_dynamics"
+    ],
+    "id": "7a405af40fa02c6e",
+    "via": "manual"
+  },
+  {
+    "title": "Agility Robotics issues a business update on expansion and Digit 5",
+    "summary": "Agility Robotics published a business update covering commercial expansion, physical AI development, and progress on Digit 5.",
+    "url": "https://x.com/agilityrobotics/status/2133307740932243600",
+    "source": "Agility Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-16T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business"
+    ],
+    "robotIds": [
+      "agility"
+    ],
+    "oemIds": [
+      "agility"
+    ],
+    "id": "23a9557059095980",
+    "via": "manual"
+  },
+  {
+    "title": "Musk backs the idea of Optimus cleaning Cybercabs",
+    "summary": "Elon Musk endorsed an investor forecast that Optimus could be cleaning Cybercabs at Tesla charging stations by the end of 2027.",
+    "url": "https://teslanorth.com/2026/12/15/elon-musk-optimus-cleaning-cybercabs/",
+    "source": "TeslaNorth",
+    "sourceCountry": null,
+    "publishedAt": "2026-12-16T02:02:00Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus"
+    ],
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ],
+    "id": "80fec2fd3c7de62a",
+    "via": "manual"
+  },
+  {
+    "title": "Agility Robotics to showcase Digit 5 at CES 2027",
+    "summary": "Agility Robotics said Digit 5 will make its world premiere at CES 2027 in Las Vegas, 6–9 January.",
+    "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+    "source": "Agility Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-15T15:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "robotIds": [
+      "agility"
+    ],
+    "oemIds": [
+      "agility"
+    ],
+    "id": "21626023c3bb8b5c",
+    "via": "manual"
+  },
+  {
+    "title": "WIRobotics to debut the ALLEX-02 mobile humanoid at CES 2027",
+    "summary": "WIRobotics plans to show ALLEX-02, its mobile humanoid, for the first time at CES 2027.",
+    "url": "https://www.prnewswire.com/news-releases/wirobotics-to-debut-allex-02-mobile-humanoid-at-ces-2027-302966177.html",
+    "source": "PR Newswire",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-14T14:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "id": "919bffeb19c981f2",
+    "via": "manual"
+  },
+  {
+    "title": "UBTECH Walker S3 takes part in a rescue drill",
+    "summary": "UBTECH showed Walker S3 in a skills test during a rescue drill alongside human responders, and said the robot was not on a regular deployment.",
+    "url": "https://x.com/UBTECHRobotics/status/2132099713671606544",
+    "source": "UBTECH",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-13T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "safety-policy",
+      "locomotion"
+    ],
+    "robotIds": [
+      "ubtech"
+    ],
+    "oemIds": [
+      "ubtech"
+    ],
+    "id": "2912caf1e4c5d8d7",
+    "via": "manual"
+  },
+  {
+    "title": "REK announces its own battle robot, BR0, for 2027",
+    "summary": "The robot combat league REK said it will introduce its own fighting robot, BR0 or Battle Robot Zero, in 2027.",
+    "url": "https://x.com/REK/status/2131907331848036772",
+    "source": "REK",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-13T00:21:00Z",
+    "category": "product",
+    "tags": [
+      "competitions",
+      "humanoid-hardware"
+    ],
+    "id": "48834a4cdb944831",
+    "via": "manual"
+  },
+  {
+    "title": "Unitree open-sources RobotSkills and says it will keep updating the stack",
+    "summary": "Unitree released RobotSkills as open source and said the framework is meant to let robots such as the R1-A7-D carry out tasks autonomously.",
+    "url": "https://x.com/UnitreeRobotics/status/2131336838388515136",
+    "source": "Unitree",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-11T14:00:00Z",
+    "category": "news",
+    "tags": [
+      "software-simulation",
+      "ai-for-robots"
+    ],
+    "oemIds": [
+      "unitree"
+    ],
+    "id": "01d9a7f6c4075c70",
+    "via": "manual"
+  },
+  {
+    "title": "Galbot unveils AstraBrain and a next-generation full-size humanoid",
+    "summary": "Galbot introduced its AstraBrain embodied AI stack in Beijing on 9 December, along with an unnamed full-size humanoid.",
+    "url": "https://pandaily.com/galbot-astrabrain-embodied-stack-next-gen-humanoid",
+    "source": "Pandaily",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-10T14:00:00Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware",
+      "robot-foundation-models"
+    ],
+    "id": "3add31906ef59c75",
+    "via": "manual"
+  },
+  {
+    "title": "Black Forest Labs acquires mimic robotics",
+    "summary": "Black Forest Labs acquired mimic robotics, a Zurich company working on robot learning.",
+    "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+    "source": "Black Forest Labs",
+    "sourceCountry": "DE",
+    "publishedAt": "2026-12-10T10:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business",
+      "ai-for-robots"
+    ],
+    "id": "75ed641f9f7d07b3",
+    "via": "manual"
+  },
+  {
+    "title": "Panasonic invests in US humanoid developer Noble Machines",
+    "summary": "Panasonic invested in Noble Machines, a US humanoid robot developer, through the Panasonic Kurashi Visionary Fund.",
+    "url": "https://news.panasonic.com/global/press/en261209-2",
+    "source": "Panasonic News",
+    "sourceCountry": "JP",
+    "publishedAt": "2026-12-09T12:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business"
+    ],
+    "id": "045018158a94ce91",
+    "via": "manual"
+  },
+  {
+    "title": "AGIBOT ranks first in global humanoid shipments in Q3 2026",
+    "summary": "AGIBOT says Counterpoint Research ranked it first in worldwide humanoid shipments in the third quarter of 2026, with a 28.8% share.",
+    "url": "https://x.com/AGIBOTofficial/status/2129934590429290795",
+    "source": "AGIBOT",
+    "sourceCountry": "CN",
+    "publishedAt": "2026-12-07T12:00:00Z",
+    "category": "news",
+    "tags": [
+      "funding-business",
+      "production-deployment"
+    ],
+    "robotIds": [
+      "agibot"
+    ],
+    "oemIds": [
+      "agibot"
+    ],
+    "id": "a7dba4b0743b1e94",
+    "via": "manual"
+  },
+  {
+    "id": "c087791ab6b11f4b",
+    "title": "BRISA Reading Group 09 - RoboStriker: Hierarchical Decision-Making for Autonomous Humanoid Boxing — Berlin, Germany",
+    "summary": "Mon, 07 Dec 2026 17:30 UTC · BRISA. BRISA’s reading group examines how a humanoid robot learns boxing movements and tactics through hierarchical decision-making and self-play.",
+    "url": "https://robotics.world/events/brisa-reading-group-09-robostriker-hierarchical-decision-making-for-autonomous-humanoid-bo-2026-12-07",
+    "source": "Robotics.world Events",
+    "sourceCountry": "IT",
+    "publishedAt": "2026-12-07T05:47:11Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "061d07b7d6c099e7",
+    "title": "JHU says safety filter helped humanoid complete eight-hour test",
+    "summary": "Johns Hopkins researchers say a humanoid performed 17 tasks over an eight-hour shift without falling or overheating a motor. Their BEAT-IT filter was paired with a controller trained to manage motor temperatures.",
+    "url": "https://robotics.world/news/jhu-beat-it-humanoid-eight-hour-test",
+    "source": "Robotics.world News",
+    "sourceCountry": "IT",
+    "publishedAt": "2026-12-07T05:05:21Z",
+    "category": "news",
+    "tags": [
+      "safety-policy"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "82e5093f9db15594",
+    "title": "Engineering a brain-controlled robotic glove for rehabilitation in Kashmir",
+    "summary": "Researchers and engineers working in assistive robotics are exploring increasingly sophisticated ways of connecting the human nervous system with mechanical devices to help people regain mobility and independence. Among them is Ajaz Hussain, faculty and training head of robotics…",
+    "url": "https://roboticsandautomationnews.com/2026/12/06/engineering-a-brain-controlled-robotic-glove-for-rehabilitation-in-kashmir/108178",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-12-06T20:40:34Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "2011a9331ed12dd6",
+    "title": "Geek+ ships Gino 1 humanoids in batches to customer warehouses",
+    "summary": "Geek+ says its Gino 1 humanoid robot is shipping in batches for operational validation at customer warehouses. The company has not disclosed the batch size or customer names.",
+    "url": "https://robotics.world/news/geek-plus-gino-1-batch-shipments-warehouse-validation",
+    "source": "Robotics.world News",
+    "sourceCountry": "IT",
+    "publishedAt": "2026-12-06T15:28:29Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "cd1e3a9940e80b2f",
+    "title": "Agility Robotics CEO Peggy Johnson to keynote CES 2027 as robotics takes center stage",
+    "summary": "Peggy Johnson, CEO of humanoid robot manufacturer Agility Robotics, will deliver a keynote at the CES 2027 Leaders in Technology Dinner, as the annual technology exhibition expands its focus on robotics and physical artificial intelligence. The invitation-only event, scheduled…",
+    "url": "https://roboticsandautomationnews.com/2026/12/06/agility-robotics-ceo-peggy-johnson-to-keynote-ces-2027-as-robotics-takes-center-stage/108140",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-12-06T02:13:28Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "b0fef92560785557",
+    "title": "AGIBOT signs Macao and Hengqin deals after park robot deployment",
+    "summary": "AGIBOT has signed a memorandum with Macao's economic development bureau and a framework agreement with a Hengqin authority. The company says about 500 of its robots are operating at Chimelong Spaceship Park in Hengqin.",
+    "url": "https://robotics.world/news/agibot-macao-hengqin-robotics-agreements",
+    "source": "Robotics.world News",
+    "sourceCountry": "IT",
+    "publishedAt": "2026-12-05T22:36:10Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "a0b4ea9d3daa022f",
+    "title": "Multiverse releases compact Ash robot models for edge hardware",
+    "summary": "Multiverse Computing has released two compressed versions of Physical Intelligence’s π0.5 robot model. The company says both ran on an 8 GB Jetson board in tests where the original exceeded available memory.",
+    "url": "https://robotics.world/news/multiverse-ash-compact-robot-models-edge",
+    "source": "Robotics.world News",
+    "sourceCountry": "IT",
+    "publishedAt": "2026-12-05T14:13:58Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware",
+      "ai-for-robots",
+      "robot-foundation-models"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "bb5474a2fc6e08f6",
+    "title": "The Ups and Downs of Robot Sounds",
+    "summary": "Some of the most beloved robots of science fiction don’t use speech to communicate. Instead, robots like R2-D2, WALL-E, and Iron Giant rely on functional sounds (beeps, whirs), transformative sounds (altered versions of other sounds), and emotional sounds (melodic patterns that…",
+    "url": "https://spectrum.ieee.org/robot-sounds",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-05T14:00:01Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "78e392c2a0f215cd",
+    "title": "2026 Tesla Shareholder Meeting Recap: Optimus, FSD, Cybercab & More",
+    "summary": "Everything Tesla announced at its 2026 shareholder meeting, from FSD and Cybercab to Optimus, AI5, and the Cybertruck. Read More",
+    "url": "https://www.notateslaapp.com/news/5131/2026-tesla-shareholder-meeting-recap-optimus-fsd-cybercab-more",
+    "source": "Not a Tesla App",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T20:00:00Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus",
+      "funding-business"
+    ],
+    "via": "other",
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "29bce2e0144eb806",
+    "title": "Video Friday: The Robot You’ll Want to Hug",
+    "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids 2026: 6–9 December 2026…",
+    "url": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T17:00:01Z",
+    "category": "news",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "cd8fb2da332c733f",
+    "title": "HuGEM preprint pairs humanoid task goals with execution instructions",
+    "summary": "HuGEM contains 33,365 teleoperated humanoid demonstrations, each paired with a goal-level and a more detailed execution-level instruction. In a real-robot benchmark, researchers found that completing a task did not always mean following the requested hand choice and handover.",
+    "url": "https://robotics.world/news/hugem-humanoid-goal-execution-instructions-dataset",
+    "source": "Robotics.world News",
+    "sourceCountry": "IT",
+    "publishedAt": "2026-12-04T16:36:52Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "research",
+      "software-simulation"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "69202472ae57b06e",
+    "title": "AM-TEC: Action-Relevant Multimodal Token Routing via Expert Choice in Vision-Language-Action Models",
+    "summary": "Vision-language-action (VLA) models provide general-purpose capabilities for robotic manipulation. However, adapting them to downstream sensory configurations does not always benefit from richer inputs: single-view observations can outperform multi-view fusion, while introducing…",
+    "url": "https://arxiv.org/abs/2612.07450v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T13:20:59Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "robot-foundation-models",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "055ba20ebdf81978",
+    "title": "AgentHOI: A Promptable Agentic Framework for Robust Humanoid-Object Interaction",
+    "summary": "Humanoid robots for general-purpose applications must handle interactions beyond their predefined skills, but acquiring new skills should not require retraining the controller. We present AgentHOI, an agentic framework for humanoid loco-manipulation that integrates an…",
+    "url": "https://arxiv.org/abs/2612.07435v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T13:12:28Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "30806b4dab358ce1",
+    "title": "Asylon Robotics Wins Multi-Million-Dollar U.S. Air Force Contract to Bring Agility’s Humanoid to Aircraft Inspections",
+    "summary": "Agility's Digit Humanoid Robot to Join Aerial and Ground Robotic Systems for Advanced Aircraft Inspections at Robins Air Force Base",
+    "url": "http://www.roboticstomorrow.com/news/2026/12/04/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-bring-agilitys-humanoid-to-aircraft-inspections/27475",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T13:09:57Z",
+    "category": "news",
+    "tags": [
+      "funding-business",
+      "military-defense"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "a142d03dcb84e6d9",
+    "title": "Humanoid AI robot seeks to win over skeptical New Yorkers",
+    "summary": "A humanoid, AI-powered robot turned heads and raised eyebrows when it strode down New York's packed Fifth Avenue on Thursday.",
+    "url": "https://techxplore.com/news/2026-12-humanoid-ai-robot-skeptical-yorkers.html",
+    "source": "Tech Xplore Robotics",
+    "sourceCountry": "IM",
+    "publishedAt": "2026-12-04T11:20:01Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "7a3f337c7a597fe1",
+    "title": "Beyond Motion Priors: Adversarial Force Priors for Generalizable Humanoid Parkour",
+    "summary": "Humanoid parkour requires coordinated whole-body motion and precise physical interaction with obstacles. Existing motion-tracking approaches can reproduce complex parkour skills, but rely on paired motion-obstacle references whose limited coverage restricts adaptation to new…",
+    "url": "https://arxiv.org/abs/2612.07133v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T09:23:49Z",
+    "category": "research",
+    "tags": [
+      "locomotion",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "095bd01682e6c5f1",
+    "title": "Motion predictor improves quadruped navigation in simulation, preprint says",
+    "summary": "Researchers report a higher in-goal rate for a simulated quadruped trained with a learned motion predictor. They also tested motion prediction on recorded robot data and ran four navigation trials on a physical Unitree Go2.",
+    "url": "https://robotics.world/news/motion-predictor-quadruped-navigation-simulation",
+    "source": "Robotics.world News",
+    "sourceCountry": "IT",
+    "publishedAt": "2026-12-04T08:06:54Z",
+    "category": "research",
+    "tags": [
+      "research",
+      "software-simulation"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "3c7584ca5842d80f",
+    "title": "Perspective-Aware Visual Harm Anticipation with Pain Memory for Humanoid Safety",
+    "summary": "Anticipating physical harm is crucial for humanoid robots acting in unstructured environments. We propose an approach that estimates pain and damage risks for robot collisions with open-set objects directly from scene images. Beyond the damage risk to the robot itself, we…",
+    "url": "https://arxiv.org/abs/2612.06981v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T07:11:11Z",
+    "category": "research",
+    "tags": [
+      "research",
+      "safety-policy"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "e856509f7c039885",
+    "title": "AutoStageRL: From Human Video to Long-Horizon Loco-Manipulation Across Embodiments",
+    "summary": "Training a reinforcement learning (RL) policy for loco-manipulation requires an expert to shape a reward, a slow process even for a single skill. Long-horizon tasks are even harder: the expert must either write a complicated reward or divide the task into sub-tasks, write a…",
+    "url": "https://arxiv.org/abs/2612.06980v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T07:09:20Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "ai-for-robots",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "7c4e065c562413a8",
+    "title": "CURRY: A Vision-Conditioned Residual Learning Framework for Agile Whole-Body Loco-Manipulation",
+    "summary": "Agile whole-body loco-manipulation requires a humanoid robot to use egocentric perception to time contact with objects while maintaining balance. Existing approaches often learn complete pixel-to-action policies through computationally expensive visual reinforcement learning or…",
+    "url": "https://arxiv.org/abs/2612.06923v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T06:04:29Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "locomotion",
+      "ai-for-robots",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "076597ff415a76f6",
+    "title": "Thinking Faster: Direct Control vs Code as Policy vs PPO in Fast Dynamics",
+    "summary": "Two reasons are usually given for why large language models do not control machines at the motor command level. The first is speed. A fast machine needs a new command every few tens of milliseconds, and a frontier model takes seconds to minutes to produce one. The other is…",
+    "url": "https://arxiv.org/abs/2612.06920v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T06:03:39Z",
+    "category": "research",
+    "tags": [
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "d201ffced8729f01",
+    "title": "Optimus Will Be 80% of Tesla’s Future Revenue, Consumer Vehicles Less Than 5%, Says Musk",
+    "summary": "Musk says Optimus will be 80% of Tesla’s revenue, Robotaxi 15%, and everything else 5%, with scaled robot production by late 2027. Read More",
+    "url": "https://www.notateslaapp.com/news/5129/musk-optimus-will-be-80-of-teslas-future-revenue",
+    "source": "Not a Tesla App",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-04T01:59:00Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus",
+      "funding-business"
+    ],
+    "via": "other",
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "39a519be9b2f17dd",
+    "title": "Asylon Robotics wins multi-million-dollar US Air Force contract to integrate Agility’s humanoid robot into aircraft inspections",
+    "summary": "Asylon Robotics has been awarded a multi-million-dollar contract by the US Air Force to integrate Agility Robotics’ Digit humanoid robot into an autonomous aircraft inspection system, marking a significant expansion of humanoid robotics into military maintenance and logistics…",
+    "url": "https://roboticsandautomationnews.com/2026/12/03/asylon-robotics-wins-multi-million-dollar-us-air-force-contract-to-integrate-agilitys-humanoid-robot-into-aircraft-inspections/108014",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-12-03T23:39:37Z",
+    "category": "news",
+    "tags": [
+      "funding-business",
+      "military-defense"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "852c2067da0d442e",
+    "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+    "summary": "Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing platforms.",
+    "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections",
+    "source": "The Robot Report",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T22:58:50Z",
+    "category": "news",
+    "tags": [
+      "hands-manipulation",
+      "military-defense"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "a1fca18ca248a6c7",
+    "title": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+    "summary": "Vision-language-action models predict action chunks efficiently but tend to blindly follow training trajectories when facing out-of-domain tasks. While world models generalize more robustly, their longer inference times hinder humanoid loco-manipulation, which demands real-time…",
+    "url": "https://arxiv.org/abs/2612.06431v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T19:05:29Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "robot-foundation-models",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "a25b88ac27378a5a",
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "summary": "For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social…",
+    "url": "https://arxiv.org/abs/2612.06297v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T18:57:03Z",
+    "category": "research",
+    "tags": [
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "b6ea8f1be1e91ba9",
+    "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+    "summary": "Designing a robot requires expertise in both complex mechanics and control, and relies on slow cycles of guessing, prototyping, and testing to find where design and behavior align. This raises a fundamental question: can robot design be made as simple as describing what we want…",
+    "url": "https://arxiv.org/abs/2612.06259v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T18:46:26Z",
+    "category": "research",
+    "tags": [
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "6aea89bb9e2a74d8",
+    "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+    "summary": "Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions…",
+    "url": "https://arxiv.org/abs/2612.06159v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T17:45:35Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "robot-foundation-models",
+      "research",
+      "software-simulation"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "36751dfe027dc185",
+    "title": "StyleWarp: Phase-Aligned Gait Models for Stylized, Velocity-Controllable Robot Locomotion",
+    "summary": "Robotic characters require believable, stylized locomotion under precise velocity control. Their style is usually defined by animators, who can typically author only a few gait cycles per character, and these often differ in period, phase, and contact timing. Existing approaches…",
+    "url": "https://arxiv.org/abs/2612.06111v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T17:25:39Z",
+    "category": "research",
+    "tags": [
+      "locomotion",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "907d1992801307c0",
+    "title": "Autonomous Archery with a Humanoid Robot",
+    "summary": "This paper presents the development and evaluation of an autonomous archery system for humanoid robots. The purpose of the project was to evaluate how effectively a humanoid robot can perform a precision sports task that requires coordinated biomechanics, reliable perception…",
+    "url": "https://arxiv.org/abs/2612.06032v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T16:39:08Z",
+    "category": "research",
+    "tags": [
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "dfa4e28beeb68dfa",
+    "title": "ADLIB: Agentic Motion Adaptation on Demand for Humanoid Loco-Manipulation with Improvised Behaviors",
+    "summary": "A humanoid working among people must adjust its motion as the scene changes and reconsider what to do only when adjustment fails. Language models reason slowly, so agentic robot policies either follow a program written in advance or consult the model at every step. Neither…",
+    "url": "https://arxiv.org/abs/2612.05833v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T14:45:34Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "ai-for-robots",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "0e44822ad0c31508",
+    "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+    "summary": "Humanoid robots performing contact-rich tasks must maintain motion tracking accuracy and whole-body balance under external loads. However, conventional imitation learning relies on kinematic-only demonstrations lacking synchronized forces, whereas heuristic synthetic forces in…",
+    "url": "https://arxiv.org/abs/2612.05666v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T13:19:14Z",
+    "category": "research",
+    "tags": [
+      "locomotion",
+      "ai-for-robots",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "f9dd2ecd30141c93",
+    "title": "e-con Systems Brings Physical AI Vision Solutions to CES 2027 with Darsi Ultra-NVIDIA Jetson Thor-Powered Edge AI Compute Platform",
+    "summary": "New Edge AI compute box delivers high-performance AI computing, multi-camera connectivity, and real-time vision processing for Physical AI and advanced Humanoid robotics applications.",
+    "url": "http://www.roboticstomorrow.com/news/2026/12/03/e-con-systems-brings-physical-ai-vision-solutions-to-ces-2027-with-darsi-ultra-nvidia-jetson-thor-powered-edge-ai-compute-platform-/27467",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T13:02:24Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "3cde3d47e515ce12",
+    "title": "Taming First-Order Gradients in Differentiable World Models for Agile Humanoid Control",
+    "summary": "Unlike model-free reinforcement learning, which relies on scalar returns, differentiable world-model control learns exclusively via first-order pathwise gradients through imagined dynamics. While systems such as SuperMimic enable fast whole-body humanoid tracking, scaling to…",
+    "url": "https://arxiv.org/abs/2612.05318v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T09:20:34Z",
+    "category": "research",
+    "tags": [
+      "ai-for-robots",
+      "robot-foundation-models",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "4af4bb886f3adb22",
+    "title": "Zero-Tracker: Enabling Zero-Shot Cross-Embodiment Whole-Body Tracking via Dual-Space Jacobian Transformers",
+    "summary": "Prevailing cross-embodiment humanoid trackers directly predict black-box joint-position setpoints, entangling motion intent with robot-specific joint layouts and servo inertias. On unseen morphologies, chasing unreachable targets, ignoring posture-dependent lever-arm coupling…",
+    "url": "https://arxiv.org/abs/2612.05294v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T09:08:06Z",
+    "category": "research",
+    "tags": [
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "5f8fc11dc10434e9",
+    "title": "MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions",
+    "summary": "Recent advances in multimodal motion generation and whole-body control have enabled humanoid robots to perform expressive motions conditioned on text or music. However, generating an entire reference trajectory before execution delays motion onset and prevents the robot from…",
+    "url": "https://arxiv.org/abs/2612.05191v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T08:01:33Z",
+    "category": "research",
+    "tags": [
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "066401e528293bee",
+    "title": "HuGEM: A Humanoid Manipulation Dataset with Paired Goal- and Execution-Level Instructions",
+    "summary": "Natural-language instructions for robot manipulation can vary in behavioral specificity, from specifying only a task goal to additionally describing execution details such as hand choice or handover. This raises two questions: how well does a policy transfer across instruction…",
+    "url": "https://arxiv.org/abs/2612.05026v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-03T05:32:21Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "5541a621f5b71ea6",
+    "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+    "summary": "Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that…",
+    "url": "https://arxiv.org/abs/2612.04361v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-02T18:59:55Z",
+    "category": "research",
+    "tags": [
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "d3f4a6a0cf61b5d0",
+    "title": "SomaWAM: Learning How the Body Meets the World",
+    "summary": "Humanoid loco-manipulation requires understanding whole-body motion and physical interactions with the environment. Recent World Action Models (WAMs) have shown promise in this domain by jointly predicting future video and action, yet their egocentric representations only…",
+    "url": "https://arxiv.org/abs/2612.04358v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-02T18:59:51Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "competitions",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "d94dc66d8da508d4",
+    "title": "Enchanted Tools enters liquidation, seeks buyer",
+    "summary": "Enchanted Tools said it will continue operating through mid-December after failing to close a funding round. Bids are due Dec. 11. The post Enchanted Tools enters liquidation, seeks buyer appeared first on The Robot Report .",
+    "url": "https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/",
+    "source": "The Robot Report",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-02T17:34:07Z",
+    "category": "news",
+    "tags": [
+      "funding-business"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "6d9c109805b3864b",
+    "title": "EMR: Efficient and High-Fidelity Motion Retargeting for Humanoids and Dexterous Hands",
+    "summary": "Large-scale human motion datasets offer a scalable path toward general-purpose humanoid robots, but transferring human demonstrations to robot embodiments requires kinematic retargeting for locomotion, dexterous manipulation, and whole-body human-object interaction (HOI). Most…",
+    "url": "https://arxiv.org/abs/2612.03948v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-02T14:50:46Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "locomotion",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "8b051514c17144c4",
+    "title": "Beyond Hitting: Learning Diverse Humanoid Badminton Skills with Targeted Return Control",
+    "summary": "Humanoid badminton requires more than accurate interception of an incoming shuttle: the humanoid must execute diverse stroke skills from varying interception areas, reposition over a large workspace, and control where the return lands. To address these challenges, we present…",
+    "url": "https://arxiv.org/abs/2612.03794v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-02T13:11:54Z",
+    "category": "research",
+    "tags": [
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "00c8244d09d6deef",
+    "title": "What Matters for Sim-to-Real Locomotion on Your Newly Built Humanoid",
+    "summary": "Humanoid locomotion policies trained with reinforcement learning in simulation are increasingly deployed on real robots, supported by sim-to-real techniques such as domain randomization and actuator modeling. Most such deployments use commercial humanoids that ship with firmware…",
+    "url": "https://arxiv.org/abs/2612.03747v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-02T12:36:19Z",
+    "category": "research",
+    "tags": [
+      "humanoid-hardware",
+      "locomotion",
+      "ai-for-robots",
+      "research",
+      "software-simulation"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "bfd20dd8565bcd56",
+    "title": "Learning Cross-Semantic Force Residuals for Whole-Body Humanoid Manipulation",
+    "summary": "Effective use of force feedback is essential for reliable humanoid manipulation under uncertain interaction conditions. However, existing methods often use raw force inputs or focus on force constraints, but rarely extract task-agnostic, explicitly supervised force semantics. To…",
+    "url": "https://arxiv.org/abs/2612.03218v1",
+    "source": "arXiv cs.RO (humanoid)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-02T05:56:40Z",
+    "category": "research",
+    "tags": [
+      "hands-manipulation",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "c0c7287ee59eac7c",
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "summary": "The last few technology waves were digital. The next one is physical, Rev Lebaredian, vice president of physical AI simulation at NVIDIA, said Tuesday at GTC Washington, D.C., where he announced new open models for humanoid robots and navigation, a safety-certified robot chip…",
+    "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "source": "NVIDIA Robotics Blog",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-02T01:19:00Z",
+    "category": "product",
+    "tags": [
+      "ai-for-robots",
+      "production-deployment",
+      "safety-policy",
+      "software-simulation"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "4f510a59d2d3189d",
+    "title": "Ankle-inclusive relief is necessary but not sufficient to restore gait stability under multi-joint impedance perturbations in a feedforward bipedal locomotion policy",
+    "summary": "When several joints of a limb are simultaneously impaired, which joint must be relieved to restore function is a recurring question in rehabilitation, and it can be posed under fully controlled conditions in a simulated controller. We applied two joint-level impedance…",
+    "url": "https://www.frontiersin.org/articles/10.3389/frobt.2026.1959286",
+    "source": "Frontiers Robotics & AI",
+    "sourceCountry": "CH",
+    "publishedAt": "2026-12-02T00:55:34Z",
+    "category": "news",
+    "tags": [
+      "locomotion"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "0b38bb0f7b9dedad",
+    "title": "Editorial: Innovative strategies and interfaces for physically assistive robots in healthcare",
+    "summary": "",
+    "url": "https://www.frontiersin.org/articles/10.3389/frobt.2026.2046997",
+    "source": "Frontiers Robotics & AI",
+    "sourceCountry": "CH",
+    "publishedAt": "2026-12-02T00:55:34Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "e51229b339c3d7a5",
+    "title": "Top 10 robotics stories of November 2026",
+    "summary": "This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. The post Top 10 robotics stories of November 2026 appeared first on The Robot Report .",
+    "url": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+    "source": "The Robot Report",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-01T19:59:21Z",
+    "category": "news",
+    "tags": [
+      "funding-business"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "d01fc43f526a67d0",
+    "title": "How Generative Bionics built a humanoid robot in six months",
+    "summary": "Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed.",
+    "url": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months",
+    "source": "The Robot Report",
+    "sourceCountry": "US",
+    "publishedAt": "2026-12-01T05:34:29Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "978fcf7200bc6704",
+    "title": "Why humanoids need more than position feedback",
+    "summary": "Humanoid developers must look beyond traditional position feedback and consider how direct force and torque sensing can improve locomotion, dexterity, safety, and real-time control.",
+    "url": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback",
+    "source": "The Robot Report",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-30T18:22:07Z",
+    "category": "news",
+    "tags": [
+      "hands-manipulation",
+      "locomotion",
+      "safety-policy"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "5f94608e1a2a06bb",
+    "title": "Tesla Moves to Buy German Robotics Manufacturer",
+    "summary": "Tesla filed to acquire Emag, a German maker of machines for humanoid robot parts, as it scales up Optimus production. Read More",
+    "url": "https://www.notateslaapp.com/news/5099/tesla-moves-to-buy-german-robotics-manufacturer",
+    "source": "Not a Tesla App",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-27T19:33:00Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus",
+      "funding-business",
+      "production-deployment"
+    ],
+    "via": "other",
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "1418111e47b75680",
+    "title": "This might be the real reason Elon Musk says Tesla’s AI5 chip is going to Optimus",
+    "summary": "Elon Musk says Tesla’s cars don’t need the next-generation AI5 chip, so it’s going to Optimus first. A new report from Taiwan’s chip supply chain gives a more practical reason: Tesla won’t have enough AI5 chips for its cars until 2028. According to Commercial Times , Tesla’s…",
+    "url": "https://electrek.co/2026/11/27/tesla-ai5-optimus-real-reason-tsmc-3nm/",
+    "source": "Electrek (Tesla Optimus)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-27T14:48:15Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus",
+      "production-deployment"
+    ],
+    "via": "other",
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "ffaadbfdb9c31fea",
+    "title": "ROBOTERA Puts 45 Humanoid Robots into Large-Scale Fleet Operations at China Post",
+    "summary": "In April this year, China Post's Hangzhou Postal District Center officially launched testing of ROBOTERA's embodied intelligent robots for parcel induction operations. This is currently the largest-scale deployment of robots for testing in comparable postal operations nationwide.",
+    "url": "http://www.roboticstomorrow.com/news/2026/11/27/robotera-puts-45-humanoid-robots-into-large-scale-fleet-operations-at-china-post/27439",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-27T12:57:52Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "fe166acefe97358d",
+    "title": "Volvo Cars begins training Hexagon humanoid robots for factory work",
+    "summary": "Volvo Cars has begun training and testing Hexagon Robotics’ AEON humanoid robots at its manufacturing plant in Ghent, Belgium, with the aim of introducing the machines into production operations by mid-2027. The Ghent facility is the first Volvo Cars plant to trial humanoid…",
+    "url": "https://roboticsandautomationnews.com/2026/11/26/volvo-cars-begins-training-hexagon-humanoid-robots-for-factory-work/107733",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-26T11:49:48Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "ae6041b1d6793c60",
+    "title": "The prosocial robot navigation charter: a framework based on normative cards",
+    "summary": "Recently, the social robotics community established a set of principles for social robot navigation, including safety, comfort, legibility, politeness, social norms, agent understanding, proactivity, and contextual awareness. These principles were developed to guide the design…",
+    "url": "https://www.frontiersin.org/articles/10.3389/frobt.2026.1794252",
+    "source": "Frontiers Robotics & AI",
+    "sourceCountry": "CH",
+    "publishedAt": "2026-11-26T00:55:32Z",
+    "category": "news",
+    "tags": [
+      "safety-policy"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "70668d61fa03f115",
+    "title": "Tesla quietly sets up a company at German machine maker EMAG’s HQ",
+    "summary": "Tesla has registered a new German company whose business address is the headquarters of EMAG, a struggling machine-tool maker that builds production equipment for the gears inside humanoid robots. Neither company confirmed a deal. But the paper trail is hard to ignore, and it…",
+    "url": "https://electrek.co/2026/11/25/tesla-emag-germany-machining-company-optimus/",
+    "source": "Electrek (Tesla Optimus)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-25T21:00:40Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus"
+    ],
+    "via": "other",
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "d67bccbea50f4f84",
+    "title": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
+    "summary": "On 5 November, 10 teams descended upon a 21-hectare mock town in College Station, Texas, called Disaster City . They were there for a nine-day competition to see how well teams of robots and humans could navigate simulated catastrophes, like a market ravaged by a tornado or a…",
+    "url": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-25T15:00:03Z",
+    "category": "news",
+    "tags": [
+      "competitions",
+      "military-defense"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "8d24e07d6bddb3cb",
+    "title": "Overhead Safeguard for Humanoid Robots: CeiliX Showcases New Ceiling System at the Humanoids Summit in Silicon Valley",
+    "summary": "",
+    "url": "http://www.roboticstomorrow.com/news/2026/11/25/overhead-safeguard-for-humanoid-robots-ceilix-showcases-new-ceiling-system-at-the-humanoids-summit-in-silicon-valley/27437",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-25T13:46:12Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "79b9a1160f35dee4",
+    "title": "Before Buying a Humanoid Robot: Five Questions Every Factory Should Ask",
+    "summary": "",
+    "url": "http://www.roboticstomorrow.com/news/2026/11/24/before-buying-a-humanoid-robot-five-questions-every-factory-should-ask/27431",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-24T12:34:28Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "5ea391300ccd6496",
+    "title": "Teachy mini: a knowledge-based generative social robot for responsible tutoring in higher education",
+    "summary": "IntroductionGenerative social robots (GSRs) powered by large language models offer new possibilities for personalized tutoring in higher education, but also introduce risks related to misinformation, missing transparency, or reinforcing incorrect student responses. Prior work…",
+    "url": "https://www.frontiersin.org/articles/10.3389/frobt.2026.1968037",
+    "source": "Frontiers Robotics & AI",
+    "sourceCountry": "CH",
+    "publishedAt": "2026-11-24T00:55:32Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "4c13e3216fef1210",
+    "title": "Figure AI patents wearable system for teaching humanoid robots through human movement",
+    "summary": "Figure AI has filed a patent application for a wearable robotic system designed to capture human arm movements and use the resulting data to train humanoid robots or control them remotely in real time. The application, US 2026/0364774 A1, was published on November 19, 2026, and…",
+    "url": "https://roboticsandautomationnews.com/2026/11/23/figure-ai-patents-wearable-system-for-teaching-humanoid-robots-through-human-movement/107567",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-23T22:43:12Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "e465872a4d58baea",
+    "title": "XPeng to showcase humanoid robot and physical AI advances at AI Day 2026",
+    "summary": "XPeng, an automaker which is also becoming a physical AI company, will host its 2026 AI Day on November 25 in Guangzhou, China, showcasing its latest advances in physical AI, humanoid robotics and next-generation mobility technologies. Themed “Origin”, this year-end event marks…",
+    "url": "https://roboticsandautomationnews.com/2026/11/23/xpeng-to-showcase-humanoid-robot-and-physical-ai-advances-at-ai-day-2026/107497",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-23T15:41:51Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "8bc1d58f048b81b7",
+    "title": "Multiway Robotics showcases wheeled humanoid and autonomous forklifts at CeMAT Asia 2026",
+    "summary": "Multiway Robotics showcased five autonomous material handling solutions at CeMAT Asia 2026 in Shanghai, including a wheeled humanoid robot designed for flexible industrial operations. The exhibition, held from November 3 to 6, brought together logistics and automation companies…",
+    "url": "https://roboticsandautomationnews.com/2026/11/22/multiway-robotics-showcases-wheeled-humanoid-and-autonomous-forklifts-at-cemat-asia-2026/107492",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-22T21:48:50Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "5f6406ff558aca15",
+    "title": "From GTA 6 to robot fighting: Humanoid combat league prepares for Melbourne debut",
+    "summary": "The launch of Grand Theft Auto VI has once again demonstrated the enormous cultural influence of video games. But while millions of players explore Rockstar Games’ latest virtual world, another form of technologically driven entertainment is preparing to enter the real-world…",
+    "url": "https://roboticsandautomationnews.com/2026/11/22/from-gta-6-to-robot-fighting-humanoid-combat-league-prepares-for-melbourne-debut/107481",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-22T20:22:41Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "0318fd0919cf9042",
+    "title": "Boston Dynamics gives Atlas wheels to test new reinforcement learning capabilities",
+    "summary": "Boston Dynamics has released a new video showing its Atlas humanoid robot performing a series of unusual maneuvers, including rolling on wheels, sliding sideways and executing a 360-degree jump. The demonstration is part of a research project exploring how reinforcement learning…",
+    "url": "https://roboticsandautomationnews.com/2026/11/22/boston-dynamics-gives-atlas-wheels-to-test-new-reinforcement-learning-capabilities/107438",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-22T14:45:10Z",
+    "category": "news",
+    "tags": [
+      "locomotion",
+      "ai-for-robots"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "6033b813554c4d27",
+    "title": "KEENON Robotics Showcases Multi-Robot Collaboration and Explores Humanoid-Assisted Cleaning at ISSA 2026",
+    "summary": "",
+    "url": "http://www.roboticstomorrow.com/news/2026/11/20/keenon-robotics-showcases-multi-robot-collaboration-and-explores-humanoid-assisted-cleaning-at-issa-2026/27420",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-20T12:53:36Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "02883074b52cbd99",
+    "title": "Realbotix launches humanoid robots for education, wellness and companionship",
+    "summary": "Realbotix has launched a new range of humanoid robots designed for education, wellness and personal companionship, with the first units scheduled for delivery in the second half of 2027. The US-based robotics company has introduced two models through its Echo platform – which…",
+    "url": "https://roboticsandautomationnews.com/2026/11/19/realbotix-launches-echo-humanoid-robots-for-education-wellness-and-companionship/107339",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-19T14:51:35Z",
+    "category": "product",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "d9109bb9d6021cae",
+    "title": "Humanoids Summit Returns to Silicon Valley, Bringing Together Tesla Optimus and Global Leaders in Physical AI",
+    "summary": "The sixth global edition is expected to draw 3,000 attendees from 50 countries, featuring more than 75 speakers, nearly 100 exhibitors, and two conference tracks exploring the path to commercializing humanoid robotics.",
+    "url": "http://www.roboticstomorrow.com/news/2026/11/19/humanoids-summit-returns-to-silicon-valley-bringing-together-tesla-optimus-and-global-leaders-in-physical-ai/27415",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-19T13:04:40Z",
+    "category": "competition",
+    "tags": [
+      "tesla-optimus",
+      "ai-for-robots",
+      "competitions"
+    ],
+    "via": "other",
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "c576deee933d33b2",
+    "title": "SCHUNK spin-off for humanoid robot hands becomes TACTILIA Robotics",
+    "summary": "Since its founding at the beginning of the year, the tech spin-off from SCHUNK has advanced the development of its robotic hand platform and built the necessary structures at the new location in Munich.",
+    "url": "http://www.roboticstomorrow.com/news/2026/11/18/schunk-spin-off-for-humanoid-robot-hands-becomes-tactilia-robotics/27409",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-18T12:34:05Z",
+    "category": "news",
+    "tags": [
+      "hands-manipulation"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "9344a8699eaaa4c1",
+    "title": "Chinese robots learn from humans in tech hub Shenzhen",
+    "summary": "At a park refreshment stand in China's tech capital, Shenzhen, a humanoid robot grabs a cup and pulls a lever to form an ice cream spiral, then hands the customer their order.",
+    "url": "https://techxplore.com/news/2026-11-chinese-robots-humans-tech-hub.html",
+    "source": "Tech Xplore Robotics",
+    "sourceCountry": "IM",
+    "publishedAt": "2026-11-18T11:00:01Z",
+    "category": "news",
+    "tags": [
+      "hands-manipulation"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "b2a705588f5ad787",
+    "title": "Boston Dynamics and GlobalFoundries expand Spot operations and prepare to test Atlas humanoid",
+    "summary": "Boston Dynamics, a specialist in mobile robotics, and GlobalFoundries, a manufacturer of semiconductors, has announced an expansion of their collaboration to deploy Spot for autonomous enterprise asset management across GF’s global semiconductor fabs. Under the agreement, Spot…",
+    "url": "https://roboticsandautomationnews.com/2026/11/18/boston-dynamics-and-globalfoundries-expand-spot-operations-and-prepare-to-test-atlas-humanoid/107266",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-18T10:10:05Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "1e381a072e2351c6",
+    "title": "Boston Dynamics’ Atlas humanoid lands first non-automotive trial",
+    "summary": "Boston Dynamics’ Atlas humanoid robot will undergo its first trials outside the automotive industry at a major semiconductor manufacturer in early 2027.",
+    "url": "https://www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial",
+    "source": "The Robot Report",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-17T14:49:05Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "13b314b33d7afabe",
+    "title": "GXO and Apptronik plan rollout of up to 1,000 humanoid robots",
+    "summary": "GXO Logistics has signed an agreement with AI-powered robotics company Apptronik to expand development of Apptronik technology for deployment at scale through a Robotics-as-a-Service (RaaS) model. Patrick Kelleher, GXO CEO, says: “Humanoid robots are the latest evolution of…",
+    "url": "https://roboticsandautomationnews.com/2026/11/16/gxo-and-apptronik-plan-rollout-of-up-to-1000-humanoid-robots/107200",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-16T13:03:18Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots",
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "30524f61bb9ec228",
+    "title": "ROBOTERA Launches XHAND 1 Pro-U, Featured in NVIDIA’s GR00T 2 DexUMI Demonstration",
+    "summary": "Designed for dexterous manipulation, XHAND 1 Pro-U features a human-like configuration and a 16-degree-of-freedom (DoF) mechanical structure closely aligned with NVIDIA GEAR Lab's DexUMI exoskeleton.",
+    "url": "http://www.roboticstomorrow.com/news/2026/11/16/robotera-launches-xhand-1-pro-u-featured-in-nvidias-gr00t-2-dexumi-demonstration/27389",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-16T13:00:28Z",
+    "category": "product",
+    "tags": [
+      "hands-manipulation",
+      "robot-foundation-models"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "39d06ac9951051ce",
+    "title": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
+    "summary": "This article is brought to you by VicOne . VicOne identified an initial set of 28 zero-day findings in less than two days using AI-assisted research across software and tools supporting the Physical AI ecosystem. These include projects developed or maintained by Google, NVIDIA…",
+    "url": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-16T10:00:01Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots",
+      "safety-policy"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "7e54269b69651a42",
+    "title": "GITEX Global to showcase latest humanoid robots and physical AI technologies in Dubai",
+    "summary": "GITEX Global 2026 will introduce a dedicated robotics exhibition, GITEX World RobotiX, bringing together humanoid robot manufacturers, embodied AI developers and industrial automation companies in Dubai from December 8 to 11. Taking place at the Dubai Exhibition Centre in Expo…",
+    "url": "https://roboticsandautomationnews.com/2026/11/15/gitex-global-to-showcase-latest-humanoid-robots-and-physical-ai-technologies-in-dubai/107161",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-15T14:51:36Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots",
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "08806d4958ed6650",
+    "title": "Neura Robotics partners with E.ON to bring humanoid robots to energy infrastructure",
+    "summary": "Neura Robotics, E.ON and German energy company enviaM have announced a partnership to develop physical AI applications for electricity networks, with initial real-world trials planned for 2027. The collaboration will focus on using intelligent robots to inspect and monitor…",
+    "url": "https://roboticsandautomationnews.com/2026/11/14/neura-robotics-partners-with-e-on-to-bring-humanoid-robots-to-energy-infrastructure/107100",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-14T03:48:43Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "f3de42ecca31da8d",
+    "title": "Why Build a Humanoid Robot From the Sensor Up? The Thinking Behind GENTO’s CoRL 2026 Debut",
+    "summary": "At CoRL 2026 in Austin, GENTO showed humanoid robots and a new dexterous hand that sit on top of a stack Tianji Intelligence has been building since 2015, starting with a single component most people never see. Most conversations about humanoid robots start with the AI model.…",
+    "url": "https://roboticsandautomationnews.com/2026/11/13/why-build-a-humanoid-robot-from-the-sensor-up-the-thinking-behind-gentos-corl-2026-debut/107075",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-13T22:18:16Z",
+    "category": "product",
+    "tags": [
+      "hands-manipulation"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "7a88a8fe6c3cb282",
+    "title": "XPENG expands UK operations with new vehicles, robotaxis and humanoid robots",
+    "summary": "XPENG is taking its ambitions in the UK to the next level, setting out a long-term growth strategy that extends beyond expanding its electric vehicle presence to bringing its vision for physical AI to British consumers. At its first UK Brand Day, introduced by Brian Gu, vice…",
+    "url": "https://roboticsandautomationnews.com/2026/11/12/xpeng-expands-uk-operations-with-new-vehicles-robotaxis-and-humanoid-robots/107054",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-12T20:00:28Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "3cd1c09d79b64d7f",
+    "title": "Melexis Gives Humanoid Robots Sense of Touch with Its First Tactile Fingertip Module",
+    "summary": "",
+    "url": "http://www.roboticstomorrow.com/news/2026/11/12/melexis-gives-humanoid-robots-sense-of-touch-with-its-first-tactile-fingertip-module/27374",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-12T12:25:01Z",
+    "category": "news",
+    "tags": [
+      "hands-manipulation"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "a5b829d67ae48c00",
+    "title": "A quantitative fall threshold for graded unilateral motor-command attenuation in a simulated feedforward humanoid locomotion policy",
+    "summary": "Learned locomotion policies for humanoid robots are usually evaluated with all actuators and command channels intact, and how much one-sided degradation of their motor commands they tolerate without retraining is rarely quantified. We addressed this question entirely in physics…",
+    "url": "https://www.frontiersin.org/articles/10.3389/frobt.2026.1959239",
+    "source": "Frontiers Robotics & AI",
+    "sourceCountry": "CH",
+    "publishedAt": "2026-11-12T00:55:32Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware",
+      "locomotion"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "3e5308342a4d457c",
+    "title": "Oversonic Robotics takes RoBee R20 humanoid robot to Munich and Lisbon",
+    "summary": "Oversonic Robotics, an Italian company specializing in the design and manufacturing of cognitive and collaborative humanoid robots, is accelerating its international expansion, building on the experience gained with industrial customers across Europe. The company is present with…",
+    "url": "https://roboticsandautomationnews.com/2026/11/10/oversonic-robotics-takes-robee-r20-humanoid-robot-to-munich-and-lisbon/106938",
+    "source": "Robotics & Automation News",
+    "sourceCountry": "GB",
+    "publishedAt": "2026-11-10T15:58:20Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "971f6f49fb077086",
+    "title": "GITEX World RobotiX 2026 brings humanoid debuts and next-gen embodied Artificial Intelligence (AI) to Dubai",
+    "summary": "New launch showcase at GITEX GLOBAL advances the Physical AI phenomenon as global humanoid robot shipments surpass 22,000 in H1 2026",
+    "url": "http://www.roboticstomorrow.com/news/2026/11/10/gitex-world-robotix-2026-brings-humanoid-debuts-and-next-gen-embodied-artificial-intelligence-ai-to-dubai/27358",
+    "source": "RoboticsTomorrow",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-10T12:31:49Z",
+    "category": "product",
+    "tags": [
+      "ai-for-robots"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "195379aa7df783ab",
+    "title": "Can Agentic Robotics Solve Robotics’ Data-Scaling Problem?",
+    "summary": "Robotics companies are investing heavily in the belief that data will solve the most difficult problems in robotics. Once AI systems have ingested enough data from human demonstrations, the thinking goes, robots will be able to perform the vast majority of the manual tasks that…",
+    "url": "https://spectrum.ieee.org/agentic-robotics",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-09T14:00:02Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots",
+      "funding-business"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "ef479bb9008fc8b4",
+    "title": "Xiaomi’s humanoid robots work a full 8-hour shift in its EV factory",
+    "summary": "Xiaomi has released footage of its humanoid robots working a full 8-hour shift at its EV factory, sorting center console side covers for its cars. The company says the robots did it on their own, catching and fixing their own mistakes along the way. If that’s fully autonomous…",
+    "url": "https://electrek.co/2026/11/04/xiaomi-humanoid-robot-8-hour-shift-ev-factory/",
+    "source": "Electrek (Tesla Optimus)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-11-04T16:23:06Z",
+    "category": "news",
+    "tags": [
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "37742d3845ce7f7b",
+    "title": "Your Robot’s Safety Functions Already Work. What If the Input Lies?",
+    "summary": "This article is brought to you by VicOne . A mobile robot slows for someone in a hallway. A collaborative arm eases its movement as a worker approaches. A humanoid pauses to let a person pass. Each response depends on information about the robot or its surroundings: a distance…",
+    "url": "https://spectrum.ieee.org/ai-robot-safety-cybersecurity-vicone",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-10-27T16:14:39Z",
+    "category": "news",
+    "tags": [
+      "safety-policy"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "567d15812e934706",
+    "title": "IEEE-RAS Humanoids 2026 — Santa Clara, United States",
+    "summary": "Sun, 06 Dec 2026 · IEEE.",
+    "url": "https://robotics.world/events/ieee-ras-humanoids-2026",
+    "source": "Robotics.world Events",
+    "sourceCountry": "IT",
+    "publishedAt": "2026-10-22T16:33:16Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "8fe2ca76b28c6228",
+    "title": "Tesla pushes Optimus deliveries to late 2027, says hands still a problem",
+    "summary": "Elon Musk now says Tesla will start delivering Optimus humanoid robots to outside customers around the end of 2027. On Tesla’s Q3 2026 earnings call, he said the hands, the robot’s durability and its AI all still need work before then. Those are the same three problems every…",
+    "url": "https://electrek.co/2026/10/22/tesla-optimus-delivery-late-2027-hands-ai-problems/",
+    "source": "Electrek (Tesla Optimus)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-10-22T15:56:42Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus",
+      "hands-manipulation"
+    ],
+    "via": "other",
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "0de158413b07a5b4",
+    "title": "The Robot I Didn’t Expect to Build",
+    "summary": "Agility Robotics , the company I cofounded out of my robotics lab at Oregon State University in 2015, has just launched Digit 5 . It’s designed to be the first humanoid robot that can safely and economically do useful work at scale, allowing us to bring tens of thousands of…",
+    "url": "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-10-19T13:00:03Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "1c7f5e6b6e1a58d6",
+    "title": "Rivian’s Mind Robotics snags Doug Field, ex-Tesla and Ford EV chief",
+    "summary": "Doug Field, the engineer who ran Tesla’s Model 3 program and later Ford’s entire EV operation, is now president of Mind Robotics, the industrial robotics startup Rivian CEO RJ Scaringe spun out of Rivian last year. He lands at a company that has now raised more than $1 billion…",
+    "url": "https://electrek.co/2026/10/13/rivian-mind-robotics-doug-field-president-tesla-ford/",
+    "source": "Electrek (Tesla Optimus)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-10-13T19:40:31Z",
+    "category": "news",
+    "tags": [
+      "funding-business"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "6212462b6580cbb2",
+    "title": "Video Friday: Robot Decommissioning Takes a Fun Turn",
+    "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. CoRL 2026 : 9–12 November 2026…",
+    "url": "https://spectrum.ieee.org/video-friday-reachy-mini-raps",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-10-09T15:30:02Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "07416436afb3a2b3",
+    "title": "HiPHI: A Large-Scale Benchmark for High-Precision Human Motion and Object Interaction",
+    "summary": "This White Paper gives robotics researchers and engineers an overview of a new large-scale motion capture dataset built to close the data gap limiting humanoid robot learning. It also shows how policies trained on the dataset transfer to a real humanoid robot. What you will…",
+    "url": "https://content.knowledgehub.wiley.com/hiphi-a-large-scale-benchmark-for-high-precision-human-motion-and-object-interaction/",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-10-07T13:49:48Z",
+    "category": "research",
+    "tags": [
+      "ai-for-robots",
+      "research"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "589f46b203ce047a",
+    "title": "Atlas Robot’s New Hand May Outperform Humanlike Designs",
+    "summary": "Today, Boston Dynamics is announcing a redesigned hand for its Atlas robot . The previous generation could do some crazy superhuman things with its three fingers, but it was never intended for mass production in the tens or hundreds of thousands. Switching from research hardware…",
+    "url": "https://spectrum.ieee.org/robust-robot-hand",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-10-01T14:40:12Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware",
+      "hands-manipulation",
+      "production-deployment"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "c3745df1a4b49ca6",
+    "title": "Tesla ramps Optimus to hundreds a week, but the robots can’t generalize",
+    "summary": "Tesla is now building several hundred Optimus humanoid robots per week at Fremont, roughly 10 times its Q2 output, according to a new report. But the robots coming off the line still can’t handle generalized tasks – limiting their usefulness. The report also describes fragile…",
+    "url": "https://electrek.co/2026/09/25/tesla-optimus-production-ramp-hands-ai-generalization-problems/",
+    "source": "Electrek (Tesla Optimus)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-09-25T14:45:34Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus"
+    ],
+    "via": "other",
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "0732e90fcdeaf797",
+    "title": "Rethinking Robot Safety in the Age of AI",
+    "summary": "This article is brought to you by VicOne . Robot safety has traditionally asked: Can a machine remain safe when something goes wrong? Physical AI raises a harder question: Can a machine remain safe when an attacker changes what it sees, decides, or does even when nothing appears…",
+    "url": "https://spectrum.ieee.org/physical-ai-robot-cybersecurity-vicone",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-09-16T16:51:02Z",
+    "category": "news",
+    "tags": [
+      "ai-for-robots",
+      "safety-policy"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "0ff952cb1de379e8",
+    "title": "Digit 5 May Be the First Humanoid Robot Worker That’s Truly Safe",
+    "summary": "Despite the recent deluge of videos of humanoid robots doing backflips and kung fu, the actual pace of progress towards humanoids that can do economically viable jobs at scale has at times seemed a bit plodding. There are some good reasons for this : A humanoid robot needs to be…",
+    "url": "https://spectrum.ieee.org/humanoid-robot-safety",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-09-15T15:22:30Z",
+    "category": "news",
+    "tags": [
+      "humanoid-hardware"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "492c9e0e67e9d6ab",
+    "title": "Video Friday: Humanoid Robot Takes On Monkey Bars",
+    "summary": "Video Friday is your weekly selection of awesome robotics videos, collected by your friends at IEEE Spectrum robotics. We also post a weekly calendar of upcoming robotics events for the next few months. Please send us your events for inclusion. Humanoids Summit Seoul : 22–23…",
+    "url": "https://spectrum.ieee.org/video-friday-disaster-response-robots",
+    "source": "IEEE Spectrum Robotics",
+    "sourceCountry": "US",
+    "publishedAt": "2026-09-11T15:30:04Z",
+    "category": "news",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "f6036e9f2e53d705",
+    "title": "Tesla says FSD v15 is a ‘step-change,’ Optimus sells in 2027",
+    "summary": "Tesla laid out an updated timeline for Full Self-Driving, its Cybercab, and the Optimus robot in a recent meeting with JPMorgan at its Fremont factory. The bank walked away with claims that FSD v15 is a “step-change,” that today’s HW4 computer can handle unsupervised driving…",
+    "url": "https://electrek.co/2026/08/20/tesla-jpmorgan-fremont-fsd-v15-hw4-optimus-2027/",
+    "source": "Electrek (Tesla Optimus)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-08-20T19:37:11Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus",
+      "production-deployment"
+    ],
+    "via": "other",
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "a70ce721ea64b3bf",
+    "title": "Best Custom Humanoid Robot Voting",
+    "summary": "Dear Teams, We know that developing your own robots is a challenging endeavor that not many teams attempt. With the Best Custom Humanoid Robot Award, we want to honor this work and support the development of custom robots in our new league. In total, four of the best-performing…",
+    "url": "https://hsl.robocup.org/2026/07/05/best-custom-humanoid-robot-voting/",
+    "source": "RoboCup Humanoid Soccer League",
+    "sourceCountry": null,
+    "publishedAt": "2026-07-05T02:23:34Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "917a7928335bd8df",
+    "title": "OC/TC Voting",
+    "summary": "Dear teams, voting is now open for the TC and OC and will remain open until 10am on July 4. Only one vote is permitted per team and should be completed by your team leader. You may vote for up to 3 nominees. If you cast a vote before 10pm on July 3, you must […]",
+    "url": "https://hsl.robocup.org/2026/07/03/oc-tc-voting/",
+    "source": "RoboCup Humanoid Soccer League",
+    "sourceCountry": null,
+    "publishedAt": "2026-07-03T13:01:21Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "93eb357ed023494c",
+    "title": "Reopened OC/TC Nominations",
+    "summary": "Dear teams, We are re-opening TC/OC nominations. If you would like to nominate or self-nominate for either committee, you have until 8pm tonight to do so. New nominees will be given a brief chance to introduce themselves at the team leader meeting tonight. Form Importantly…",
+    "url": "https://hsl.robocup.org/2026/07/03/reopened-oc-tc-nominations/",
+    "source": "RoboCup Humanoid Soccer League",
+    "sourceCountry": null,
+    "publishedAt": "2026-07-03T08:19:21Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "2fcb20691ba23d8c",
+    "title": "GameController and message limit",
+    "summary": "Dear HSL Team,This announcement is in relation to Packet transmission limits.We are reminding teams that GameController reports the number of packets remaining in the team’s message budget. It is expected that teams use this information to respect the packet limit.…",
+    "url": "https://hsl.robocup.org/2026/07/03/gamecontroller-and-message-limit/",
+    "source": "RoboCup Humanoid Soccer League",
+    "sourceCountry": null,
+    "publishedAt": "2026-07-03T08:12:42Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "63b985c860b600d4",
+    "title": "Elon Musk shuts down ‘4D chess’ theory on Tesla Optimus production",
+    "summary": "Elon Musk has directly rejected a popular fan theory that Tesla is secretly further ahead on Optimus than it lets on, warning instead that production of its humanoid robot “will be extremely slow at first.” The comment cuts against a bullish narrative that Tesla’s quiet stretch…",
+    "url": "https://electrek.co/2026/07/02/musk-shuts-down-optimus-4d-chess-theory/",
+    "source": "Electrek (Tesla Optimus)",
+    "sourceCountry": "US",
+    "publishedAt": "2026-07-02T15:26:37Z",
+    "category": "news",
+    "tags": [
+      "tesla-optimus"
+    ],
+    "via": "other",
+    "robotIds": [
+      "tesla"
+    ],
+    "oemIds": [
+      "tesla"
+    ]
+  },
+  {
+    "id": "f1a279c7ca2e5142",
+    "title": "Open Research Challenge Voting",
+    "summary": "Please rank the following contributions from the one that best fulfills the requirements to the one that fulfills them the least. The Borda count method will be used to calculate the final ranking. Only vote if you have listened to most presentations and vote only on those you…",
+    "url": "https://hsl.robocup.org/2026/07/02/open-research-challenge-voting/",
+    "source": "RoboCup Humanoid Soccer League",
+    "sourceCountry": null,
+    "publishedAt": "2026-07-02T03:22:47Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "5b52a0091d44c2a6",
+    "title": "Open Research Challenge",
+    "summary": "The Open Research Challenge will take place on Field J at 4:00 PM. Presenting teams must evaluate other teams based on the official rules, with a limit of one evaluation per team. Non-presenting teams are also encouraged to watch and evaluate, but please only fill out the…",
+    "url": "https://hsl.robocup.org/2026/07/01/open-research-challenge/",
+    "source": "RoboCup Humanoid Soccer League",
+    "sourceCountry": null,
+    "publishedAt": "2026-07-01T04:57:05Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "ef9a442f38ebc360",
+    "title": "Schedule",
+    "summary": "The schedule for RoboCup 2026 has now been published here. Due to using Swiss system, we are not able to fill all games out yet and have to update the schedule after each round. Therefore, you should make sure to regularly check if there is any new information on it.",
+    "url": "https://hsl.robocup.org/2026/07/01/schedule/",
+    "source": "RoboCup Humanoid Soccer League",
+    "sourceCountry": null,
+    "publishedAt": "2026-07-01T03:33:16Z",
+    "category": "competition",
+    "tags": [
+      "locomotion",
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "8f5fa151b595d970",
+    "title": "Field bookings",
+    "summary": "HSL Field Bookings are live here. Remember that your team is limited to 2 future bookings at a time. As soon as that time passes, you can book additional slots.",
+    "url": "https://hsl.robocup.org/2026/07/01/field-bookings/",
+    "source": "RoboCup Humanoid Soccer League",
+    "sourceCountry": null,
+    "publishedAt": "2026-07-01T03:10:36Z",
+    "category": "competition",
+    "tags": [
+      "competitions"
+    ],
+    "via": "other"
+  },
+  {
+    "id": "168bd2e7912a1f30",
+    "title": "Committee nominations",
+    "summary": "Dear HSL Teams, TLDR: This is a call for nominations to the HSL organising committee (OC) and technical committee (TC). Without the work that these committees do, RoboCup HSL would not be possible. We ask that all teams nominate candidates for the committees. This year, we are…",
+    "url": "https://hsl.robocup.org/2026/07/01/committee-nominations/",
+    "source": "RoboCup Humanoid Soccer League",
+    "sourceCountry": null,
+    "publishedAt": "2026-07-01T03:07:09Z",
+    "category": "competition",
+    "tags": [
+      "locomotion",
+      "competitions"
+    ],
+    "via": "other"
+  }
+]

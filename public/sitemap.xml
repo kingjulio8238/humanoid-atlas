@@ -7,6 +7,43 @@
   <url><loc>https://www.humanoids.fyi/network</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.humanoids.fyi/buildout</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
 
+  <!-- Competitions -->
+  <url><loc>https://www.humanoids.fyi/competitions</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.humanoids.fyi/news</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/agibot-world-challenge-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/beijing-humanoid-half-marathon-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/beijing-humanoid-half-marathon-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/cmg-mecha-fighting-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/eth-hack-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/fira-hurocup-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/fira-hurocup-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/humanoid-hack-tokyo-2-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/irc-2026-mart-humanoid</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/kitakyushu-physical-ai-hackathon-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/rek-0-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/rek-1-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/rek-2-1-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/rek-2-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/rek-america-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/rek-deathmatch-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/rek-human-vs-robot-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/rek-tokyo-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/robo-one-43-2024</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/robo-one-44-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/robo-one-45-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/robocup-german-open-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/robocup-german-open-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/robocup-hsl-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/robocup-humanoid-2024</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/robocup-humanoid-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/robocup-spl-2024</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/robocup-spl-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/roboleague-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/ufb-1-automata-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/ufb-season-1-actuate-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/whrg-2025</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.humanoids.fyi/competitions/whrg-2026</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+
   <!-- Hardware -->
   <url><loc>https://www.humanoids.fyi/hardware/sensors</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.humanoids.fyi/hardware/compute</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>

@@ -1,0 +1,4364 @@
+{
+  "id": "whrg-2026",
+  "name": "2nd World Humanoid Robot Games",
+  "seriesId": "whrg",
+  "seriesName": "World Humanoid Robot Games",
+  "year": 2026,
+  "startDate": "2026-08-22",
+  "endDate": "2026-08-26",
+  "location": {
+    "city": "Beijing",
+    "country": "CN",
+    "venue": "National Speed Skating Oval (Ice Ribbon)"
+  },
+  "organizers": [
+    "World Humanoid Robot Games Organizing Committee"
+  ],
+  "sources": [
+    {
+      "label": "Official site",
+      "url": "https://www.whrgoc.com/"
+    },
+    {
+      "label": "Organising committee announcements API",
+      "url": "https://www.whrgoc.com/announcements"
+    },
+    {
+      "label": "english.beijing.gov.cn, 28 Aug 2026",
+      "url": "https://english.beijing.gov.cn/beijinginfo/sci/latesttrends/202608/t20260828_4840947.html"
+    },
+    {
+      "label": "Xinhua, 27 Aug 2026 (666 teams, 16 countries, 51 competitions)",
+      "url": "https://english.news.cn/20260827/0d8face34b554948afc0a9ca618523f4/c.html"
+    },
+    {
+      "label": "RCAP Beijing Masters 2026 award sheet (football podiums)",
+      "url": "https://bjm2026.robocupap.org/wp-content/2026/2A1.%20RCAP-BJM_Award_Major_Humanoid.pdf"
+    },
+    {
+      "label": "Official rules (first batch), 21 Apr 2026, section 1.3.4 '400米障碍'",
+      "url": "https://www.whrgoc.com/resources/uploads/20260421/1776757128600097573.pdf"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "athletics-100m-large",
+      "name": "100 metres (large group)",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 田径-100米（大型组）决赛.\nOfficial PDF is image-based (pdftotext produced no table). Places and times were read from the rendered official sheet dated 2026-08-26 20:20, created 20:23.\nThe sheet does not name the robot model. Some news articles attribute the 8.64 s winning time to a Tiangong Ultra; that model is not on the official sheet.\nEnglish beijing.gov.cn (2026-08-28) independently reports Tianjiao Team 8.64 s in the large-group 100 m."
+    },
+    {
+      "id": "athletics-100m-small",
+      "name": "100 metres (small group)",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 田径-100米（小型组）决赛.\nOfficial PDF is image-based. Places and times were read from the official sheet dated 2026-08-26 20:15, created 20:17.\nenglish.beijing.gov.cn reports Tianxiao Team 11.98 s in the small-group 100 m, matching this sheet.\nTiangong (bib 001) is listed as DNF (未完成比赛) and has no place."
+    },
+    {
+      "id": "athletics-400m-large",
+      "name": "400 metres (large group)",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 田径-400米（大型组）决赛."
+    },
+    {
+      "id": "athletics-400m-small",
+      "name": "400 metres (small group)",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 田径-400米（小型组）决赛.\nPlaces 3 and 4 include a 30.00 s penalty (罚时) already reflected in the listed official time.\nenglish.beijing.gov.cn attributes the small-group 45.66 s win to 'Tiangong Omni'. The official sheet lists the team as 天工 (Beijing Humanoid Robot Innovation Center) and does not name the model."
+    },
+    {
+      "id": "athletics-1500m",
+      "name": "1,500 metres",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 田径-1500米决赛."
+    },
+    {
+      "id": "athletics-4x100",
+      "name": "4 × 100 metres relay (open)",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 公开组4×100米接力决赛.\nThe official one-page announcement lists only the winning team. Silver and bronze were not published on this sheet."
+    },
+    {
+      "id": "athletics-100m-obstacle",
+      "name": "100 metres obstacle race",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 田径-100米障碍决赛 (100米障碍 = obstacle race, not hurdles).\nSome news reports said AGIBOT's X2 won the 100 m obstacle race. The official sheet lists 深圳智元赛队 (AGIBOT Shenzhen) first; the robot model is not named on the sheet."
+    },
+    {
+      "id": "athletics-400m-obstacle",
+      "name": "400 metres obstacle race",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 田径-400米障碍决赛.\nId renamed from athletics-400m-hurdles in v0.5. The organiser's own documents call it 400米障碍, an obstacle course like the 100 m event: official rules (first batch, 21 Apr 2026, §1.3.4) describe a 400 m by 3 m two-lane course with 16 obstacles (continuous hurdles are only obstacle 1); the committee's rule announcement lists '100米障碍、400米障碍' side by side; CCTV quotes the track-and-field chief calling it an upgrade of the 100 m obstacle race. Result sheet title: 田径-400米障碍决赛成绩公告."
+    },
+    {
+      "id": "athletics-high-jump-standing",
+      "name": "Standing high jump (open)",
+      "category": "field",
+      "unit": "m",
+      "scoringNotes": "Chinese name: 公开组原地跳高决赛."
+    },
+    {
+      "id": "athletics-long-jump",
+      "name": "Long jump",
+      "category": "field",
+      "unit": "m",
+      "scoringNotes": "Chinese name: 田径跳远决赛.\nPlaces 3 and 4 are both listed at 7.19 m; the official sheet ranks 天工 3rd and 天骁队 4th."
+    },
+    {
+      "id": "athletics-standing-long-jump",
+      "name": "Standing long jump",
+      "category": "field",
+      "unit": "m",
+      "scoringNotes": "Chinese name: 田径-立定跳远决赛."
+    },
+    {
+      "id": "wushu-taijiquan",
+      "name": "Wushu — taijiquan",
+      "category": "performance",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 武术太极拳决赛.\nSome news reports said AGIBOT's A3 won tai chi. The official sheet lists 上海智元队 first with 40.5 points; the robot model is not named."
+    },
+    {
+      "id": "gymnastics-floor",
+      "name": "Freestyle gymnastics (floor)",
+      "category": "performance",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 体操-自由体操.\npdftotext dropped some characters in later rows; podium rows are clear."
+    },
+    {
+      "id": "tug-of-war-lightweight",
+      "name": "Tug of war — lightweight",
+      "category": "other",
+      "scoringNotes": "Chinese name: 拔河-轻量级决赛.\nThe official sheet lists team names and ranks but no numerical mark."
+    },
+    {
+      "id": "tug-of-war-heavyweight",
+      "name": "Tug of war — heavyweight",
+      "category": "other",
+      "scoringNotes": "Chinese name: 拔河-重量级决赛."
+    },
+    {
+      "id": "pentathlon",
+      "name": "Combined pentathlon",
+      "category": "other",
+      "scoringNotes": "Chinese name: 综合五项-决赛.\nOfficial sheet lists tasks completed, per-task times, total time and a weight coefficient (all listed teams 0.5). Ranking is as printed, not recomputed."
+    },
+    {
+      "id": "football-5v5-large",
+      "name": "Five-a-side football (large robot group)",
+      "category": "football",
+      "scoringNotes": "Chinese name: 足球5V5大型组.\nNo whrgoc.com finals PDF for football exists among the 85 organising-committee announcements (only the 17 Aug 2026 qualifying-teams notice). The podium is taken from the RCAP Beijing Masters award sheet (held together with the Games), Tsinghua University and press. Final: Tsinghua 10:1 SPQR; semifinal: Tsinghua 7:1 over China Agricultural University's team (Tsinghua release).\nGroup stage and knockout details are not transcribed."
+    },
+    {
+      "id": "football-5v5-medium",
+      "name": "Five-a-side football (medium robot group)",
+      "category": "football",
+      "scoringNotes": "Chinese name: 足球5V5中型组.\nRCAP Beijing Masters / WHRG podium. No whrgoc.com finals PDF in the archive.\nSource conflict kept apart: the separate RoboCup 2026 Incheon Middle Division (hsl.robocup.org) had Rhoban third; the Beijing event podium is whIRLwind Amsterdam third (RCAP award sheet, team report, Xinhua for the winner)."
+    },
+    {
+      "id": "football-3v3-u19-medium",
+      "name": "Three-a-side football (U19, medium robot group)",
+      "category": "football",
+      "scoringNotes": "Chinese name: 足球3V3 U19中型组 (new school-age category, fully autonomous).\nNo whrgoc.com finals PDF in the archive. Gold is confirmed by Beijing Daily (school release). Silver and bronze rest on a single secondary ledger (robodoor.net) and are flagged in the rows."
+    },
+    {
+      "id": "table-tennis",
+      "name": "Table tennis",
+      "category": "other",
+      "scoringNotes": "Chinese name: 乒乓球小组赛成绩公告 / 淘汰赛成绩公告 (one PDF, 2 pages).\nGroup stage: Groups A–D, top two advance; quarterfinals, semifinals, final and third-place match are on the bracket page. Set scores on the bracket are printed from the upper bracket entry's side, so a winner's own set scores are the reverse of the printed pair when the lower entry won."
+    },
+    {
+      "id": "combat-free-40kg",
+      "name": "Freestyle combat — 40 kg class",
+      "category": "combat",
+      "scoringNotes": "Chinese name: 自由搏击（40KG级）成绩公告 (bracket scan).\n24 entrants, 0 disqualified (sheet). Venue: National Speed Skating Oval. The sheet lists places 1–4; bronze is assigned to place 3 only. Place 4 is printed separately and gets no medal here."
+    },
+    {
+      "id": "combat-free-58kg",
+      "name": "Freestyle combat — 58 kg class",
+      "category": "combat",
+      "scoringNotes": "Chinese name: 自由搏击（58KG级）成绩公告 (bracket scan).\n14 entrants, 0 disqualified (sheet). Venue: National Speed Skating Oval. The sheet lists places 1–4; bronze is assigned to place 3 only. Place 4 is printed separately and gets no medal here."
+    },
+    {
+      "id": "combat-free-80kg",
+      "name": "Freestyle combat — 80 kg class",
+      "category": "combat",
+      "scoringNotes": "Chinese name: 自由搏击（80KG级）成绩公告 (bracket scan).\n8 entrants, 0 disqualified (sheet). Venue: National Speed Skating Oval. The sheet lists places 1–4; bronze is assigned to place 3 only. Place 4 is printed separately and gets no medal here."
+    },
+    {
+      "id": "weightlifting-heavyweight",
+      "name": "Weightlifting — heavyweight (robot mass 40–80 kg)",
+      "category": "other",
+      "unit": "kg",
+      "scoringNotes": "Chinese name: 举重项目-重量级决赛 (image-based PDF, read visually).\nTotal in kg as printed; three attempt cells per team. The sheet does not say whether each attempt succeeded and 2nd/3rd are both 15 kg (sheet order kept). Seven teams are marked DNS and are not listed here. A lightweight weightlifting event is in the programme but no result sheet was found."
+    },
+    {
+      "id": "wushu-routine-optional",
+      "name": "Wushu routine — optional boxing form",
+      "category": "performance",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 武术套路-自选拳术-名次公告 (image-based PDF, read visually). 17 ranked teams, event code WUS-OPT-O. Podium only transcribed."
+    },
+    {
+      "id": "dance-cheerleading",
+      "name": "Dancesport — cheerleading (open)",
+      "category": "performance",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 体育舞蹈-啦啦操-开放 决赛成绩单. Nine judges, final score as printed; podium transcribed."
+    },
+    {
+      "id": "dance-ballroom",
+      "name": "Dancesport — international standard ballroom (open)",
+      "category": "performance",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 体育舞蹈-国际标准舞-开放 决赛成绩单. Nine judges, final score as printed; podium transcribed. Several teams are marked 弃权 (withdrawn)."
+    },
+    {
+      "id": "dance-street",
+      "name": "Street dance (open)",
+      "category": "performance",
+      "scoringNotes": "Chinese name: 街舞-街舞-开放 决赛成绩单 / 淘汰赛季军赛成绩单.\nKnockout decided by audience/judge votes (票数), not a numeric score; round-1 votes are printed as displayMark. Earlier rounds (32→16, 16→8, 8→4, 4→2) are separate PDFs and not transcribed."
+    },
+    {
+      "id": "throwing-wheeled",
+      "name": "Pitch-pot throwing (投壶) — wheeled group",
+      "category": "other",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 投壶-轮式组-轮式 决赛成绩单. Task score = final score as printed; ties on 15.000 were separated by a play-off (附加赛) listed in the notes."
+    },
+    {
+      "id": "throwing-legged",
+      "name": "Pitch-pot throwing (投壶) — legged group",
+      "category": "other",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 投壶-足式组-足式 决赛成绩单. Only the winner scored; places 2 and 3 have no valid task score ('无有效任务分') and are given as printed with no medal assigned here."
+    },
+    {
+      "id": "scenario-hotel-guest-service",
+      "name": "Hotel scenario — guest service",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 酒店场景-宾客服务岗-决赛成绩公告.\nFinal sheet dated 2026-08-16/17 (Beijing). Corrected on 2026-08-23: the original ranked Simbot战队 first; the 20 Aug fairness notice declared its result invalid (missed the post-race review). Corrected sheet used.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-emergency-fire-rescue",
+      "name": "Emergency scenario — fire rescue",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 应急场景-消防救援岗-决赛成绩公告.\nFinal sheet 2026-08-16/17. Corrected on 2026-08-23: the original ranked 优理奇暗码觉醒队 first; the 20 Aug fairness notice declared its result invalid. Corrected sheet used.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-home-housekeeping",
+      "name": "Home scenario — housekeeping",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 家庭场景-家政服务岗-决赛成绩公告.\nFinal sheet 2026-08-18/20. Corrected on 2026-08-23: the original ranked 凌霄筑梦 first (308 pts); the 22 Aug notice declared its result invalid (task completion not reproduced). Corrected sheet used.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-library-book-sorting",
+      "name": "Library scenario — book sorting",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 图书馆场景-图书整理岗-决赛成绩公告.\nFinal sheet 2026-08-16/18.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-garden-park-management",
+      "name": "Garden scenario — park management",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 园林场景-园区管理岗-决赛成绩公告.\nFinal sheet 2026-08-19. The first six teams all show a final score of 300.000; the sheet order (by time used) is kept.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-emergency-response",
+      "name": "Emergency scenario — emergency response",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 应急场景-应急处突岗-决赛成绩公告.\nFinal sheet 2026-08-23.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-catering-food-preparation",
+      "name": "Catering scenario — food preparation",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 餐饮场景-餐饮制售岗-决赛成绩公告.\nFinal sheet 2026-08-23.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-office-general-service",
+      "name": "Office scenario — general service",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 办公场景-综合服务岗-决赛成绩公告.\nFinal sheet 2026-08-24.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-industrial-packing-storage",
+      "name": "Industrial scenario — packing and storage",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 工业场景-打包入库岗-决赛成绩公告.\nFinal sheet 2026-08-24.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-ev-charging",
+      "name": "New-energy vehicle charging scenario — smart charging service",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 新能源汽车充电场景-智慧充电服务岗-决赛成绩公告.\nFinal sheet 2026-08-24. First and second both 300.000; sheet order (by time) kept.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-industrial-assembly-loading",
+      "name": "Industrial scenario — assembly and loading",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 工业场景-装配上料岗-决赛成绩公告.\nFinal sheet 2026-08-25. 华工智元·具能队 is printed as 成绩无效 (invalid) and a 26 Aug notice confirms it (target completion rate not reached on replay); it is not ranked and not listed here.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "scenario-retail-service",
+      "name": "Supermarket scenario — retail service",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 商超场景-零售服务岗-决赛成绩公告.\nFinal sheet 2026-08-25. The top three all show 300.000; sheet order (by time) kept.\nFinal score = task score minus penalties, multiplied by the weight coefficient (权重系数; 0.5 or 1.0) as printed. Podium only transcribed. Robot models are not named on the sheets."
+    },
+    {
+      "id": "dexterous-hand-block-building",
+      "name": "Dexterous hand special — block building",
+      "category": "other",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 灵巧手专项赛-积木搭建-决赛成绩公告.\nRanked by blocks completed then time as printed; weight coefficient shown. All three podium teams completed 20 blocks.\nPodium only transcribed. Robot models and hands are not named on the sheets."
+    },
+    {
+      "id": "dexterous-hand-powder-weighing",
+      "name": "Dexterous hand special — powder weighing",
+      "category": "other",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 灵巧手专项赛-粉末称量-决赛成绩公告.\nSheet prints only deduction, time and coefficient; ranking criterion (likely accuracy) is not stated, so rank is as printed and time is not used to re-rank.\nPodium only transcribed. Robot models and hands are not named on the sheets."
+    },
+    {
+      "id": "dexterous-hand-tweezers-beans",
+      "name": "Dexterous hand special — tweezers bean picking",
+      "category": "other",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 灵巧手专项赛-镊子夹豆-决赛成绩公告.\nFinal score = task score × weight coefficient.\nPodium only transcribed. Robot models and hands are not named on the sheets."
+    },
+    {
+      "id": "dexterous-hand-power-tool-assembly",
+      "name": "Dexterous hand special — power tool assembly",
+      "category": "other",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 灵巧手专项赛-电动工具装配-决赛成绩公告.\nFinal score = task score × weight coefficient.\nPodium only transcribed. Robot models and hands are not named on the sheets."
+    },
+    {
+      "id": "dexterous-hand-nail-fixing",
+      "name": "Dexterous hand special — nail fixing",
+      "category": "other",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 灵巧手专项赛-钉钉固定-决赛成绩公告.\nFinal score = task score × weight coefficient. Ties on 9.000 were separated by an overtime round (加时赛) as printed.\nPodium only transcribed. Robot models and hands are not named on the sheets."
+    },
+    {
+      "id": "dexterous-hand-unpacking",
+      "name": "Dexterous hand special — unboxing and unpacking",
+      "category": "other",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 灵巧手专项赛-拆箱拆包-决赛成绩公告.\nFinal score = task score × weight coefficient. Ties on 2.500 were separated by an overtime round as printed.\nPodium only transcribed. Robot models and hands are not named on the sheets."
+    },
+    {
+      "id": "dexterous-hand-cable-connection",
+      "name": "Dexterous hand special — cable connection",
+      "category": "other",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 灵巧手专项赛-线缆连接-决赛成绩公告.\nFinal score = task score × weight coefficient. The first four teams all show 4.000; sheet order (by time) kept.\nPodium only transcribed. Robot models and hands are not named on the sheets."
+    },
+    {
+      "id": "dexterous-hand-bottle-opening",
+      "name": "Dexterous hand special — bottle opening and lid prying",
+      "category": "other",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 灵巧手专项赛-开瓶撬盖-决赛成绩公告.\nFinal score = task score × weight coefficient.\nPodium only transcribed. Robot models and hands are not named on the sheets."
+    }
+  ],
+  "results": [
+    {
+      "id": "whrg-2026-athletics-100m-large-1",
+      "disciplineId": "athletics-100m-large",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天骄队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787750704869021693.pdf"
+        }
+      ],
+      "value": 8.64,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骄队",
+      "notes": "Organization: 情感智能应用联合实验室（北京大学——北京人形机器人创新中心）.\nStart number / bib: 016."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-large-2",
+      "disciplineId": "athletics-100m-large",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "天骁队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787750704869021693.pdf"
+        }
+      ],
+      "value": 8.65,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骁队",
+      "notes": "Organization: 养老护理机器人联合实验室（河北工业大学-北京人形机器人创新中心）.\nStart number / bib: 017."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-large-3",
+      "disciplineId": "athletics-100m-large",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "风火闪电队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787750704869021693.pdf"
+        }
+      ],
+      "value": 8.83,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "风火闪电队",
+      "notes": "Organization: 深圳荣耀智慧科技开发有限公司.\nStart number / bib: 078."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-large-4",
+      "disciplineId": "athletics-100m-large",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "飞雷神",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787750704869021693.pdf"
+        }
+      ],
+      "value": 8.85,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "飞雷神",
+      "notes": "Organization: 北京荣耀终端有限公司.\nStart number / bib: 099."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-large-5",
+      "disciplineId": "athletics-100m-large",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "惊鸿动力队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787750704869021693.pdf"
+        }
+      ],
+      "value": 8.87,
+      "unit": "s",
+      "valueKind": "time",
+      "unlistedRobot": true,
+      "teamName": "惊鸿动力队",
+      "notes": "Organization: 北京耀昇终端有限公司.\nStart number / bib: 148."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-small-1",
+      "disciplineId": "athletics-100m-small",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天骁队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787750734894085581.pdf"
+        }
+      ],
+      "value": 11.98,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骁队",
+      "notes": "Organization: 养老护理机器人联合实验室（河北工业大学-北京人形机器人创新中心）.\nStart number / bib: 017."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-small-2",
+      "disciplineId": "athletics-100m-small",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "天卓队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787750734894085581.pdf"
+        }
+      ],
+      "value": 12.16,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天卓队",
+      "notes": "Organization: 工业具身智能机器人联合实验室（华中科技大学-北京人形机器人创新中心）.\nStart number / bib: 015."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-small-3",
+      "disciplineId": "athletics-100m-small",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "荣耀双驰战队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787750734894085581.pdf"
+        }
+      ],
+      "value": 12.19,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "荣耀双驰战队",
+      "notes": "Organization: 上海荣耀智慧科技开发有限公司.\nStart number / bib: 092."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-small-4",
+      "disciplineId": "athletics-100m-small",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "天骄队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787750734894085581.pdf"
+        }
+      ],
+      "value": 12.35,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骄队",
+      "notes": "Organization: 情感智能应用联合实验室（北京大学——北京人形机器人创新中心）.\nStart number / bib: 016."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-small-5",
+      "disciplineId": "athletics-100m-small",
+      "rank": null,
+      "medal": null,
+      "status": "dnf",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787750734894085581.pdf"
+        }
+      ],
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Organization: 北京人形机器人创新中心有限公司.\nStart number / bib: 001.\nDid not finish\nNo place number on the official sheet."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-large-1",
+      "disciplineId": "athletics-400m-large",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498892357039182.pdf"
+        }
+      ],
+      "value": 38.15,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Organization: 北京人形机器人创新中心有限公司.\nStart number / bib: 001."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-large-2",
+      "disciplineId": "athletics-400m-large",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "追风仔仔",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498892357039182.pdf"
+        }
+      ],
+      "value": 39.45,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "追风仔仔",
+      "notes": "Organization: 荣耀终端股份有限公司.\nStart number / bib: 088."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-large-3",
+      "disciplineId": "athletics-400m-large",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "惊鸿动力队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498892357039182.pdf"
+        }
+      ],
+      "value": 39.66,
+      "unit": "s",
+      "valueKind": "time",
+      "unlistedRobot": true,
+      "teamName": "惊鸿动力队",
+      "notes": "Organization: 北京耀昇终端有限公司.\nStart number / bib: 148."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-large-4",
+      "disciplineId": "athletics-400m-large",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "荣耀双驰战队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498892357039182.pdf"
+        }
+      ],
+      "value": 40.08,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "荣耀双驰战队",
+      "notes": "Organization: 上海荣耀智慧科技开发有限公司.\nStart number / bib: 092."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-small-1",
+      "disciplineId": "athletics-400m-small",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498941971008277.pdf"
+        }
+      ],
+      "value": 45.66,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Organization: 北京人形机器人创新中心有限公司.\nStart number / bib: 001.\nRobot model: Tiangong Omni (not confirmed)."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-small-2",
+      "disciplineId": "athletics-400m-small",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "风火闪电队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498941971008277.pdf"
+        }
+      ],
+      "value": 48.47,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "风火闪电队",
+      "notes": "Organization: 深圳荣耀智慧科技开发有限公司.\nStart number / bib: 078."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-small-3",
+      "disciplineId": "athletics-400m-small",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "天骁队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498941971008277.pdf"
+        }
+      ],
+      "value": 74.8,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骁队",
+      "notes": "Organization: 养老护理机器人联合实验室.\nStart number / bib: 017.\nIncludes 30.00 s penalty"
+    },
+    {
+      "id": "whrg-2026-athletics-400m-small-4",
+      "disciplineId": "athletics-400m-small",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "天骄队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498941971008277.pdf"
+        }
+      ],
+      "value": 76.02,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骄队",
+      "notes": "Organization: 情感智能应用联合实验室.\nStart number / bib: 016.\nIncludes 30.00 s penalty"
+    },
+    {
+      "id": "whrg-2026-athletics-400m-small-5",
+      "disciplineId": "athletics-400m-small",
+      "rank": null,
+      "medal": null,
+      "status": "dnf",
+      "robotName": "荣耀双驰战队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498941971008277.pdf"
+        }
+      ],
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "荣耀双驰战队",
+      "notes": "Organization: 上海荣耀智慧科技开发有限公司.\nStart number / bib: 092.\nDid not finish"
+    },
+    {
+      "id": "whrg-2026-athletics-1500m-1",
+      "disciplineId": "athletics-1500m",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天卓队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498977686034304.pdf"
+        }
+      ],
+      "value": 141.64,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天卓队",
+      "notes": "Organization: 工业具身智能机器人联合实验室（华中科技大学-北京人形机器人创新中心）.\nStart number / bib: 015."
+    },
+    {
+      "id": "whrg-2026-athletics-1500m-2",
+      "disciplineId": "athletics-1500m",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "飞雷神",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498977686034304.pdf"
+        }
+      ],
+      "value": 150,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "飞雷神",
+      "notes": "Organization: 北京荣耀终端有限公司.\nStart number / bib: 099."
+    },
+    {
+      "id": "whrg-2026-athletics-1500m-3",
+      "disciplineId": "athletics-1500m",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "风火闪电队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498977686034304.pdf"
+        }
+      ],
+      "value": 150.22,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "风火闪电队",
+      "notes": "Organization: 深圳荣耀智慧科技开发有限公司.\nStart number / bib: 078."
+    },
+    {
+      "id": "whrg-2026-athletics-1500m-4",
+      "disciplineId": "athletics-1500m",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498977686034304.pdf"
+        }
+      ],
+      "value": 153.23,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Organization: 北京人形机器人创新中心有限公司.\nStart number / bib: 001."
+    },
+    {
+      "id": "whrg-2026-athletics-1500m-5",
+      "disciplineId": "athletics-1500m",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "荣耀双驰战队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498977686034304.pdf"
+        }
+      ],
+      "value": 156.73,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "荣耀双驰战队",
+      "notes": "Organization: 上海荣耀智慧科技开发有限公司.\nStart number / bib: 092."
+    },
+    {
+      "id": "whrg-2026-athletics-1500m-6",
+      "disciplineId": "athletics-1500m",
+      "rank": 6,
+      "medal": null,
+      "status": "finished",
+      "robotName": "惊鸿动力队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498977686034304.pdf"
+        }
+      ],
+      "value": 158,
+      "unit": "s",
+      "valueKind": "time",
+      "unlistedRobot": true,
+      "teamName": "惊鸿动力队",
+      "notes": "Organization: 北京耀昇终端有限公司.\nStart number / bib: 148."
+    },
+    {
+      "id": "whrg-2026-athletics-1500m-7",
+      "disciplineId": "athletics-1500m",
+      "rank": 7,
+      "medal": null,
+      "status": "finished",
+      "robotName": "GMO Robots",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787498977686034304.pdf"
+        }
+      ],
+      "value": 463.89,
+      "unit": "s",
+      "valueKind": "time",
+      "unlistedRobot": true,
+      "teamName": "GMO Robots",
+      "notes": "Organization: GMORobots.\nStart number / bib: 168."
+    },
+    {
+      "id": "whrg-2026-athletics-4x100-1",
+      "disciplineId": "athletics-4x100",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787653413250038962.pdf"
+        }
+      ],
+      "value": 140.79,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Organization: 北京人形机器人创新中心有限公司.\nStart number / bib: 001."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-obstacle-1",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "深圳智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621218148065860.pdf"
+        }
+      ],
+      "value": 88.32,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "深圳智元赛队",
+      "notes": "Organization: 智元创新（深圳）科技有限公司.\nStart number / bib: 006.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-obstacle-2",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "天骁队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621218148065860.pdf"
+        }
+      ],
+      "value": 99.97,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骁队",
+      "notes": "Organization: 养老护理机器人联合实验室（河北工业大学-北京人形机器人创新中心）.\nStart number / bib: 017."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-obstacle-3",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "宁夏智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621218148065860.pdf"
+        }
+      ],
+      "value": 100.35,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "宁夏智元赛队",
+      "notes": "Organization: 智元创新（宁夏）科技有限公司.\nStart number / bib: 002.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-obstacle-4",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "北京智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621218148065860.pdf"
+        }
+      ],
+      "value": 104.96,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "北京智元赛队",
+      "notes": "Organization: 北京智元新创技术有限公司.\nStart number / bib: 007.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-obstacle-5",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "天卓队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621218148065860.pdf"
+        }
+      ],
+      "value": 106.07,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天卓队",
+      "notes": "Organization: 工业具身智能机器人联合实验室（华中科技大学-北京人形机器人创新中心）.\nStart number / bib: 015."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-obstacle-6",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 6,
+      "medal": null,
+      "status": "finished",
+      "robotName": "成都智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621218148065860.pdf"
+        }
+      ],
+      "value": 108.8,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "成都智元赛队",
+      "notes": "Organization: 智元创新（成都）科技有限公司.\nStart number / bib: 003.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-obstacle-7",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 7,
+      "medal": null,
+      "status": "finished",
+      "robotName": "上海智元队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621218148065860.pdf"
+        }
+      ],
+      "value": 121.71,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "上海智元队",
+      "notes": "Organization: 智元创新（上海）科技股份有限公司.\nStart number / bib: 004.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-athletics-100m-obstacle-8",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 8,
+      "medal": null,
+      "status": "finished",
+      "robotName": "天骄队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621218148065860.pdf"
+        }
+      ],
+      "value": 124.22,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骄队",
+      "notes": "Organization: 情感智能应用联合实验室（北京大学——北京人形机器人创新中心）.\nStart number / bib: 016."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-obstacle-1",
+      "disciplineId": "athletics-400m-obstacle",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天骄队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621168103014335.pdf"
+        }
+      ],
+      "value": 251.44,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骄队",
+      "notes": "Organization: 情感智能应用联合实验室（北京大学——北京人形机器人创新中心）.\nStart number / bib: 016."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-obstacle-2",
+      "disciplineId": "athletics-400m-obstacle",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "上海智元队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621168103014335.pdf"
+        }
+      ],
+      "value": 259.13,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "上海智元队",
+      "notes": "Organization: 智元创新（上海）科技股份有限公司.\nStart number / bib: 004.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-obstacle-3",
+      "disciplineId": "athletics-400m-obstacle",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621168103014335.pdf"
+        }
+      ],
+      "value": 272.65,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Organization: 北京人形机器人创新中心有限公司.\nStart number / bib: 001."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-obstacle-4",
+      "disciplineId": "athletics-400m-obstacle",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "宁夏智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621168103014335.pdf"
+        }
+      ],
+      "value": 280.03,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "宁夏智元赛队",
+      "notes": "Organization: 智元创新（宁夏）科技有限公司.\nStart number / bib: 002.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-obstacle-5",
+      "disciplineId": "athletics-400m-obstacle",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "天卓队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621168103014335.pdf"
+        }
+      ],
+      "value": 287.91,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天卓队",
+      "notes": "Organization: 工业具身智能机器人联合实验室（华中科技大学-北京人形机器人创新中心）.\nStart number / bib: 015."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-obstacle-6",
+      "disciplineId": "athletics-400m-obstacle",
+      "rank": 6,
+      "medal": null,
+      "status": "finished",
+      "robotName": "天骁队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621168103014335.pdf"
+        }
+      ],
+      "value": 311.46,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骁队",
+      "notes": "Organization: 养老护理机器人联合实验室（河北工业大学-北京人形机器人创新中心）.\nStart number / bib: 017."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-obstacle-7",
+      "disciplineId": "athletics-400m-obstacle",
+      "rank": 7,
+      "medal": null,
+      "status": "finished",
+      "robotName": "北京智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621168103014335.pdf"
+        }
+      ],
+      "value": 459.86,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "北京智元赛队",
+      "notes": "Organization: 北京智元新创技术有限公司.\nStart number / bib: 007.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-athletics-400m-obstacle-8",
+      "disciplineId": "athletics-400m-obstacle",
+      "rank": 8,
+      "medal": null,
+      "status": "finished",
+      "robotName": "深圳智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621168103014335.pdf"
+        }
+      ],
+      "value": 466.92,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "深圳智元赛队",
+      "notes": "Organization: 智元创新（深圳）科技有限公司.\nStart number / bib: 006.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-athletics-high-jump-standing-1",
+      "disciplineId": "athletics-high-jump-standing",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天卓队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787653499284016690.pdf"
+        }
+      ],
+      "value": 3.4,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天卓队",
+      "notes": "Organization: 工业具身智能机器人联合实验室（华中科技大学-北京人形机器人创新中心）.\nStart number / bib: 015.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-high-jump-standing-2",
+      "disciplineId": "athletics-high-jump-standing",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "天骁队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787653499284016690.pdf"
+        }
+      ],
+      "value": 3.29,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骁队",
+      "notes": "Organization: 养老护理机器人联合实验室（河北工业大学-北京人形机器人创新中心）.\nStart number / bib: 017.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-high-jump-standing-3",
+      "disciplineId": "athletics-high-jump-standing",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787653499284016690.pdf"
+        }
+      ],
+      "value": 3.26,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Organization: 北京人形机器人创新中心有限公司.\nStart number / bib: 001.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-high-jump-standing-4",
+      "disciplineId": "athletics-high-jump-standing",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "天骄队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787653499284016690.pdf"
+        }
+      ],
+      "value": 2.8,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骄队",
+      "notes": "Organization: 情感智能应用联合实验室（北京大学——北京人形机器人创新中心）.\nStart number / bib: 016.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-high-jump-standing-5",
+      "disciplineId": "athletics-high-jump-standing",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "上海高羿队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787653499284016690.pdf"
+        }
+      ],
+      "value": 2.31,
+      "unit": "m",
+      "oemName": "上海高羿科技",
+      "oemKey": "gaoyi",
+      "unlistedRobot": true,
+      "teamName": "上海高羿队",
+      "notes": "Organization: 上海高羿科技有限公司.\nStart number / bib: 023.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-high-jump-standing-6",
+      "disciplineId": "athletics-high-jump-standing",
+      "rank": 6,
+      "medal": null,
+      "status": "finished",
+      "robotName": "宇树科技队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787653499284016690.pdf"
+        }
+      ],
+      "value": 2.17,
+      "unit": "m",
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "unlistedRobot": true,
+      "teamName": "宇树科技队",
+      "notes": "Organization: 宇树科技股份有限公司.\nStart number / bib: 021.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-high-jump-standing-7",
+      "disciplineId": "athletics-high-jump-standing",
+      "rank": 7,
+      "medal": null,
+      "status": "finished",
+      "robotName": "松延动力小闪电队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787653499284016690.pdf"
+        }
+      ],
+      "value": 1.96,
+      "unit": "m",
+      "oemName": "Noetix Robotics",
+      "oemKey": "noetix",
+      "unlistedRobot": true,
+      "teamName": "松延动力小闪电队",
+      "notes": "Organization: 北京松延动力深饪餐饮有限公司.\nStart number / bib: 030.\nOrganization name as printed on the official sheet (spelling 深饪餐饮).\nTeam is Noetix-associated (松延动力), but the official sheet does not name the model.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-high-jump-standing-8",
+      "disciplineId": "athletics-high-jump-standing",
+      "rank": 8,
+      "medal": null,
+      "status": "finished",
+      "robotName": "逐星队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787653499284016690.pdf"
+        }
+      ],
+      "value": 1.87,
+      "unit": "m",
+      "unlistedRobot": true,
+      "teamName": "逐星队",
+      "notes": "Organization: 成都星宇纪元科技有限公司.\nStart number / bib: 170.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-long-jump-1",
+      "disciplineId": "athletics-long-jump",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天骄队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787499037500034617.pdf"
+        }
+      ],
+      "value": 7.97,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骄队",
+      "notes": "Organization: 情感智能应用联合实验室.\nStart number / bib: 016.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-long-jump-2",
+      "disciplineId": "athletics-long-jump",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "天卓队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787499037500034617.pdf"
+        }
+      ],
+      "value": 7.24,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天卓队",
+      "notes": "Organization: 工业具身智能机器人联合实验室.\nStart number / bib: 015.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-long-jump-3",
+      "disciplineId": "athletics-long-jump",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787499037500034617.pdf"
+        }
+      ],
+      "value": 7.19,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Organization: 北京人形机器人创新中心有限公司.\nStart number / bib: 001.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-long-jump-4",
+      "disciplineId": "athletics-long-jump",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "天骁队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787499037500034617.pdf"
+        }
+      ],
+      "value": 7.19,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骁队",
+      "notes": "Organization: 养老护理机器人联合实验室.\nStart number / bib: 017.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-long-jump-5",
+      "disciplineId": "athletics-long-jump",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "宇树科技队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787499037500034617.pdf"
+        }
+      ],
+      "value": 4.07,
+      "unit": "m",
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "unlistedRobot": true,
+      "teamName": "宇树科技队",
+      "notes": "Organization: 宇树科技股份有限公司.\nStart number / bib: 021.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-long-jump-6",
+      "disciplineId": "athletics-long-jump",
+      "rank": 6,
+      "medal": null,
+      "status": "finished",
+      "robotName": "上海高奕队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787499037500034617.pdf"
+        }
+      ],
+      "value": 4.03,
+      "unit": "m",
+      "oemName": "上海高羿科技",
+      "oemKey": "gaoyi",
+      "unlistedRobot": true,
+      "teamName": "上海高奕队",
+      "notes": "Organization: 上海高羿科技有限公司.\nStart number / bib: 023.\nTeam name printed as 上海高奕队; organization as 上海高羿科技有限公司.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-standing-long-jump-1",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天卓队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737439390048185.pdf"
+        }
+      ],
+      "value": 4.83,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天卓队",
+      "notes": "Organization: 工业具身智能机器人联合实验室（华中科技大学-北京人形机器人创新中心）.\nStart number / bib: 015.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-standing-long-jump-2",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "天骄队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737439390048185.pdf"
+        }
+      ],
+      "value": 4.75,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骄队",
+      "notes": "Organization: 情感智能应用联合实验室（北京大学——北京人形机器人创新中心）.\nStart number / bib: 016.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-standing-long-jump-3",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "天骁队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737439390048185.pdf"
+        }
+      ],
+      "value": 4.64,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骁队",
+      "notes": "Organization: 养老护理机器人联合实验室（河北工业大学-北京人形机器人创新中心）.\nStart number / bib: 017.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-standing-long-jump-4",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737439390048185.pdf"
+        }
+      ],
+      "value": 4.16,
+      "unit": "m",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Organization: 北京人形机器人创新中心有限公司.\nStart number / bib: 001.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-standing-long-jump-5",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "宇树科技队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737439390048185.pdf"
+        }
+      ],
+      "value": 3.37,
+      "unit": "m",
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "unlistedRobot": true,
+      "teamName": "宇树科技队",
+      "notes": "Organization: 宇树科技股份有限公司.\nStart number / bib: 021.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-standing-long-jump-6",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 6,
+      "medal": null,
+      "status": "finished",
+      "robotName": "北京灵翌队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737439390048185.pdf"
+        }
+      ],
+      "value": 3.17,
+      "unit": "m",
+      "oemName": "灵翌科技",
+      "oemKey": "lingyi",
+      "unlistedRobot": true,
+      "teamName": "北京灵翌队",
+      "notes": "Organization: 北京灵翌科技有限公司.\nStart number / bib: 024.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-standing-long-jump-7",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 7,
+      "medal": null,
+      "status": "finished",
+      "robotName": "驭星者",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737439390048185.pdf"
+        }
+      ],
+      "value": 2.81,
+      "unit": "m",
+      "unlistedRobot": true,
+      "teamName": "驭星者",
+      "notes": "Organization: 北京星动纪元科技股份有限公司.\nStart number / bib: 177.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-athletics-standing-long-jump-8",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 8,
+      "medal": null,
+      "status": "finished",
+      "robotName": "北京警察学院、北京化工大学、亦庄机器人队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737439390048185.pdf"
+        }
+      ],
+      "value": 1.92,
+      "unit": "m",
+      "unlistedRobot": true,
+      "teamName": "北京警察学院、北京化工大学、亦庄机器人队",
+      "notes": "Organization: 北京警察学院、北京化工大学、亦庄机器人.\nStart number / bib: 082.",
+      "valueKind": "distance"
+    },
+    {
+      "id": "whrg-2026-wushu-taijiquan-1",
+      "disciplineId": "wushu-taijiquan",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "上海智元队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787499095028050491.pdf"
+        }
+      ],
+      "value": 40.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "上海智元队",
+      "notes": "Start number / bib: 4.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-wushu-taijiquan-2",
+      "disciplineId": "wushu-taijiquan",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "宇树科技队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787499095028050491.pdf"
+        }
+      ],
+      "value": 21.21,
+      "unit": "pts",
+      "valueKind": "points",
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "unlistedRobot": true,
+      "teamName": "宇树科技队",
+      "notes": "Start number / bib: 21."
+    },
+    {
+      "id": "whrg-2026-wushu-taijiquan-3",
+      "disciplineId": "wushu-taijiquan",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "中国移动灵犀机器人",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787499095028050491.pdf"
+        }
+      ],
+      "value": 17.96,
+      "unit": "pts",
+      "valueKind": "points",
+      "oemName": "China Mobile Lingxi",
+      "oemKey": "china-mobile-lingxi",
+      "unlistedRobot": true,
+      "teamName": "中国移动灵犀机器人",
+      "notes": "Start number / bib: 106."
+    },
+    {
+      "id": "whrg-2026-gymnastics-floor-1",
+      "disciplineId": "gymnastics-floor",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "星海图星舰队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621306670023965.pdf"
+        }
+      ],
+      "value": 269,
+      "unit": "pts",
+      "valueKind": "points",
+      "oemName": "Galaxea",
+      "oemKey": "galaxea",
+      "unlistedRobot": true,
+      "teamName": "星海图星舰队",
+      "notes": "Start number / bib: 107.\nRobot model not stated on the official sheet."
+    },
+    {
+      "id": "whrg-2026-gymnastics-floor-2",
+      "disciplineId": "gymnastics-floor",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "宁夏智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621306670023965.pdf"
+        }
+      ],
+      "value": 268.25,
+      "unit": "pts",
+      "valueKind": "points",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "宁夏智元赛队",
+      "notes": "Start number / bib: 002.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-gymnastics-floor-3",
+      "disciplineId": "gymnastics-floor",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "北京智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621306670023965.pdf"
+        }
+      ],
+      "value": 266.25,
+      "unit": "pts",
+      "valueKind": "points",
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "北京智元赛队",
+      "notes": "Start number / bib: 007.\nThe competition robot may be X2, A3 or OmniHand."
+    },
+    {
+      "id": "whrg-2026-tug-of-war-lightweight-1",
+      "disciplineId": "tug-of-war-lightweight",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "行者泰山",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787662106804095618.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "行者泰山",
+      "notes": "Start number / bib: 091."
+    },
+    {
+      "id": "whrg-2026-tug-of-war-lightweight-2",
+      "disciplineId": "tug-of-war-lightweight",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Thor",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787662106804095618.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Thor",
+      "notes": "Start number / bib: 468."
+    },
+    {
+      "id": "whrg-2026-tug-of-war-lightweight-3",
+      "disciplineId": "tug-of-war-lightweight",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "RUC-HiLigh",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787662106804095618.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "RUC-HiLigh",
+      "notes": "Start number / bib: 005.\nName truncated on the sheet as RUC-HiLigh; likely RUC-HiLight."
+    },
+    {
+      "id": "whrg-2026-tug-of-war-heavyweight-1",
+      "disciplineId": "tug-of-war-heavyweight",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787662170651013983.pdf"
+        }
+      ],
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Start number / bib: 001."
+    },
+    {
+      "id": "whrg-2026-tug-of-war-heavyweight-2",
+      "disciplineId": "tug-of-war-heavyweight",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "北京人形-华科联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787662170651013983.pdf"
+        }
+      ],
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "北京人形-华科联队",
+      "notes": "Start number / bib: 512."
+    },
+    {
+      "id": "whrg-2026-tug-of-war-heavyweight-3",
+      "disciplineId": "tug-of-war-heavyweight",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "人形-华科机械学院联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787662170651013983.pdf"
+        }
+      ],
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "人形-华科机械学院联队",
+      "notes": "Start number / bib: 110."
+    },
+    {
+      "id": "whrg-2026-pentathlon-1",
+      "disciplineId": "pentathlon",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737619411024786.pdf"
+        }
+      ],
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Weight coefficient 0.5\nReported result: 5 tasks, 00:07:38.",
+      "displayMark": "5 tasks, 00:07:38"
+    },
+    {
+      "id": "whrg-2026-pentathlon-2",
+      "disciplineId": "pentathlon",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "北京人形-湘江时代机器人研究院队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737619411024786.pdf"
+        }
+      ],
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "北京人形-湘江时代机器人研究院队",
+      "notes": "Weight coefficient 0.5\nReported result: 5 tasks, 00:15:53.",
+      "displayMark": "5 tasks, 00:15:53"
+    },
+    {
+      "id": "whrg-2026-pentathlon-3",
+      "disciplineId": "pentathlon",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "通研院Humanoid战队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737619411024786.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "通研院Humanoid战队",
+      "notes": "Weight coefficient 0.5\nReported result: 1 task, 00:15:00.",
+      "displayMark": "1 task, 00:15:00"
+    },
+    {
+      "id": "whrg-2026-football-5v5-large-1",
+      "disciplineId": "football-5v5-large",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Booster T2",
+      "sources": [
+        {
+          "label": "Tsinghua University news, 31 Aug 2026",
+          "url": "https://www.tsinghua.edu.cn/info/1176/127969.htm"
+        },
+        {
+          "label": "RCAP Beijing Masters 2026 award sheet (co-hosted with WHRG)",
+          "url": "https://bjm2026.robocupap.org/wp-content/2026/2A1.%20RCAP-BJM_Award_Major_Humanoid.pdf"
+        },
+        {
+          "label": "Caijing.com.cn, 26 Aug 2026",
+          "url": "https://tech.caijing.com.cn/20260826/5179769.shtml"
+        }
+      ],
+      "displayMark": "10-1 (final vs SPQR)",
+      "unlistedRobot": true,
+      "oemKey": "booster",
+      "oemName": "Booster Robotics",
+      "teamName": "清华火神队 / Tsinghua Hephaestus",
+      "notes": "Organization: Tsinghua University (coach 赵明国).\nTsinghua's own release states the team used the new Booster T2 in 2026.\nFinal 10:1 vs SPQR Team; 14:1 vs the Malaysian team and 7:1 vs China Agricultural University in the knockout (Tsinghua release)."
+    },
+    {
+      "id": "whrg-2026-football-5v5-large-2",
+      "disciplineId": "football-5v5-large",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "SPQR Team",
+      "sources": [
+        {
+          "label": "RCAP Beijing Masters 2026 award sheet (co-hosted with WHRG)",
+          "url": "https://bjm2026.robocupap.org/wp-content/2026/2A1.%20RCAP-BJM_Award_Major_Humanoid.pdf"
+        },
+        {
+          "label": "Tsinghua University news, 31 Aug 2026",
+          "url": "https://www.tsinghua.edu.cn/info/1176/127969.htm"
+        },
+        {
+          "label": "Caijing.com.cn, 26 Aug 2026",
+          "url": "https://tech.caijing.com.cn/20260826/5179769.shtml"
+        }
+      ],
+      "displayMark": "1-10 (final vs Tsinghua Hephaestus)",
+      "unlistedRobot": true,
+      "teamName": "SPQR Team",
+      "notes": "Organization: Sapienza University of Rome, Italy (RCAP award sheet).\nRobot model not stated in the sources found."
+    },
+    {
+      "id": "whrg-2026-football-5v5-large-3",
+      "disciplineId": "football-5v5-large",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "农大青禾队 / CAU Mountain&Sea",
+      "sources": [
+        {
+          "label": "RCAP Beijing Masters 2026 award sheet (co-hosted with WHRG)",
+          "url": "https://bjm2026.robocupap.org/wp-content/2026/2A1.%20RCAP-BJM_Award_Major_Humanoid.pdf"
+        },
+        {
+          "label": "Caijing.com.cn, 26 Aug 2026",
+          "url": "https://tech.caijing.com.cn/20260826/5179769.shtml"
+        },
+        {
+          "label": "Tsinghua University news, 31 Aug 2026",
+          "url": "https://www.tsinghua.edu.cn/info/1176/127969.htm"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "农大青禾队 / CAU Mountain&Sea",
+      "notes": "Organization: China Agricultural University.\nName differs between sources: Chinese press (Caijing, Tsinghua) says 农大青禾队, the RCAP award sheet says 'Mountain&Sea' (China Agricultural University).\nRobot model not stated."
+    },
+    {
+      "id": "whrg-2026-football-5v5-medium-1",
+      "disciplineId": "football-5v5-medium",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "B-Human",
+      "sources": [
+        {
+          "label": "RCAP Beijing Masters 2026 award sheet (co-hosted with WHRG)",
+          "url": "https://bjm2026.robocupap.org/wp-content/2026/2A1.%20RCAP-BJM_Award_Major_Humanoid.pdf"
+        },
+        {
+          "label": "Xinhua, 27 Aug 2026",
+          "url": "https://english.news.cn/20260827/0d8face34b554948afc0a9ca618523f4/c.html"
+        },
+        {
+          "label": "whIRLwind Amsterdam team report, 26 Aug 2026",
+          "url": "https://www.whirlwind.team/news/2026-08-26-world-humanoid-robot-games-third-place"
+        }
+      ],
+      "displayMark": "13-3 (final vs HTWK Robots, per whIRLwind report)",
+      "unlistedRobot": true,
+      "teamName": "B-Human",
+      "notes": "Organization: University of Bremen & DFKI, Germany.\nRobot model not stated; Xinhua quotes the team praising Booster Robotics robots, which does not name a model."
+    },
+    {
+      "id": "whrg-2026-football-5v5-medium-2",
+      "disciplineId": "football-5v5-medium",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "HTWK Robots",
+      "sources": [
+        {
+          "label": "RCAP Beijing Masters 2026 award sheet (co-hosted with WHRG)",
+          "url": "https://bjm2026.robocupap.org/wp-content/2026/2A1.%20RCAP-BJM_Award_Major_Humanoid.pdf"
+        },
+        {
+          "label": "whIRLwind Amsterdam team report, 26 Aug 2026",
+          "url": "https://www.whirlwind.team/news/2026-08-26-world-humanoid-robot-games-third-place"
+        }
+      ],
+      "displayMark": "3-13 (final vs B-Human, per whIRLwind report)",
+      "unlistedRobot": true,
+      "teamName": "HTWK Robots",
+      "notes": "Organization: HTWK Leipzig, Germany.\nRobot model not stated."
+    },
+    {
+      "id": "whrg-2026-football-5v5-medium-3",
+      "disciplineId": "football-5v5-medium",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "whIRLwind Amsterdam",
+      "sources": [
+        {
+          "label": "RCAP Beijing Masters 2026 award sheet (co-hosted with WHRG)",
+          "url": "https://bjm2026.robocupap.org/wp-content/2026/2A1.%20RCAP-BJM_Award_Major_Humanoid.pdf"
+        },
+        {
+          "label": "whIRLwind Amsterdam team report, 26 Aug 2026",
+          "url": "https://www.whirlwind.team/news/2026-08-26-world-humanoid-robot-games-third-place"
+        }
+      ],
+      "displayMark": "3-1 (third-place match vs HyperYe)",
+      "unlistedRobot": true,
+      "teamName": "whIRLwind Amsterdam",
+      "notes": "Organization: University of Amsterdam, Netherlands.\nRobot model not stated."
+    },
+    {
+      "id": "whrg-2026-football-3v3-u19-medium-1",
+      "disciplineId": "football-3v3-u19-medium",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "15NK",
+      "sources": [
+        {
+          "label": "Beijing Daily (school release), 28 Aug 2026",
+          "url": "https://peking.bjd.com.cn/content/s6a91716fe4b0e45f3fd6a0fb.html"
+        },
+        {
+          "label": "robodoor.net results ledger (secondary)",
+          "url": "https://www.robodoor.net/events/world-humanoid-robot-games/2026/results"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "15NK",
+      "notes": "Organization: 北京市第十五中学南口学校 (Beijing No. 15 Middle School, Nankou).\nRobot model not stated."
+    },
+    {
+      "id": "whrg-2026-football-3v3-u19-medium-2",
+      "disciplineId": "football-3v3-u19-medium",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "旗袭者队 / Qixizhe",
+      "sources": [
+        {
+          "label": "robodoor.net results ledger (secondary)",
+          "url": "https://www.robodoor.net/events/world-humanoid-robot-games/2026/results"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "旗袭者队 / Qixizhe",
+      "notes": "Organization: 北京市第一七一中学.\nSingle secondary source (robodoor.net); no second source for the silver placing found. Robot model not stated."
+    },
+    {
+      "id": "whrg-2026-football-3v3-u19-medium-3",
+      "disciplineId": "football-3v3-u19-medium",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "景山学校城市之间科技队",
+      "sources": [
+        {
+          "label": "robodoor.net results ledger (secondary)",
+          "url": "https://www.robodoor.net/events/world-humanoid-robot-games/2026/results"
+        },
+        {
+          "label": "People's Daily Overseas, 31 Aug 2026",
+          "url": "http://paper.people.com.cn/rmrbhwb/pad/content/202608/31/content_30178222.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "景山学校城市之间科技队",
+      "notes": "Organization: 景山学校 with a company (joint team, per People's Daily 31 Aug 2026).\nSingle secondary source (robodoor.net) for the bronze placing. Robot model not stated."
+    },
+    {
+      "id": "whrg-2026-table-tennis-1",
+      "disciplineId": "table-tennis",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "北京大学智源研究院联合战队",
+      "sources": [
+        {
+          "label": "Official group-stage and knockout sheet (PDF)",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787664960071084795.pdf"
+        }
+      ],
+      "displayMark": "2-0 (final vs 香港大学SMASH战队)",
+      "unlistedRobot": true,
+      "teamName": "北京大学智源研究院联合战队",
+      "notes": "Final: 2:0, bracket prints 0:11, 7:11 from the HKU side (11:0, 11:7 for the winner).\nRobot model not named."
+    },
+    {
+      "id": "whrg-2026-table-tennis-2",
+      "disciplineId": "table-tennis",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "香港大学SMASH战队",
+      "sources": [
+        {
+          "label": "Official group-stage and knockout sheet (PDF)",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787664960071084795.pdf"
+        }
+      ],
+      "displayMark": "0-2 (final)",
+      "unlistedRobot": true,
+      "teamName": "香港大学SMASH战队",
+      "notes": "Final: lost 0:2. Semifinal win 2:0 (11:1, 11:1) over 深圳大学战队.\nRobot model not named."
+    },
+    {
+      "id": "whrg-2026-table-tennis-3",
+      "disciplineId": "table-tennis",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "上海交通大学/上海创智学院联合战队",
+      "sources": [
+        {
+          "label": "Official group-stage and knockout sheet (PDF)",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787664960071084795.pdf"
+        }
+      ],
+      "displayMark": "2-0 (third-place match vs 深圳大学战队)",
+      "unlistedRobot": true,
+      "teamName": "上海交通大学/上海创智学院联合战队",
+      "notes": "Third-place match: 2:0 over 深圳大学战队 (bracket prints 2:11, 2:11 from the Shenzhen side).\nRobot model not named."
+    },
+    {
+      "id": "whrg-2026-table-tennis-4",
+      "disciplineId": "table-tennis",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "深圳大学战队",
+      "sources": [
+        {
+          "label": "Official group-stage and knockout sheet (PDF)",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787664960071084795.pdf"
+        }
+      ],
+      "displayMark": "0-2 (third-place match)",
+      "unlistedRobot": true,
+      "teamName": "深圳大学战队",
+      "notes": "Fourth place after losing the third-place match; no medal on this placing.\nRobot model not named."
+    },
+    {
+      "id": "whrg-2026-combat-free-40kg-1",
+      "disciplineId": "combat-free-40kg",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "华北电力大学",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754221618092665.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "华北电力大学",
+      "notes": "Robot model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-combat-free-40kg-2",
+      "disciplineId": "combat-free-40kg",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "宇树科技队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754221618092665.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "宇树科技队",
+      "notes": "Robot model not named on the sheet. Team name is Unitree's own; robot model not named."
+    },
+    {
+      "id": "whrg-2026-combat-free-40kg-3",
+      "disciplineId": "combat-free-40kg",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "冰城铁甲",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754221618092665.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "冰城铁甲",
+      "notes": "Robot model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-combat-free-40kg-4",
+      "disciplineId": "combat-free-40kg",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "上海高羿队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754221618092665.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "oemKey": "gaoyi",
+      "oemName": "上海高羿科技",
+      "teamName": "上海高羿队",
+      "notes": "Robot model not named on the sheet. Sheet spelling is 上海高弈队 (Shanghai Gaoyi, Unitree subsidiary)."
+    },
+    {
+      "id": "whrg-2026-combat-free-58kg-1",
+      "disciplineId": "combat-free-58kg",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "上戏GoGo",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754154086007900.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "上戏GoGo",
+      "notes": "Robot model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-combat-free-58kg-2",
+      "disciplineId": "combat-free-58kg",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "北京智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754154086007900.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "北京智元赛队",
+      "notes": "Robot model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-combat-free-58kg-3",
+      "disciplineId": "combat-free-58kg",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "上海体育大学与智元机器人联合代表队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754154086007900.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "上海体育大学与智元机器人联合代表队",
+      "notes": "Robot model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-combat-free-58kg-4",
+      "disciplineId": "combat-free-58kg",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "铁拳镇燕园",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754154086007900.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "铁拳镇燕园",
+      "notes": "Robot model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-combat-free-80kg-1",
+      "disciplineId": "combat-free-80kg",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "北京信息科技大学-北京城市学院",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754089754034851.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "北京信息科技大学-北京城市学院",
+      "notes": "Robot model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-combat-free-80kg-2",
+      "disciplineId": "combat-free-80kg",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "奇异点队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754089754034851.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "奇异点队",
+      "notes": "Robot model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-combat-free-80kg-3",
+      "disciplineId": "combat-free-80kg",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "途警智械队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754089754034851.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "途警智械队",
+      "notes": "Robot model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-combat-free-80kg-4",
+      "disciplineId": "combat-free-80kg",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "北京交通大学机电1队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787754089754034851.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "北京交通大学机电1队",
+      "notes": "Robot model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-weightlifting-heavyweight-1",
+      "disciplineId": "weightlifting-heavyweight",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "北京人形-华科联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621477585009656.pdf"
+        },
+        {
+          "label": "Beijing Daily, 24 Aug 2026 (16 kg winner)",
+          "url": "https://xinwen.bjd.com.cn/content/s6a8c4f41e4b03fa51a8354d8.html"
+        }
+      ],
+      "value": 16,
+      "unit": "kg",
+      "valueKind": "score",
+      "displayMark": "16 kg (attempts 15, 16, –)",
+      "unlistedRobot": true,
+      "teamName": "北京人形-华科联队",
+      "notes": "Robot weight 67.75 kg (sheet).\nRobot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-weightlifting-heavyweight-2",
+      "disciplineId": "weightlifting-heavyweight",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "天卓队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621477585009656.pdf"
+        }
+      ],
+      "value": 15,
+      "unit": "kg",
+      "valueKind": "score",
+      "displayMark": "15 kg (attempts 15, 15, 16)",
+      "unlistedRobot": true,
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "teamName": "天卓队",
+      "notes": "Robot weight 67.35 kg (sheet). Total 15 although the third attempt is printed as 16; total as printed on the sheet."
+    },
+    {
+      "id": "whrg-2026-weightlifting-heavyweight-3",
+      "disciplineId": "weightlifting-heavyweight",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "天工",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621477585009656.pdf"
+        }
+      ],
+      "value": 15,
+      "unit": "kg",
+      "valueKind": "score",
+      "displayMark": "15 kg (attempts 15, –, –)",
+      "unlistedRobot": true,
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "teamName": "天工",
+      "notes": "Robot weight 72.1 kg (sheet). Tied on 15 kg with 2nd place; order as on the official sheet."
+    },
+    {
+      "id": "whrg-2026-wushu-routine-optional-1",
+      "disciplineId": "wushu-routine-optional",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "上海高羿队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737547246029129.pdf"
+        }
+      ],
+      "value": 84,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "gaoyi",
+      "oemName": "上海高羿科技",
+      "teamName": "上海高羿队",
+      "notes": "Sheet spelling 上海高弈队 (bib 23).\nRobot model not named."
+    },
+    {
+      "id": "whrg-2026-wushu-routine-optional-2",
+      "disciplineId": "wushu-routine-optional",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "无锡智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737547246029129.pdf"
+        }
+      ],
+      "value": 75.21,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "无锡智元赛队",
+      "notes": "Bib 10. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-wushu-routine-optional-3",
+      "disciplineId": "wushu-routine-optional",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "宁夏智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737547246029129.pdf"
+        }
+      ],
+      "value": 74.28,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "宁夏智元赛队",
+      "notes": "Bib 2. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-dance-cheerleading-1",
+      "disciplineId": "dance-cheerleading",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "鹿明机器人",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621398961095181.pdf"
+        }
+      ],
+      "value": 93.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "lumos",
+      "oemName": "Lumos Robotics (鹿明机器人)",
+      "teamName": "鹿明机器人",
+      "notes": "Robot model not named."
+    },
+    {
+      "id": "whrg-2026-dance-cheerleading-2",
+      "disciplineId": "dance-cheerleading",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "北京人形-北舞人文学院联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621398961095181.pdf"
+        }
+      ],
+      "value": 92.71,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京人形-北舞人文学院联队",
+      "notes": "Robot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-dance-cheerleading-3",
+      "disciplineId": "dance-cheerleading",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "北舞与北京人形机器人联合代表队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787621398961095181.pdf"
+        }
+      ],
+      "value": 92.56,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北舞与北京人形机器人联合代表队",
+      "notes": "Robot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-dance-ballroom-1",
+      "disciplineId": "dance-ballroom",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "北京舞蹈学院与智元机器人联合代表队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787665087415050448.pdf"
+        }
+      ],
+      "value": 90.43,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "北京舞蹈学院与智元机器人联合代表队",
+      "notes": "Robot model not named; AGIBOT joint team."
+    },
+    {
+      "id": "whrg-2026-dance-ballroom-2",
+      "disciplineId": "dance-ballroom",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "逐际动力人形机器人竞技队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787665087415050448.pdf"
+        }
+      ],
+      "value": 87.64,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "limx",
+      "oemName": "LimX Dynamics",
+      "teamName": "逐际动力人形机器人竞技队",
+      "notes": "Robot model not named."
+    },
+    {
+      "id": "whrg-2026-dance-ballroom-3",
+      "disciplineId": "dance-ballroom",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "首都体育学院与松延动力联合代表队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787665087415050448.pdf"
+        }
+      ],
+      "value": 86.29,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "noetix",
+      "oemName": "Noetix Robotics",
+      "teamName": "首都体育学院与松延动力联合代表队",
+      "notes": "Robot model not named."
+    },
+    {
+      "id": "whrg-2026-dance-street-1",
+      "disciplineId": "dance-street",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "B-BOT鹿小明",
+      "sources": [
+        {
+          "label": "Official final sheet (PDF)",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787661975393073414.pdf"
+        }
+      ],
+      "displayMark": "13 votes (final, round 1)",
+      "unlistedRobot": true,
+      "oemKey": "lumos",
+      "oemName": "Lumos Robotics (鹿明机器人)",
+      "teamName": "B-BOT鹿小明",
+      "notes": "Robot model not named. Team name suggests the Lumos (鹿明) team; model unknown."
+    },
+    {
+      "id": "whrg-2026-dance-street-2",
+      "disciplineId": "dance-street",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "鹿明机器人",
+      "sources": [
+        {
+          "label": "Official final sheet (PDF)",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787661975393073414.pdf"
+        }
+      ],
+      "displayMark": "0 votes (final, round 1)",
+      "unlistedRobot": true,
+      "oemKey": "lumos",
+      "oemName": "Lumos Robotics (鹿明机器人)",
+      "teamName": "鹿明机器人",
+      "notes": "Robot model not named."
+    },
+    {
+      "id": "whrg-2026-dance-street-3",
+      "disciplineId": "dance-street",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "首师奶龙队",
+      "sources": [
+        {
+          "label": "Official third-place sheet (PDF)",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787661975403052688.pdf"
+        }
+      ],
+      "displayMark": "13 votes (third-place match, round 1)",
+      "unlistedRobot": true,
+      "teamName": "首师奶龙队",
+      "notes": "Robot model not named."
+    },
+    {
+      "id": "whrg-2026-dance-street-4",
+      "disciplineId": "dance-street",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "中国移动灵犀机器人",
+      "sources": [
+        {
+          "label": "Official third-place sheet (PDF)",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787661975403052688.pdf"
+        }
+      ],
+      "displayMark": "0 votes (third-place match, round 1)",
+      "unlistedRobot": true,
+      "teamName": "中国移动灵犀机器人",
+      "notes": "Lost the third-place match; no medal."
+    },
+    {
+      "id": "whrg-2026-throwing-wheeled-1",
+      "disciplineId": "throwing-wheeled",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "成都智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737299356006926.pdf"
+        }
+      ],
+      "value": 15.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "成都智元赛队",
+      "notes": "Play-off: 3 throws, 3 hits.\nTime limit used 00:03:00, weight coefficient 1.0.\nAGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-throwing-wheeled-2",
+      "disciplineId": "throwing-wheeled",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "上海智元队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737299356006926.pdf"
+        }
+      ],
+      "value": 15.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "上海智元队",
+      "notes": "Play-off: 3 throws, 2 hits.\nAGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-throwing-wheeled-3",
+      "disciplineId": "throwing-wheeled",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "中国人民大学-北京人形联队-iYZhuo",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737299356006926.pdf"
+        }
+      ],
+      "value": 10.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "中国人民大学-北京人形联队-iYZhuo",
+      "notes": "Robot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-throwing-legged-1",
+      "disciplineId": "throwing-legged",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "启江百步穿杨队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737384443004431.pdf"
+        }
+      ],
+      "value": 5.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "启江百步穿杨队",
+      "notes": "Time used 00:01:50, coefficient 1.0. Robot model not named."
+    },
+    {
+      "id": "whrg-2026-throwing-legged-2",
+      "disciplineId": "throwing-legged",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "北京人形-人民大学联队-uYTian",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737384443004431.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "北京人形-人民大学联队-uYTian",
+      "notes": "No valid task score. Play-off: 2 throws, 0 hits, closest 151.8 cm.\nRobot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-throwing-legged-3",
+      "disciplineId": "throwing-legged",
+      "rank": 3,
+      "medal": null,
+      "status": "finished",
+      "robotName": "北京人形-华科联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737384443004431.pdf"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "北京人形-华科联队",
+      "notes": "No valid task score.\nRobot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-scenario-hotel-guest-service-1",
+      "disciplineId": "scenario-hotel-guest-service",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "优理奇黑豹队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787451825009048982.pdf"
+        }
+      ],
+      "value": 145.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "unix-ai",
+      "oemName": "UniX AI",
+      "teamName": "优理奇黑豹队",
+      "notes": "Task score 290, penalty 0, time used 00:30:00, weight coefficient 0.5."
+    },
+    {
+      "id": "whrg-2026-scenario-hotel-guest-service-2",
+      "disciplineId": "scenario-hotel-guest-service",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "无锡智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787451825009048982.pdf"
+        }
+      ],
+      "value": 130.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "无锡智元赛队",
+      "notes": "Task score 290, penalty 30, time used 00:28:26, weight coefficient 0.5. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-hotel-guest-service-3",
+      "disciplineId": "scenario-hotel-guest-service",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "上海智元队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787451825009048982.pdf"
+        }
+      ],
+      "value": 83.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "上海智元队",
+      "notes": "Task score 98, penalty 15, time used 00:30:00, weight coefficient 1. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-emergency-fire-rescue-1",
+      "disciplineId": "scenario-emergency-fire-rescue",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "上海智元队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787451745642097497.pdf"
+        }
+      ],
+      "value": 150.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "上海智元队",
+      "notes": "Task score 300, penalty 0, time used 00:08:57, weight coefficient 0.5. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-emergency-fire-rescue-2",
+      "disciplineId": "scenario-emergency-fire-rescue",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "无锡智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787451745642097497.pdf"
+        }
+      ],
+      "value": 150.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "无锡智元赛队",
+      "notes": "Task score 300, penalty 0, time used 00:18:17, weight coefficient 0.5. Same final score as the team ranked above; order as on the official sheet. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-emergency-fire-rescue-3",
+      "disciplineId": "scenario-emergency-fire-rescue",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "优理奇未来战士队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787451745642097497.pdf"
+        }
+      ],
+      "value": 137.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "unix-ai",
+      "oemName": "UniX AI",
+      "teamName": "优理奇未来战士队",
+      "notes": "Task score 300, penalty 25, time used 00:21:43, weight coefficient 0.5."
+    },
+    {
+      "id": "whrg-2026-scenario-home-housekeeping-1",
+      "disciplineId": "scenario-home-housekeeping",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "北京银河星数",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787451965643042823.pdf"
+        }
+      ],
+      "value": 305.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京银河星数",
+      "notes": "Task score 310, penalty 5, time used 00:26:12, weight coefficient 1."
+    },
+    {
+      "id": "whrg-2026-scenario-home-housekeeping-2",
+      "disciplineId": "scenario-home-housekeeping",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "竞技之神",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787451965643042823.pdf"
+        }
+      ],
+      "value": 297.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "竞技之神",
+      "notes": "Task score 302, penalty 5, time used 00:30:00, weight coefficient 1."
+    },
+    {
+      "id": "whrg-2026-scenario-home-housekeeping-3",
+      "disciplineId": "scenario-home-housekeeping",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "鸿鹄万里",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787451965643042823.pdf"
+        }
+      ],
+      "value": 249.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "鸿鹄万里",
+      "notes": "Task score 249, penalty 0, time used 00:30:00, weight coefficient 1."
+    },
+    {
+      "id": "whrg-2026-scenario-library-book-sorting-1",
+      "disciplineId": "scenario-library-book-sorting",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "清华上交智元联合队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260819/1787124714900072658.pdf"
+        }
+      ],
+      "value": 270.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "清华上交智元联合队",
+      "notes": "Task score 290, penalty 20, time used 00:30:00, weight coefficient 1. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-library-book-sorting-2",
+      "disciplineId": "scenario-library-book-sorting",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "北京人形-晓悟智能联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260819/1787124714900072658.pdf"
+        }
+      ],
+      "value": 240.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京人形-晓悟智能联队",
+      "notes": "Task score 250, penalty 10, time used 00:22:55, weight coefficient 1.\nRobot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-scenario-library-book-sorting-3",
+      "disciplineId": "scenario-library-book-sorting",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "北京智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260819/1787124714900072658.pdf"
+        }
+      ],
+      "value": 150.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "北京智元赛队",
+      "notes": "Task score 300, penalty 0, time used 00:11:46, weight coefficient 0.5. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-garden-park-management-1",
+      "disciplineId": "scenario-garden-park-management",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "北京人形河南科技学院计算机科学与技术学院",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260821/1787293204115068591.pdf"
+        }
+      ],
+      "value": 300.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京人形河南科技学院计算机科学与技术学院",
+      "notes": "Task score 300, penalty 0, time used 00:08:28, weight coefficient 1.\nRobot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-scenario-garden-park-management-2",
+      "disciplineId": "scenario-garden-park-management",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "华工智元具行队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260821/1787293204115068591.pdf"
+        }
+      ],
+      "value": 300.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "华工智元具行队",
+      "notes": "Task score 300, penalty 0, time used 00:09:31, weight coefficient 1. Same final score as the team ranked above; order as on the official sheet. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-garden-park-management-3",
+      "disciplineId": "scenario-garden-park-management",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "北京人形机器人创新中心-深圳大学联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260821/1787293204115068591.pdf"
+        }
+      ],
+      "value": 300.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京人形机器人创新中心-深圳大学联队",
+      "notes": "Task score 300, penalty 0, time used 00:09:51, weight coefficient 1. Same final score as the team ranked above; order as on the official sheet.\nRobot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-scenario-emergency-response-1",
+      "disciplineId": "scenario-emergency-response",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "深圳智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260824/1787555060688098553.pdf"
+        }
+      ],
+      "value": 250.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "深圳智元赛队",
+      "notes": "Task score 250, penalty 0, time used 00:20:00, weight coefficient 1. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-emergency-response-2",
+      "disciplineId": "scenario-emergency-response",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "优理奇暗码觉醒队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260824/1787555060688098553.pdf"
+        }
+      ],
+      "value": 150.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "unix-ai",
+      "oemName": "UniX AI",
+      "teamName": "优理奇暗码觉醒队",
+      "notes": "Task score 300, penalty 0, time used 00:03:27, weight coefficient 0.5."
+    },
+    {
+      "id": "whrg-2026-scenario-emergency-response-3",
+      "disciplineId": "scenario-emergency-response",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "无锡智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260824/1787555060688098553.pdf"
+        }
+      ],
+      "value": 150.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "无锡智元赛队",
+      "notes": "Task score 300, penalty 0, time used 00:03:30, weight coefficient 0.5. Same final score as the team ranked above; order as on the official sheet. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-catering-food-preparation-1",
+      "disciplineId": "scenario-catering-food-preparation",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "北京银河星数",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260824/1787555121449033394.pdf"
+        }
+      ],
+      "value": 295.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京银河星数",
+      "notes": "Task score 300, penalty 5, time used 00:06:55, weight coefficient 1."
+    },
+    {
+      "id": "whrg-2026-scenario-catering-food-preparation-2",
+      "disciplineId": "scenario-catering-food-preparation",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Spirit-AI",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260824/1787555121449033394.pdf"
+        }
+      ],
+      "value": 290.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "spirit-ai",
+      "oemName": "Spirit AI",
+      "teamName": "Spirit-AI",
+      "notes": "Task score 300, penalty 10, time used 00:08:27, weight coefficient 1."
+    },
+    {
+      "id": "whrg-2026-scenario-catering-food-preparation-3",
+      "disciplineId": "scenario-catering-food-preparation",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "北京人形机器人创新中心-深圳大学联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260824/1787555121449033394.pdf"
+        }
+      ],
+      "value": 290.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京人形机器人创新中心-深圳大学联队",
+      "notes": "Task score 300, penalty 10, time used 00:16:56, weight coefficient 1. Same final score as the team ranked above; order as on the official sheet.\nRobot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-scenario-office-general-service-1",
+      "disciplineId": "scenario-office-general-service",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "千寻智能",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644178175033367.pdf"
+        }
+      ],
+      "value": 190.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "spirit-ai",
+      "oemName": "Spirit AI",
+      "teamName": "千寻智能",
+      "notes": "Task score 190, penalty 0, time used 00:10:10, weight coefficient 1."
+    },
+    {
+      "id": "whrg-2026-scenario-office-general-service-2",
+      "disciplineId": "scenario-office-general-service",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "深圳智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644178175033367.pdf"
+        }
+      ],
+      "value": 150.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "深圳智元赛队",
+      "notes": "Task score 300, penalty 0, time used 00:07:25, weight coefficient 0.5. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-office-general-service-3",
+      "disciplineId": "scenario-office-general-service",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "宁夏智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644178175033367.pdf"
+        }
+      ],
+      "value": 150.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "宁夏智元赛队",
+      "notes": "Task score 300, penalty 0, time used 00:07:48, weight coefficient 0.5. Same final score as the team ranked above; order as on the official sheet. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-industrial-packing-storage-1",
+      "disciplineId": "scenario-industrial-packing-storage",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "北京智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644214733007724.pdf"
+        }
+      ],
+      "value": 150.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "北京智元赛队",
+      "notes": "Task score 300, penalty 0, time used 00:08:32, weight coefficient 0.5. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-industrial-packing-storage-2",
+      "disciplineId": "scenario-industrial-packing-storage",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "成都智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644214733007724.pdf"
+        }
+      ],
+      "value": 150.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "成都智元赛队",
+      "notes": "Task score 300, penalty 0, time used 00:11:47, weight coefficient 0.5. Same final score as the team ranked above; order as on the official sheet. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-industrial-packing-storage-3",
+      "disciplineId": "scenario-industrial-packing-storage",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "无锡智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644214733007724.pdf"
+        }
+      ],
+      "value": 145.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "无锡智元赛队",
+      "notes": "Task score 300, penalty 10, time used 00:11:16, weight coefficient 0.5. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-ev-charging-1",
+      "disciplineId": "scenario-ev-charging",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "北京人形-晓悟智能联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644261948044020.pdf"
+        }
+      ],
+      "value": 300.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京人形-晓悟智能联队",
+      "notes": "Task score 300, penalty 0, time used 00:06:47, weight coefficient 1.\nRobot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-scenario-ev-charging-2",
+      "disciplineId": "scenario-ev-charging",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "擎宇队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644261948044020.pdf"
+        }
+      ],
+      "value": 300.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "擎宇队",
+      "notes": "Task score 300, penalty 0, time used 00:17:03, weight coefficient 1. Same final score as the team ranked above; order as on the official sheet."
+    },
+    {
+      "id": "whrg-2026-scenario-ev-charging-3",
+      "disciplineId": "scenario-ev-charging",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "北京人形机器人创新中心+北科北航联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644261948044020.pdf"
+        }
+      ],
+      "value": 160.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京人形机器人创新中心+北科北航联队",
+      "notes": "Task score 160, penalty 0, time used 00:13:54, weight coefficient 1.\nRobot model not named.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-scenario-industrial-assembly-loading-1",
+      "disciplineId": "scenario-industrial-assembly-loading",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "成都智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737129696047981.pdf"
+        }
+      ],
+      "value": 237.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "成都智元赛队",
+      "notes": "Task score 247, penalty 10, time used 00:17:29, weight coefficient 1. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-industrial-assembly-loading-2",
+      "disciplineId": "scenario-industrial-assembly-loading",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "上海智元队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737129696047981.pdf"
+        }
+      ],
+      "value": 225.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "上海智元队",
+      "notes": "Task score 240, penalty 15, time used 00:17:49, weight coefficient 1. AGIBOT model not named."
+    },
+    {
+      "id": "whrg-2026-scenario-industrial-assembly-loading-3",
+      "disciplineId": "scenario-industrial-assembly-loading",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "灵犀智涌队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737129696047981.pdf"
+        }
+      ],
+      "value": 160.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "灵犀智涌队",
+      "notes": "Task score 170, penalty 10, time used 00:20:00, weight coefficient 1."
+    },
+    {
+      "id": "whrg-2026-scenario-retail-service-1",
+      "disciplineId": "scenario-retail-service",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "宁波具泛智能",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737173050049048.pdf"
+        }
+      ],
+      "value": 300.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "宁波具泛智能",
+      "notes": "Task score 300, penalty 0, time used 00:07:53, weight coefficient 1."
+    },
+    {
+      "id": "whrg-2026-scenario-retail-service-2",
+      "disciplineId": "scenario-retail-service",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "北京银河星数",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737173050049048.pdf"
+        }
+      ],
+      "value": 300.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京银河星数",
+      "notes": "Task score 300, penalty 0, time used 00:08:15, weight coefficient 1. Same final score as the team ranked above; order as on the official sheet."
+    },
+    {
+      "id": "whrg-2026-scenario-retail-service-3",
+      "disciplineId": "scenario-retail-service",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "银河通用机器人",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260826/1787737173050049048.pdf"
+        }
+      ],
+      "value": 300.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "galbot",
+      "oemName": "Galbot",
+      "teamName": "银河通用机器人",
+      "notes": "Task score 300, penalty 0, time used 00:08:22, weight coefficient 1. Same final score as the team ranked above; order as on the official sheet."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-block-building-1",
+      "disciplineId": "dexterous-hand-block-building",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "上海智元队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787488210380057837.pdf"
+        }
+      ],
+      "displayMark": "20 blocks, 00:02:07, coefficient 1.0",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "上海智元队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-block-building-2",
+      "disciplineId": "dexterous-hand-block-building",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "上海电机学院galaxy星璨队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787488210380057837.pdf"
+        }
+      ],
+      "displayMark": "20 blocks, 00:03:22, coefficient 1.0",
+      "unlistedRobot": true,
+      "teamName": "上海电机学院galaxy星璨队",
+      "notes": "Robot or hand model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-block-building-3",
+      "disciplineId": "dexterous-hand-block-building",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "深圳智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787488210380057837.pdf"
+        }
+      ],
+      "displayMark": "20 blocks, 00:02:08, coefficient 0.5",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "深圳智元赛队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-powder-weighing-1",
+      "disciplineId": "dexterous-hand-powder-weighing",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "武大智元联合队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787488256556038754.pdf"
+        }
+      ],
+      "displayMark": "00:00:27, coefficient 1.0",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "武大智元联合队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-powder-weighing-2",
+      "disciplineId": "dexterous-hand-powder-weighing",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "追梦&天机&艾欧联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787488256556038754.pdf"
+        }
+      ],
+      "displayMark": "00:00:17, coefficient 0.5",
+      "unlistedRobot": true,
+      "teamName": "追梦&天机&艾欧联队",
+      "notes": "Robot or hand model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-powder-weighing-3",
+      "disciplineId": "dexterous-hand-powder-weighing",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "北京人形-北交大-强脑知行联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787488256556038754.pdf"
+        }
+      ],
+      "displayMark": "00:00:23, coefficient 0.5",
+      "unlistedRobot": true,
+      "teamName": "北京人形-北交大-强脑知行联队",
+      "notes": "Robot or hand model not named on the sheet.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-tweezers-beans-1",
+      "disciplineId": "dexterous-hand-tweezers-beans",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "成都智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787495629595040965.pdf"
+        }
+      ],
+      "value": 70.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 70, coefficient 1.0, 00:05:00",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "成都智元赛队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-tweezers-beans-2",
+      "disciplineId": "dexterous-hand-tweezers-beans",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "深圳智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787495629595040965.pdf"
+        }
+      ],
+      "value": 44.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 88, coefficient 0.5, 00:05:00",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "深圳智元赛队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-tweezers-beans-3",
+      "disciplineId": "dexterous-hand-tweezers-beans",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "北京人形-北交大-强脑思源联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260823/1787495629595040965.pdf"
+        }
+      ],
+      "value": 35.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 71, coefficient 0.5, 00:05:00",
+      "unlistedRobot": true,
+      "teamName": "北京人形-北交大-强脑思源联队",
+      "notes": "Robot or hand model not named on the sheet.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-power-tool-assembly-1",
+      "disciplineId": "dexterous-hand-power-tool-assembly",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "灵心巧手",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260824/1787554977291034126.pdf"
+        }
+      ],
+      "value": 17.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 17, coefficient 1.0, 00:05:00",
+      "unlistedRobot": true,
+      "teamName": "灵心巧手",
+      "notes": "Robot or hand model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-power-tool-assembly-2",
+      "disciplineId": "dexterous-hand-power-tool-assembly",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "通研院BIGHand",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260824/1787554977291034126.pdf"
+        }
+      ],
+      "value": 9.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 18, coefficient 0.5, 00:02:49",
+      "unlistedRobot": true,
+      "teamName": "通研院BIGHand",
+      "notes": "Robot or hand model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-power-tool-assembly-3",
+      "disciplineId": "dexterous-hand-power-tool-assembly",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "无锡智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260824/1787554977291034126.pdf"
+        }
+      ],
+      "value": 9.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 18, coefficient 0.5, 00:02:51",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "无锡智元赛队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-nail-fixing-1",
+      "disciplineId": "dexterous-hand-nail-fixing",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "无锡智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644011980016736.pdf"
+        }
+      ],
+      "value": 9.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 18, coefficient 0.5, overtime 25.69 s",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "无锡智元赛队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-nail-fixing-2",
+      "disciplineId": "dexterous-hand-nail-fixing",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "北京智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644011980016736.pdf"
+        }
+      ],
+      "value": 9.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 18, coefficient 0.5, overtime not completed",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "北京智元赛队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-nail-fixing-3",
+      "disciplineId": "dexterous-hand-nail-fixing",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "“北京人形-北邮”飞雁队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644011980016736.pdf"
+        }
+      ],
+      "value": 8.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 17, coefficient 0.5",
+      "unlistedRobot": true,
+      "teamName": "“北京人形-北邮”飞雁队",
+      "notes": "Robot or hand model not named on the sheet.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-unpacking-1",
+      "disciplineId": "dexterous-hand-unpacking",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "北京智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644054400001652.pdf"
+        }
+      ],
+      "value": 3.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 6, coefficient 0.5",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "北京智元赛队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-unpacking-2",
+      "disciplineId": "dexterous-hand-unpacking",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "无锡智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644054400001652.pdf"
+        }
+      ],
+      "value": 2.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 5, coefficient 0.5, overtime 59.53 s",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "无锡智元赛队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-unpacking-3",
+      "disciplineId": "dexterous-hand-unpacking",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "北京人形-北交大-强脑知行联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644054400001652.pdf"
+        }
+      ],
+      "value": 2.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 5, coefficient 0.5, overtime 1:39.38",
+      "unlistedRobot": true,
+      "teamName": "北京人形-北交大-强脑知行联队",
+      "notes": "Robot or hand model not named on the sheet.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-cable-connection-1",
+      "disciplineId": "dexterous-hand-cable-connection",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "上海智元队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644099249099399.pdf"
+        }
+      ],
+      "value": 4.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 8, coefficient 0.5, 00:02:53",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "上海智元队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-cable-connection-2",
+      "disciplineId": "dexterous-hand-cable-connection",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "追梦&天机&艾欧联队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644099249099399.pdf"
+        }
+      ],
+      "value": 4.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 8, coefficient 0.5, 00:02:57",
+      "unlistedRobot": true,
+      "teamName": "追梦&天机&艾欧联队",
+      "notes": "Robot or hand model not named on the sheet."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-cable-connection-3",
+      "disciplineId": "dexterous-hand-cable-connection",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "北京人形-北信科-星驰智械队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644099249099399.pdf"
+        }
+      ],
+      "value": 4.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 8, coefficient 0.5, 00:03:28",
+      "unlistedRobot": true,
+      "teamName": "北京人形-北信科-星驰智械队",
+      "notes": "Robot or hand model not named on the sheet.",
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)"
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-bottle-opening-1",
+      "disciplineId": "dexterous-hand-bottle-opening",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "成都智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644137491017681.pdf"
+        }
+      ],
+      "value": 10.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 20, coefficient 0.5, 00:03:43",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "成都智元赛队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-bottle-opening-2",
+      "disciplineId": "dexterous-hand-bottle-opening",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "上海智元队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644137491017681.pdf"
+        }
+      ],
+      "value": 9.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 18, coefficient 0.5, 00:05:00",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "上海智元队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    },
+    {
+      "id": "whrg-2026-dexterous-hand-bottle-opening-3",
+      "disciplineId": "dexterous-hand-bottle-opening",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "宁夏智元赛队",
+      "sources": [
+        {
+          "label": "Official results PDF",
+          "url": "https://www.whrgoc.com/resources/uploads/20260825/1787644137491017681.pdf"
+        }
+      ],
+      "value": 8.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "displayMark": "task 17, coefficient 0.5, 00:05:00",
+      "unlistedRobot": true,
+      "oemKey": "agibot",
+      "oemName": "AGIBOT",
+      "teamName": "宁夏智元赛队",
+      "notes": "Robot or hand model not named on the sheet. AGIBOT team."
+    }
+  ],
+  "edition": "2",
+  "timezone": "Asia/Shanghai",
+  "url": "https://www.whrgoc.com/",
+  "notes": "Chinese name: 第二届世界人形机器人运动会.\nPrimary results are taken from official 名次/成绩公告 PDFs on whrgoc.com (each row links its PDF). Robot models are usually not printed on those sheets, so most rows are unlistedRobot.\nv0.4 adds the dexterous-hand finals, 12 scenario finals, combat, dance, weightlifting (heavyweight), pitch-pot throwing, wushu optional routine, table tennis and football podiums. Podiums only, except combat and table tennis (place 4 listed) and street dance (place 4 listed).\nCorrections applied: 家政服务岗, 宾客服务岗 and 消防救援岗 use the 更正 sheets of 23 Aug 2026; 取消部分赛队成绩的通报 (20 Aug, 22 Aug, 26 Aug) are applied (Simbot战队, 优理奇暗码觉醒队 in fire rescue, 凌霄筑梦, 华工智元·具能队 are not ranked).\nFootball has no official whrgoc.com finals PDF in the announcement archive; podiums rest on the RCAP Beijing Masters award sheet, Tsinghua University, Xinhua and press. 3v3 U19 silver and bronze rest on one secondary ledger (flagged in the rows).\nOpen gaps: lightweight weightlifting (no result sheet found); 4×100 m relay sheet lists only the winner; one of the 21 scenario events could not be identified among the 85 announcements (20 finals found: 12 scenario + 8 dexterous hand); group stages and early knockout rounds (table tennis, street dance, football) are not transcribed; Atlas Company.id is missing for Tiangong/X-Humanoid, Honor, Galbot, UniX AI, Lumos and others.\nA manufacturer medal table (AGIBOT 18-16-12 etc.) circulated in news and secondary sites; it is not copied because no official sheet was found.\nDiscipline id athletics-400m-hurdles was renamed to athletics-400m-obstacle in v0.5 (official rules §1.3.4: 400米障碍 is a 16-obstacle course, not a hurdle race).",
+  "teamCount": 666,
+  "countryCount": 16,
+  "officialDisciplineCount": 51
+}

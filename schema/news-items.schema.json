@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NewsItem[]",
+  "type": "array",
+  "items": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://humanoids.fyi.local/schema/news-item.json",
+    "title": "NewsItem",
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "title",
+      "summary",
+      "url",
+      "source",
+      "publishedAt",
+      "category",
+      "tags"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "summary": {
+        "type": "string",
+        "maxLength": 280
+      },
+      "url": {
+        "type": "string",
+        "minLength": 1
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      },
+      "sourceCountry": {
+        "description": "ISO 3166-1 alpha-2 country of the publisher's headquarters (same format as competition location.country); null if unclear or international.",
+        "anyOf": [
+          {
+            "type": "string",
+            "pattern": "^[A-Z]{2}$"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "publishedAt": {
+        "type": "string",
+        "minLength": 1
+      },
+      "category": {
+        "enum": [
+          "competition",
+          "news",
+          "product",
+          "research"
+        ]
+      },
+      "tags": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "robotIds": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "oemIds": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "imageUrl": {
+        "type": "string"
+      },
+      "via": {
+        "enum": [
+          "manual",
+          "other",
+          "robot-news-api"
+        ]
+      },
+      "attribution": {
+        "type": "string"
+      }
+    }
+  }
+}

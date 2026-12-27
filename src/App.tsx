@@ -3,7 +3,7 @@ import { useNavigate, useLocation, useSearchParams } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import PLYViewer, { preloadPLY } from './components/PLYViewer';
 import SupplyChainGraph from './components/SupplyChainGraph';
-import { companies, relationships, componentCategories, vlaModels, rewardModels, rewardComparisons, worldModels, vizTools, headDesigns, companyFunding, topInvestors, companyProduction, factoryDirectory, manufacturingPartners, simPlatforms, safetyStandards, oemSafetyProfiles } from './data';
+import { companies, relationships, componentCategories, vlaModels, rewardModels, rewardComparisons, worldModels, vizTools, headDesigns, companyFunding, topInvestors, companyProduction, factoryDirectory, manufacturingPartners, simPlatforms, safetyStandards, oemSafetyProfiles, competitions, competitionRecordForRobot } from './data';
 import type { RobotSpecs, RewardModelType, WorldModelType, VizToolType, FaceDisplayType, FundingStatus, FactoryStatus, SimPlatformType, SafetyComplianceLevel, OemSafetyProfile } from './data';
 import RewardChart from './components/RewardChart';
 import ApiDocs from './components/ApiDocs';
@@ -13,16 +13,20 @@ import ShopCategoryView from './components/ShopCategoryView';
 import { liveCategories, categoryBySlug, SHOP_GROUP_LABELS } from './data/shopCatalog';
 import SampleExplorer from './components/SampleExplorer';
 import Arena from './components/Arena';
+import Competitions, { CompetitionRecord } from './components/Competitions';
+import News from './components/News';
 import './App.css';
 
 // Start fetching the skeleton model immediately on module load
 preloadPLY('/models/skeleton.ply');
 
-type TabGroup = 'overview' | 'industry' | 'shop' | 'arena' | 'hardware' | 'software' | 'hri' | 'cli' | 'api';
+type TabGroup = 'overview' | 'industry' | 'compete' | 'news' | 'shop' | 'arena' | 'hardware' | 'software' | 'hri' | 'cli' | 'api';
 
 const TAB_GROUPS: { id: TabGroup; label: string }[] = [
   { id: 'overview', label: 'Overview' },
   { id: 'industry', label: 'Industry' },
+  { id: 'compete', label: 'Competitions' },
+  { id: 'news', label: 'News' },
   { id: 'shop' as TabGroup, label: 'Shop' },
   { id: 'arena', label: 'Arena' },
   { id: 'hardware', label: 'Hardware' },
@@ -45,6 +49,9 @@ const TABS: { id: string; label: string; group: TabGroup; hidden?: boolean }[] =
   { id: 'funding', label: 'Funding', group: 'industry' },
   { id: 'timeline', label: 'Buildout', group: 'industry' },
   { id: 'factories', label: 'Factories', group: 'industry' },
+  // Compete — one tab, so the group pill is the navigation
+  { id: 'competitions', label: 'Competitions', group: 'compete' },
+  { id: 'news', label: 'News', group: 'news' },
   // Shop tabs are generated from the component catalog (see liveCategories()).
   // Arena
   { id: 'arena_oems', label: 'Atlas Arena', group: 'arena' },
@@ -96,6 +103,8 @@ const TAB_TO_PATH: Record<string, string> = {
   factories: '/industry/factories',
   geopolitics: '/industry/geopolitics',
   timeline: '/industry/buildout',
+  competitions: '/competitions',
+  news: '/news',
   arena_oems: '/arena/humanoids',
   arena_suppliers: '/arena/suppliers',
   arena_vla: '/arena/vla',
@@ -149,6 +158,8 @@ const TAB_META: Record<string, { title: string; description: string }> = {
   geopolitics: { title: 'Humanoid Robot Geopolitics - US vs China Supply Chain | Humanoid Atlas', description: 'Geopolitical analysis of the humanoid robot supply chain. Compare US, China, and global supplier dependencies, self-sufficiency scores, and bottleneck exposure.' },
   network: { title: 'Humanoid Robot Supply Chain Network Graph | Humanoid Atlas', description: 'Interactive network visualization of all humanoid robot OEM-supplier relationships. Explore the full supply chain graph.' },
   timeline: { title: 'Humanoid Robot Industry Buildout Timeline | Humanoid Atlas', description: 'Timeline of humanoid robot development milestones, production ramp-ups, and industry buildout.' },
+  competitions: { title: 'Humanoid Robot Competitions | Humanoid Atlas', description: 'Results from humanoid robot competitions, including the World Humanoid Robot Games, Beijing humanoid half marathons, and RoboCup. Every result links to its source.' },
+  news: { title: 'Humanoid Robot News | Humanoid Atlas', description: 'Short summaries of humanoid robot news, competition coverage, products, and research, each linking to the original publisher.' },
   // Shop meta is generated dynamically per component category (see tabMeta below).
   arena_oems: { title: 'Atlas Arena - Vote on the Best Humanoid | Atlas Arena', description: 'Head-to-head humanoid matchups. Vote on best specs, best value, most production-ready, and best design. Community-driven Elo rankings across 38 OEMs.' },
   arena_suppliers: { title: 'Supplier Arena - Vote on the Best Robotics Supplier | Atlas Arena', description: 'Head-to-head supplier matchups by component category. Compare motors, reducers, batteries, compute and more. Community-driven Elo rankings.' },
@@ -1113,7 +1124,7 @@ function useLegacyHashRedirect(navigate: ReturnType<typeof useNavigate>) {
       const companyId = hash.slice(9);
       navigate(`/?company=${companyId}`, { replace: true });
     }
-  }, []);
+  }, [navigate]);
 }
 
 const TYPE_DISPLAY: Record<string, string> = {
@@ -1135,6 +1146,9 @@ export default function App() {
   const shopCategories = liveCategories();
   const shopCategorySlug = shopMatch ? (shopMatch[1] || shopCategories[0]?.slug || '') : '';
   const shopProductSlug = shopMatch ? (shopMatch[2] || null) : null;
+  const competitionMatch = location.pathname.match(/^\/competitions(?:\/([^/]+))?(?:\/([^/]+))?\/?$/);
+  const competitionEventId = competitionMatch?.[1] ? decodeURIComponent(competitionMatch[1]) : null;
+  const competitionDisciplineId = competitionMatch?.[2] ? decodeURIComponent(competitionMatch[2]) : null;
   // Shop nav is a single row that drills down: it shows the parent component
   // groups (Actuation, End Effectors, ...) until one is pressed, then it swaps
   // to that group's categories (with a back control), keeping ~14 categories from
@@ -1147,12 +1161,25 @@ export default function App() {
   // Derive activeTab from URL path
   const activeTab = useMemo(() => {
     if (/^\/shop(\/|$)/.test(location.pathname)) return 'shop';
+    if (/^\/competitions(\/|$)/.test(location.pathname)) return 'competitions';
+    if (location.pathname === '/news' || location.pathname === '/news/') return 'news';
     return PATH_TO_TAB[location.pathname] || 'skeleton';
   }, [location.pathname]);
 
   const activeTabGroup: TabGroup =
     activeTab === 'shop' ? 'shop' : (TABS.find((t) => t.id === activeTab)?.group || 'overview');
-  const [companyId, setCompanyId] = useState<string | null>(searchParams.get('company') || null);
+  const urlCompany = searchParams.get('company');
+  const [companyId, setCompanyId] = useState<string | null>(urlCompany);
+  // Follow ?company= when the URL changes. Setting state during render
+  // avoids a second effect pass.
+  const onCompetitionsOrNews = location.pathname.startsWith('/competitions') || location.pathname.startsWith('/news');
+  // Company pages are a separate history entry. Do not keep a stale company
+  // open on competitions or news, or Back is replaced into that company again.
+  if (onCompetitionsOrNews && !urlCompany && companyId) {
+    setCompanyId(null);
+  } else if (urlCompany && urlCompany !== companyId) {
+    setCompanyId(urlCompany);
+  }
   const [actuatorType, setActuatorType] = useState<'linear' | 'rotary'>('linear');
   const [chainFocus, setChainFocus] = useState<string | null>(null);
   const [vlaFilter, setVlaFilter] = useState<'all' | 'open' | 'closed'>('all');
@@ -1188,9 +1215,7 @@ export default function App() {
   const [searchOpen, setSearchOpen] = useState(false);
   const [smartAnswer, setSmartAnswer] = useState<{ answer: string; companyIds: string[] } | null>(null);
   const [smartLoading, setSmartLoading] = useState(false);
-  const [thesis, setThesis] = useState<string | null>(null);
-  const [thesisLoading, setThesisLoading] = useState(false);
-  const thesisCache = useRef<Map<string, string>>(new Map());
+  const [thesisById, setThesisById] = useState<Record<string, string>>({});
   const [graphQuery, setGraphQuery] = useState('');
   const [graphHighlightIds, setGraphHighlightIds] = useState<Set<string> | null>(null);
   const [graphQuerying, setGraphQuerying] = useState(false);
@@ -1200,11 +1225,9 @@ export default function App() {
   const [compareIds, setCompareIds] = useState<[string, string] | null>(null);
   const [compareAnalysis, setCompareAnalysis] = useState<string | null>(null);
   const [compareLoading, setCompareLoading] = useState(false);
-  const [aiSummary, setAiSummary] = useState<string | null>(null);
-  const [aiLoading, setAiLoading] = useState(false);
+  const [scenarioSummaries, setScenarioSummaries] = useState<Record<string, string>>({});
   const [nlQuery, setNlQuery] = useState('');
   const [nlParsing, setNlParsing] = useState(false);
-  const summaryCache = useRef<Map<string, string>>(new Map());
   const searchRef = useRef<HTMLDivElement>(null);
 
   const sortedOems = useMemo(
@@ -1212,21 +1235,19 @@ export default function App() {
     [likes],
   );
 
-  // Sync companyId to URL query param
+  // Sync companyId to URL query param. Competition and news pages keep
+  // their path so backing out of a company returns to that page.
   useEffect(() => {
-    if (companyId) {
-      const currentPath = TAB_TO_PATH[activeTab] || '/';
-      navigate(`${currentPath}?company=${companyId}`, { replace: true });
+    if (!companyId) return;
+    // Competitions and news keep their own query (filters, category). A stale
+    // company id must not replace those history entries.
+    if (location.pathname.startsWith('/competitions') || location.pathname.startsWith('/news')) return;
+    const currentPath = TAB_TO_PATH[activeTab] || '/';
+    const next = `${currentPath}?company=${companyId}`;
+    if (`${location.pathname}${location.search}` !== next) {
+      navigate(next, { replace: true });
     }
-  }, [companyId]);
-
-  // Pick up company from URL on mount / navigation
-  useEffect(() => {
-    const urlCompany = searchParams.get('company');
-    if (urlCompany && urlCompany !== companyId) {
-      setCompanyId(urlCompany);
-    }
-  }, [searchParams]);
+  }, [companyId, activeTab, location.pathname, location.search, navigate]);
 
   // Mobile detection for skeleton interactive
   useEffect(() => {
@@ -1294,21 +1315,20 @@ export default function App() {
       .catch(() => {});
   }, []);
 
-  // Fetch AI summary when scenario cuts change
-  useEffect(() => {
-    if (cutCountries.size === 0 && cutCompanies.size === 0) {
-      setAiSummary(null);
-      return;
-    }
-    const cacheKey = [...cutCompanies].sort().join(',') + '|' + [...cutCountries].sort().join(',');
-    if (summaryCache.current.has(cacheKey)) {
-      setAiSummary(summaryCache.current.get(cacheKey)!);
-      return;
-    }
-    const impact = getUnifiedImpact(cutCountries, cutCompanies);
-    if (!impact) { setAiSummary(null); return; }
+  const scenarioCutsActive = cutCountries.size > 0 || cutCompanies.size > 0;
+  const scenarioCacheKey = `${[...cutCompanies].sort().join(',')}|${[...cutCountries].sort().join(',')}`;
+  const storedScenarioSummary = scenarioSummaries[scenarioCacheKey];
+  const scenarioImpact = scenarioCutsActive ? getUnifiedImpact(cutCountries, cutCompanies) : null;
+  const aiSummary = scenarioCutsActive && storedScenarioSummary ? storedScenarioSummary : null;
+  const aiLoading = scenarioCutsActive && !!scenarioImpact && storedScenarioSummary === undefined;
 
-    setAiLoading(true);
+  // Fetch AI summary when scenario cuts change.
+  useEffect(() => {
+    if (!scenarioCutsActive) return;
+    if (Object.hasOwn(scenarioSummaries, scenarioCacheKey)) return;
+    const impact = getUnifiedImpact(cutCountries, cutCompanies);
+    if (!impact) return;
+    let cancelled = false;
     fetch('/api/scenario-summary', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -1321,23 +1341,25 @@ export default function App() {
     })
       .then((r) => r.json())
       .then((d) => {
-        const text = d.summary || null;
-        if (text) summaryCache.current.set(cacheKey, text);
-        setAiSummary(text);
+        if (cancelled) return;
+        const text = d.summary || '';
+        setScenarioSummaries((prev) => ({ ...prev, [scenarioCacheKey]: text }));
       })
-      .catch(() => setAiSummary(null))
-      .finally(() => setAiLoading(false));
-  }, [cutCountries, cutCompanies, activeScenarios]);
+      .catch(() => { if (!cancelled) setScenarioSummaries((prev) => ({ ...prev, [scenarioCacheKey]: '' })); });
+    return () => { cancelled = true; };
+  }, [scenarioCutsActive, scenarioCacheKey, scenarioSummaries, cutCountries, cutCompanies, activeScenarios]);
 
-  // Fetch investment thesis for supplier detail pages
+  const storedThesis = companyId ? thesisById[companyId] : undefined;
+  const thesisCompany = companyId ? companies.find((c) => c.id === companyId) : undefined;
+  const thesis = storedThesis ? storedThesis : null;
+  const thesisLoading = !!thesisCompany && thesisCompany.type !== 'oem' && storedThesis === undefined;
+
+  // Fetch investment thesis for supplier detail pages.
   useEffect(() => {
-    if (!companyId) { setThesis(null); return; }
+    if (!companyId) return;
     const company = companies.find((c) => c.id === companyId);
-    if (!company || company.type === 'oem') { setThesis(null); return; }
-    if (thesisCache.current.has(companyId)) {
-      setThesis(thesisCache.current.get(companyId)!);
-      return;
-    }
+    if (!company || company.type === 'oem') return;
+    if (Object.hasOwn(thesisById, companyId)) return;
     const oemIds = new Set(oems.map((c) => c.id));
     const customerRels = relationships.filter((r) => r.from === companyId && oemIds.has(r.to));
     const uniqueOemIds = [...new Set(customerRels.map((r) => r.to))];
@@ -1352,7 +1374,7 @@ export default function App() {
           .map((s) => ({ name: s.name, country: s.country }))
       : [];
 
-    setThesisLoading(true);
+    let cancelled = false;
     fetch('/api/investment-thesis', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -1366,13 +1388,13 @@ export default function App() {
     })
       .then((r) => r.json())
       .then((d) => {
-        const text = d.thesis || null;
-        if (text) thesisCache.current.set(companyId, text);
-        setThesis(text);
+        if (cancelled) return;
+        const text = d.thesis || '';
+        setThesisById((prev) => ({ ...prev, [companyId]: text }));
       })
-      .catch(() => setThesis(null))
-      .finally(() => setThesisLoading(false));
-  }, [companyId]);
+      .catch(() => { if (!cancelled) setThesisById((prev) => ({ ...prev, [companyId]: '' })); });
+    return () => { cancelled = true; };
+  }, [companyId, thesisById]);
 
   const selectedComponent = useMemo(
     () => (activeTab !== 'skeleton' ? componentCategories.find((c) => c.id === activeTab) : null),
@@ -1573,7 +1595,7 @@ export default function App() {
     setSearchQuery('');
     setCompanyChat('');
     setCompanyChatAnswer(null);
-  }, []);
+  }, [setCompanyId]);
 
   const handleLike = useCallback((oemId: string) => {
     const removing = likedByMe.has(oemId);
@@ -1613,7 +1635,10 @@ export default function App() {
     setCompanyId(null);
     // Return to the originating tab (e.g. All OEMs) and drop the stale
     // ?company= query param so a refresh/share of that URL doesn't reopen the detail.
-    navigate(TAB_TO_PATH[activeTab] || '/', { replace: true });
+    const returnPath = location.pathname.startsWith('/competitions') || location.pathname.startsWith('/news')
+      ? location.pathname.replace(/\/$/, '')
+      : (TAB_TO_PATH[activeTab] || '/');
+    navigate(returnPath, { replace: true });
   };
 
   // ==================== COMPARISON VIEW ====================
@@ -1905,6 +1930,14 @@ export default function App() {
             </div>
           </div>
 
+          <CompetitionRecord
+            rows={competitionRecordForRobot(selectedCompany.id)}
+            onOpenEvent={(eventId) => {
+              setCompanyId(null);
+              navigate(`/competitions/${eventId}`);
+            }}
+          />
+
           {supplierRels.length > 0 && (
             <div className="company-section">
               <h3 className="section-title">Suppliers ({supplierRels.length})</h3>
@@ -1992,10 +2025,10 @@ export default function App() {
                 )}
               </div>
 
-              {(thesisLoading || thesis) && (
+              {((thesisLoading && !thesis) || thesis) && (
                 <div className="company-section">
                   <h3 className="section-title">Supply Chain Analysis</h3>
-                  {thesisLoading ? (
+                  {thesisLoading && !thesis ? (
                     <p className="scenario-desc" style={{ fontStyle: 'italic', color: 'var(--text-dim)' }}>Generating analysis...</p>
                   ) : (
                     <p className="scenario-desc">{thesis}</p>
@@ -2316,6 +2349,9 @@ export default function App() {
 
   // ==================== MAIN VIEW (tabs) ====================
   const shopCategory = shopCategorySlug ? categoryBySlug(shopCategorySlug) : undefined;
+  const competitionEvent = competitionEventId
+    ? competitions.find((event) => event.id === competitionEventId)
+    : undefined;
   const tabMeta =
     activeTab === 'shop'
       ? {
@@ -2324,8 +2360,24 @@ export default function App() {
             ? `Source ${shopCategory.label} for humanoid robotics programs. Atlas brokers supplier introductions and pricing.`
             : 'NDAA-conscious humanoid components sourced through Atlas supplier partnerships.',
         }
+      : activeTab === 'news'
+        ? TAB_META.news
+      : activeTab === 'competitions'
+        ? competitionEvent
+          ? {
+              title: `${competitionEvent.name} (${competitionEvent.year}) | Humanoid Atlas`,
+              description: `Results from ${competitionEvent.name} in ${competitionEvent.location.city}, ${competitionEvent.location.country}. Rank, marks, robots, teams, and sources.`,
+            }
+          : competitionEventId
+            ? {
+                title: 'Competition not found | Humanoid Atlas',
+                description: 'This competition is not in the Humanoid Atlas dataset.',
+              }
+            : TAB_META.competitions
       : TAB_META[activeTab] || TAB_META.skeleton;
-  const canonicalPath = activeTab === 'shop' ? location.pathname : TAB_TO_PATH[activeTab] || '/';
+  const canonicalPath = activeTab === 'shop' || activeTab === 'competitions' || activeTab === 'news'
+    ? location.pathname
+    : TAB_TO_PATH[activeTab] || '/';
 
   return (
     <div className="app">
@@ -2528,6 +2580,10 @@ export default function App() {
       )}
 
       <main className={activeTabGroup === 'shop' ? 'component-view' : activeTabGroup === 'cli' ? 'component-view' : activeTabGroup === 'api' ? 'component-view' : activeTabGroup === 'arena' ? 'component-view' : activeTab === 'skeleton' ? 'skeleton-view' : activeTab === 'network' ? 'skeleton-view' : activeTab === 'timeline' ? 'geo-view' : activeTab === 'geopolitics' ? 'geo-view' : activeTab === 'funding' ? 'geo-view' : activeTab === 'factories' ? 'geo-view' : 'component-view'}>
+        {activeTab === 'competitions' && (
+          <Competitions eventId={competitionEventId} disciplineId={competitionDisciplineId} />
+        )}
+        {activeTab === 'news' && <News />}
         {/* Skeleton tab */}
         {activeTab === 'skeleton' && (
           <div className={`skeleton-interactive${skeletonRegion && skeletonSidebarOpen && !isMobile ? ' skeleton-interactive--sidebar-open' : ''}`}>
@@ -3319,10 +3375,10 @@ export default function App() {
 
                 {(activeScenarios.size > 0 || cutCountries.size > 0 || cutCompanies.size > 0) && (
                   <div className="scenario-descs">
-                    {aiLoading ? (
-                      <div className="scenario-desc" style={{ fontStyle: 'italic', color: 'var(--text-dim)' }}>Generating analysis...</div>
-                    ) : aiSummary ? (
+                    {aiSummary ? (
                       <div className="scenario-desc">{aiSummary}</div>
+                    ) : aiLoading ? (
+                      <div className="scenario-desc" style={{ fontStyle: 'italic', color: 'var(--text-dim)' }}>Generating analysis...</div>
                     ) : activeScenarios.size > 0 ? (
                       SCENARIOS.filter((s) => activeScenarios.has(s.id)).map((s) => (
                         <div key={s.id} className="scenario-desc">{s.description}</div>

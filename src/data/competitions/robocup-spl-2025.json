@@ -1,0 +1,401 @@
+{
+  "id": "robocup-spl-2025",
+  "name": "RoboCup 2025 Standard Platform League",
+  "seriesId": "robocup-spl",
+  "seriesName": "RoboCup Standard Platform League",
+  "edition": "2025",
+  "year": 2025,
+  "startDate": "2025-07-15",
+  "endDate": "2025-07-21",
+  "timezone": "America/Bahia",
+  "location": {
+    "city": "Salvador",
+    "country": "BR"
+  },
+  "organizers": [
+    "RoboCup Federation",
+    "RoboCup Standard Platform League"
+  ],
+  "url": "https://spl.robocup.org/results-2025/",
+  "sources": [
+    {
+      "label": "Official SPL 2025 results",
+      "url": "https://spl.robocup.org/results-2025/"
+    },
+    {
+      "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+      "url": "https://spl.robocup.org/"
+    },
+    {
+      "label": "DFKI, B-Human wins RoboCup 2025",
+      "url": "https://www.dfki.de/en/web/news/b-human-gewinnt-die-robocup-wm-2025"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "soccer",
+      "name": "Soccer (final ranking 1-12)",
+      "category": "football"
+    },
+    {
+      "id": "technical-challenge",
+      "name": "Technical Challenge (overall)",
+      "category": "other"
+    }
+  ],
+  "results": [
+    {
+      "id": "robocup-spl-2025-soccer-1",
+      "disciplineId": "soccer",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "B-Human",
+      "autonomy": "autonomous",
+      "notes": "Organization: Universität Bremen and DFKI, Germany.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots).",
+      "displayMark": "Won the final 3-0 vs RoboEireann"
+    },
+    {
+      "id": "robocup-spl-2025-soccer-2",
+      "disciplineId": "soccer",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "RoboEireann",
+      "autonomy": "autonomous",
+      "notes": "Organization: Maynooth University, Ireland.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots).",
+      "displayMark": "Lost the final 0-3"
+    },
+    {
+      "id": "robocup-spl-2025-soccer-3",
+      "disciplineId": "soccer",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "WisTex United",
+      "autonomy": "autonomous",
+      "notes": "Organization: University of Wisconsin-Madison and The University of Texas at Austin, USA.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots).",
+      "displayMark": "Won 3rd-place match 3-0 vs SPQR Team"
+    },
+    {
+      "id": "robocup-spl-2025-soccer-4",
+      "disciplineId": "soccer",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "SPQR Team",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2025-soccer-5",
+      "disciplineId": "soccer",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "HTWK Robots",
+      "autonomy": "autonomous",
+      "notes": "Organization: Leipzig University of Applied Sciences, Germany.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2025-soccer-6",
+      "disciplineId": "soccer",
+      "rank": 6,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "Berlin United",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2025-soccer-7",
+      "disciplineId": "soccer",
+      "rank": 7,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "HULKs",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2025-soccer-8",
+      "disciplineId": "soccer",
+      "rank": 8,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "Nao Devils",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2025-soccer-9",
+      "disciplineId": "soccer",
+      "rank": 9,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "Naova",
+      "autonomy": "autonomous",
+      "notes": "Organization: École de technologie supérieure, Montréal, Canada.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots).",
+      "displayMark": "Top-ranked Challenge Shield team"
+    },
+    {
+      "id": "robocup-spl-2025-soccer-10",
+      "disciplineId": "soccer",
+      "rank": 10,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "Dutch Nao Team",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2025-soccer-11",
+      "disciplineId": "soccer",
+      "rank": 11,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "RedBackBots",
+      "autonomy": "autonomous",
+      "notes": "Organization: RMIT University, Melbourne, Australia.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2025-soccer-12",
+      "disciplineId": "soccer",
+      "rank": 12,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "rUNSWift",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2025-technical-challenge-1",
+      "disciplineId": "technical-challenge",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "B-Human",
+      "autonomy": "autonomous",
+      "notes": "Technical Challenge overall (KICKin' & Rollin' + Open Research)."
+    },
+    {
+      "id": "robocup-spl-2025-technical-challenge-2",
+      "disciplineId": "technical-challenge",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "Nao Devils",
+      "autonomy": "autonomous",
+      "notes": "Technical Challenge overall (KICKin' & Rollin' + Open Research)."
+    },
+    {
+      "id": "robocup-spl-2025-technical-challenge-3",
+      "disciplineId": "technical-challenge",
+      "rank": 3,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2025 results",
+          "url": "https://spl.robocup.org/results-2025/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "SPQR Team",
+      "autonomy": "autonomous",
+      "notes": "Technical Challenge overall (KICKin' & Rollin' + Open Research)."
+    }
+  ],
+  "notes": "Same week and city as robocup-humanoid-2025 (dates follow that file). Last SPL before the 2026 merger into the Humanoid Soccer League.\nWisTex United (UW-Madison and UT Austin, USA) finished 3rd."
+}

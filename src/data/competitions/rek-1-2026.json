@@ -1,0 +1,68 @@
+{
+  "id": "rek-1-2026",
+  "name": "REK 1",
+  "seriesId": "rek",
+  "seriesName": "REK (Robot Entertainment Kombat)",
+  "edition": "REK 1",
+  "year": 2026,
+  "startDate": "2026-02-07",
+  "endDate": "2026-02-07",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "venue": "Kezar Pavilion"
+  },
+  "organizers": [
+    "REK (Robot Entertainment Kombat), San Francisco"
+  ],
+  "url": "https://rek.com/fights",
+  "sources": [
+    {
+      "label": "REK, official fights archive (winner per event)",
+      "url": "https://rek.com/fights"
+    },
+    {
+      "label": "Rest of World, 13 Feb 2026",
+      "url": "https://restofworld.org/2026/chinese-robot-boxing-unitree-rek/"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "main-card",
+      "name": "Main card (piloted, modified Unitree G1s)",
+      "category": "combat",
+      "scoringNotes": "Rest of World: two bouts of five 60-second rounds, human referee."
+    }
+  ],
+  "results": [
+    {
+      "id": "rek-1-2026-main-card-1",
+      "disciplineId": "main-card",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1 (modified)",
+      "sources": [
+        {
+          "label": "REK, official fights archive (winner per event)",
+          "url": "https://rek.com/fights"
+        },
+        {
+          "label": "Rest of World, 13 Feb 2026",
+          "url": "https://restofworld.org/2026/chinese-robot-boxing-unitree-rek/"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "Dash Summit (pilot)",
+      "autonomy": "remote",
+      "notes": "Winner as listed by REK. Rest of World reports that a 13-year-old VR pilot named Dash beat an older competitor at this night. Opponent not named in any source.",
+      "displayMark": "Event winner"
+    }
+  ],
+  "notes": "REK is a San Francisco league founded in 2025 by Cix Liv. Human pilots drive the humanoids (VR headset or gamepad); the robots do not fight on their own. REK publishes one winner per event on rek.com/fights and no per-bout result sheet.\nRest of World: modified Unitree G1s (about 4.5 ft, 80 lb), tickets about $60-80.\nOpen gaps: opponent and second bout."
+}

@@ -1,0 +1,63 @@
+{
+  "id": "ufb-1-automata-2025",
+  "name": "UFB 1: Automata",
+  "seriesId": "ultimate-fighting-bots",
+  "seriesName": "Ultimate Fighting Bots (UFB)",
+  "edition": "UFB 1",
+  "year": 2025,
+  "startDate": "2025-07-05",
+  "endDate": "2025-07-05",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "venue": "Frontier Tower (basement), 995 Market Street"
+  },
+  "organizers": [
+    "Ultimate Fighting Bots (Ultimate Bots / UFB), San Francisco"
+  ],
+  "url": "https://www.ultimatebots.com/schedule",
+  "sources": [
+    {
+      "label": "Ultimate Bots, official schedule",
+      "url": "https://www.ultimatebots.com/schedule"
+    },
+    {
+      "label": "Mike Kalil, 8 Jul 2025",
+      "url": "https://mikekalil.com/blog/humanoid-robot-fight-club/"
+    },
+    {
+      "label": "The San Francisco Standard, 10 Aug 2025",
+      "url": "https://sfstandard.com/2025/08/10/robot-boxing-match-sf/"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "tournament",
+      "name": "Tournament (piloted Booster T1 / Unitree G1)",
+      "category": "combat"
+    }
+  ],
+  "results": [
+    {
+      "id": "ufb-1-automata-2025-tournament-1",
+      "disciplineId": "tournament",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Not stated per bout (Booster T1 and Unitree G1 used)",
+      "sources": [
+        {
+          "label": "Mike Kalil, 8 Jul 2025",
+          "url": "https://mikekalil.com/blog/humanoid-robot-fight-club/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Cix Liv (pilot)",
+      "autonomy": "remote",
+      "notes": "Mike Kalil: the night's winner was @cixliv (later founder of REK). Robots seen: Booster T1s and a Unitree G1. Based on a blog; the organiser has not published a result.",
+      "displayMark": "Night's winner"
+    }
+  ],
+  "notes": "First UFB night; the SF Standard calls UFB the self-described 'world's first robot combat league'.\nOpen gaps: bracket, opponents, robot per bout. Later UFB nights (UFB 2 Cyberpunk Alley 8 Aug 2025, UFB 3 Stanford vs UC Berkeley 3 Oct 2025, UFB 4 Venice 17 Oct 2025, UFB 5 at CES 6 Jan 2026, Season 1 nights May-Jul 2026) have no published winners."
+}

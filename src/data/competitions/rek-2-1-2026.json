@@ -1,0 +1,114 @@
+{
+  "id": "rek-2-1-2026",
+  "name": "REK 2.1",
+  "seriesId": "rek",
+  "seriesName": "REK (Robot Entertainment Kombat)",
+  "edition": "REK 2.1",
+  "year": 2026,
+  "startDate": "2026-11-20",
+  "endDate": "2026-11-20",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "venue": "REK Arena"
+  },
+  "organizers": [
+    "REK (Robot Entertainment Kombat), San Francisco"
+  ],
+  "url": "https://rek.com/fights",
+  "sources": [
+    {
+      "label": "REK, official fights archive (winner per event)",
+      "url": "https://rek.com/fights"
+    },
+    {
+      "label": "Interesting Engineering, 23 Nov 2026 (citing Chosun Ilbo)",
+      "url": "https://interestingengineering.com/ai-robotics/humanoid-robots-face-off"
+    },
+    {
+      "label": "Chosun Ilbo English, 23 Nov 2026",
+      "url": "https://www.chosun.com/english/industry-en/2026/11/23/WW27NH7YJNEODLFNQESWKHPWRE/"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "event-winner",
+      "name": "Event winner (4 robots, 3 bouts)",
+      "category": "combat"
+    },
+    {
+      "id": "bouts",
+      "name": "Reported bouts",
+      "category": "combat"
+    }
+  ],
+  "results": [
+    {
+      "id": "rek-2-1-2026-event-winner-1",
+      "disciplineId": "event-winner",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Robot not named by REK",
+      "sources": [
+        {
+          "label": "REK, official fights archive (winner per event)",
+          "url": "https://rek.com/fights"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Suslike (pilot)",
+      "autonomy": "remote",
+      "notes": "REK lists Suslike as winner. Roster per REK: Raider-72, Bad Boi, T-REK, Rektile. Which robot Suslike piloted is not published.",
+      "displayMark": "Event winner"
+    },
+    {
+      "id": "rek-2-1-2026-bouts-1",
+      "disciplineId": "bouts",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "T-REK (about 180 cm)",
+      "sources": [
+        {
+          "label": "Interesting Engineering, 23 Nov 2026 (citing Chosun Ilbo)",
+          "url": "https://interestingengineering.com/ai-robotics/humanoid-robots-face-off"
+        },
+        {
+          "label": "Chosun Ilbo English, 23 Nov 2026",
+          "url": "https://www.chosun.com/english/industry-en/2026/11/23/WW27NH7YJNEODLFNQESWKHPWRE/"
+        }
+      ],
+      "oemName": "EngineAI",
+      "oemKey": "engineai",
+      "unlistedRobot": true,
+      "teamName": "REK",
+      "autonomy": "remote",
+      "displayMark": "Beat Raider-72 (kick, Raider-72 could not get up, about 90 s)"
+    },
+    {
+      "id": "rek-2-1-2026-bouts-2",
+      "disciplineId": "bouts",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Raider-72",
+      "sources": [
+        {
+          "label": "Interesting Engineering, 23 Nov 2026 (citing Chosun Ilbo)",
+          "url": "https://interestingengineering.com/ai-robotics/humanoid-robots-face-off"
+        },
+        {
+          "label": "Chosun Ilbo English, 23 Nov 2026",
+          "url": "https://www.chosun.com/english/industry-en/2026/11/23/WW27NH7YJNEODLFNQESWKHPWRE/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "REK",
+      "autonomy": "remote",
+      "displayMark": "Lost to T-REK"
+    }
+  ],
+  "notes": "REK is a San Francisco league founded in 2025 by Cix Liv. Human pilots drive the humanoids (VR headset or gamepad); the robots do not fight on their own. REK publishes one winner per event on rek.com/fights and no per-bout result sheet.\nAbout 200 spectators; final bout with three blades per hand (Interesting Engineering).\nOpen gaps: the other two bouts."
+}

@@ -1,0 +1,137 @@
+{
+  "id": "rcap-changsha-invitational-2026",
+  "name": "RoboCup Asia-Pacific Changsha Invitational 2026",
+  "seriesId": "rcap-changsha",
+  "seriesName": "RoboCup Asia-Pacific Changsha Invitational",
+  "year": 2026,
+  "startDate": "2026-12-17",
+  "endDate": "2026-12-20",
+  "timezone": "Asia/Shanghai",
+  "location": {
+    "city": "Changsha",
+    "country": "CN"
+  },
+  "organizers": [
+    "RoboCup Asia-Pacific",
+    "Changsha invitational organisers"
+  ],
+  "sources": [
+    {
+      "label": "Hunan University News, 17 Dec 2026",
+      "url": "https://news.hnu.edu.cn/info/1003/40552.htm"
+    },
+    {
+      "label": "Sina Finance, 20 Dec 2026",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzp8129110.shtml"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "football-3v3",
+      "name": "Humanoid football 3v3",
+      "category": "football"
+    },
+    {
+      "id": "football-5v5",
+      "name": "Humanoid football 5v5",
+      "category": "football"
+    },
+    {
+      "id": "industrial",
+      "name": "Industrial scenario",
+      "category": "scenario"
+    },
+    {
+      "id": "household",
+      "name": "Household scenario",
+      "category": "scenario"
+    }
+  ],
+  "results": [
+    {
+      "id": "rcap-changsha-invitational-2026-football-3v3-1",
+      "disciplineId": "football-3v3",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TEAM BRAZIL",
+      "teamName": "TEAM BRAZIL",
+      "unlistedRobot": true,
+      "displayMark": "Winner, 3v3 humanoid football",
+      "sources": [
+        {
+          "label": "Hunan University News, 17 Dec 2026",
+          "url": "https://news.hnu.edu.cn/info/1003/40552.htm"
+        },
+        {
+          "label": "Sina Finance, 20 Dec 2026",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzp8129110.shtml"
+        }
+      ]
+    },
+    {
+      "id": "rcap-changsha-invitational-2026-football-5v5-1",
+      "disciplineId": "football-5v5",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TEAM BRAZIL",
+      "teamName": "TEAM BRAZIL",
+      "unlistedRobot": true,
+      "displayMark": "Winner, 5v5 humanoid football",
+      "sources": [
+        {
+          "label": "Hunan University News, 17 Dec 2026",
+          "url": "https://news.hnu.edu.cn/info/1003/40552.htm"
+        },
+        {
+          "label": "Sina Finance, 20 Dec 2026",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzp8129110.shtml"
+        }
+      ]
+    },
+    {
+      "id": "rcap-changsha-invitational-2026-industrial-1",
+      "disciplineId": "industrial",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Hunan University BigHeroX2",
+      "teamName": "Hunan University BigHeroX2",
+      "unlistedRobot": true,
+      "displayMark": "Industrial challenge winner",
+      "sources": [
+        {
+          "label": "Hunan University News, 17 Dec 2026",
+          "url": "https://news.hnu.edu.cn/info/1003/40552.htm"
+        },
+        {
+          "label": "Sina Finance, 20 Dec 2026",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzp8129110.shtml"
+        }
+      ]
+    },
+    {
+      "id": "rcap-changsha-invitational-2026-household-1",
+      "disciplineId": "household",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Hunan Normal University IntelliNav Team",
+      "teamName": "Hunan Normal University IntelliNav Team",
+      "unlistedRobot": true,
+      "displayMark": "Household challenge winner",
+      "sources": [
+        {
+          "label": "Hunan University News, 17 Dec 2026",
+          "url": "https://news.hnu.edu.cn/info/1003/40552.htm"
+        },
+        {
+          "label": "Sina Finance, 20 Dec 2026",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzp8129110.shtml"
+        }
+      ]
+    }
+  ],
+  "notes": "Competition ran 17–19 Dec 2026, with the closing ceremony on 20 Dec 2026. TEAM BRAZIL won both the 3v3 and 5v5 humanoid football titles."
+}

@@ -1,4 +1,4 @@
-export type Country = 'US' | 'CN' | 'JP' | 'DE' | 'CH' | 'KR' | 'TW' | 'NL' | 'IL' | 'NO' | 'AU' | 'CA' | 'PL' | 'SE' | 'IN' | 'ES' | 'FR' | 'GB' | 'GLOBAL';
+export type Country = 'US' | 'CN' | 'JP' | 'DE' | 'CH' | 'KR' | 'TW' | 'NL' | 'IL' | 'NO' | 'AU' | 'AT' | 'CA' | 'PL' | 'SE' | 'IN' | 'ES' | 'FR' | 'GB' | 'BR' | 'GLOBAL';
 
 export type EntityType = 'oem' | 'tier1_supplier' | 'component_maker' | 'raw_material' | 'ai_compute';
 
@@ -402,4 +402,182 @@ export interface RewardComparison {
   videoUrl: string;
   numFrames: number;
   models: RewardModelScores[];
+}
+
+// ── Competitions ────────────────────────────────────────────
+// Event ids are kebab-case (/competitions/whrg-2025). robotId, when set,
+// is a Company.id with type 'oem' for that exact model. There is no parent
+// OEM id: unitree is the G1, unitree_h2 is the H2.
+
+/** Same shape as RewardModelSourceRef / FundingSourceRef. */
+export interface SourceRef {
+  label: string;
+  url: string;
+}
+
+export type CompetitionMedal = 'gold' | 'silver' | 'bronze';
+
+export type ResultStatus =
+  | 'finished'
+  | 'dnf'
+  | 'dq'
+  | 'dns'
+  | 'preliminary'
+  | 'exhibition';
+
+export type AutonomyMode = 'autonomous' | 'remote' | 'mixed' | 'unknown';
+
+export type DisciplineCategory =
+  | 'track'
+  | 'field'
+  | 'combat'
+  | 'football'
+  | 'performance'
+  | 'scenario'
+  | 'other';
+
+export type ResultValueKind = 'time' | 'score' | 'points' | 'distance';
+
+export interface CompetitionLocation {
+  venue?: string;
+  city: string;
+  country: Country;
+  /** Extra venues if the edition used more than one site */
+  additionalVenues?: string[];
+}
+
+export interface Discipline {
+  /** Unique within the event, kebab-case, e.g. "1500m" */
+  id: string;
+  name: string;
+  category: DisciplineCategory;
+  /** Default unit for results in this discipline, e.g. "s" or "pts" */
+  unit?: string;
+  scoringNotes?: string;
+  /** YYYY-MM-DD when known */
+  scheduledDate?: string;
+}
+
+/**
+ * One row in a discipline results table.
+ * Rank, medal, and time may be omitted when sources do not confirm them.
+ */
+export interface CompetitionResult {
+  /** Stable id, e.g. "whrg-2025-1500m-1" */
+  id: string;
+  disciplineId: string;
+  /** Confirmed official rank; null if sources do not lock the placing */
+  rank?: number | null;
+  medal?: CompetitionMedal | null;
+  status?: ResultStatus;
+  /**
+   * Numeric performance. Times are always seconds (6:34.40 → 394.4).
+   * Format for display; do not treat the stored number as already formatted.
+   */
+  value?: number;
+  unit?: string;
+  valueKind?: ResultValueKind;
+  /**
+   * Official mark as published when it is not a single number
+   * (football scorelines, award titles). Prefer this over `value` in the UI.
+   */
+  displayMark?: string;
+  /**
+   * Company.id of type 'oem' for this exact robot model.
+   * Omit when the robot is not in src/data/companies.ts.
+   */
+  robotId?: string;
+  /** Display name, including when robotId is set */
+  robotName: string;
+  /** Company.id only when it truly identifies the manufacturer entry. */
+  oemId?: string;
+  oemName?: string;
+  /**
+   * Informal grouping slug for filters (e.g. "unitree" covers G1, H2, and an unlisted H1).
+   * Not a foreign key and not a Company.id.
+   */
+  oemKey?: string;
+  teamName?: string;
+  /** true when the robot has no matching Company.id */
+  unlistedRobot?: boolean;
+  autonomy?: AutonomyMode;
+  /** Start number, when a source file records it separately from notes. */
+  bib?: string;
+  /** Heat, final, or similar, when a source file records it as its own field. */
+  round?: string;
+  /** Group, knockout, or similar, when a source file records it as its own field. */
+  phase?: string;
+  notes?: string;
+  /** At least one public source per result */
+  sources: SourceRef[];
+}
+
+/** One file under src/data/competitions/, named {id}.json */
+export interface CompetitionEvent {
+  /** kebab-case, matches the filename stem */
+  id: string;
+  name: string;
+  seriesId: string;
+  seriesName: string;
+  edition?: string;
+  year: number;
+  /** YYYY-MM-DD */
+  startDate: string;
+  /** YYYY-MM-DD */
+  endDate: string;
+  /** IANA timezone of the venue, e.g. "Asia/Shanghai" */
+  timezone?: string;
+  location: CompetitionLocation;
+  organizers: string[];
+  url?: string;
+  teamCount?: number;
+  countryCount?: number;
+  officialDisciplineCount?: number;
+  notes?: string;
+  sources: SourceRef[];
+  disciplines: Discipline[];
+  results: CompetitionResult[];
+}
+
+// ── News ────────────────────────────────────────────────────
+
+export type NewsCategory = 'news' | 'competition' | 'product' | 'research';
+
+export type NewsVia = 'robot-news-api' | 'manual' | 'other';
+
+/**
+ * Curated news card. Summary only — never store full article text.
+ * If an item comes from the Robot News API, `source` and `url` stay the
+ * original publisher, and `via` is "robot-news-api".
+ */
+export interface NewsItem {
+  /** kebab-case or other stable id */
+  id: string;
+  title: string;
+  /** Plain text, max 280 characters, no HTML, no full article body */
+  summary: string;
+  /** Original publisher URL */
+  url: string;
+  /** Original publisher name */
+  source: string;
+  /**
+   * ISO 3166-1 alpha-2 country of the publisher's headquarters.
+   * Null when the country is unclear or the organisation is international.
+   */
+  sourceCountry?: string | null;
+  /** ISO-8601 UTC */
+  publishedAt: string;
+  category: NewsCategory;
+  tags: string[];
+  /** Company.id values of type oem, when the story is about atlas robots */
+  robotIds?: string[];
+  /** Company.id values when a company-level link is valid */
+  oemIds?: string[];
+  /**
+   * Only if reuse is license-safe. Do not default to hotlinked feed images.
+   */
+  imageUrl?: string;
+  via?: NewsVia;
+  /** Extra credit line when a feed or license requires it */
+  attribution?: string;
 }

@@ -1,0 +1,279 @@
+{
+  "id": "robocup-hsl-2026",
+  "name": "RoboCup 2026 Humanoid Soccer League",
+  "seriesId": "robocup-humanoid-soccer-league",
+  "seriesName": "RoboCup Humanoid Soccer League",
+  "year": 2026,
+  "startDate": "2026-06-30",
+  "endDate": "2026-07-06",
+  "location": {
+    "city": "Incheon",
+    "country": "KR",
+    "venue": "Songdo Convensia"
+  },
+  "organizers": [
+    "RoboCup Federation",
+    "RoboCup Humanoid Soccer League"
+  ],
+  "sources": [
+    {
+      "label": "Official HSL 2026 results",
+      "url": "https://hsl.robocup.org/robocup-2026/results/"
+    },
+    {
+      "label": "DFKI / B-Human, 6 Jul 2026",
+      "url": "https://www.dfki.de/en/web/news/robocup-2026-incheon"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "small",
+      "name": "Small Division",
+      "category": "football"
+    },
+    {
+      "id": "middle",
+      "name": "Middle Division",
+      "category": "football"
+    },
+    {
+      "id": "large",
+      "name": "Large Division",
+      "category": "football"
+    },
+    {
+      "id": "awards",
+      "name": "League-wide awards",
+      "category": "other"
+    }
+  ],
+  "results": [
+    {
+      "id": "robocup-hsl-2026-small-1",
+      "disciplineId": "small",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Invic",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Invic",
+      "notes": "Organization: Wuhan University, China.\nReported result: 6-3 in the final vs Hamburg Bit-Bots.",
+      "displayMark": "6-3 in the final vs Hamburg Bit-Bots"
+    },
+    {
+      "id": "robocup-hsl-2026-small-2",
+      "disciplineId": "small",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Hamburg Bit-Bots",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Hamburg Bit-Bots",
+      "notes": "Organization: Universität Hamburg, Germany.\nReported result: 3-6 in the final.",
+      "displayMark": "3-6 in the final"
+    },
+    {
+      "id": "robocup-hsl-2026-small-3",
+      "disciplineId": "small",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "GeoHBots",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "GeoHBots",
+      "notes": "Organization: School of Artificial Intelligence, China University of Geosciences, China.\nReported result: 6-5 in the 3rd-place match vs CAU Mountain&Sea.",
+      "displayMark": "6-5 in the 3rd-place match vs CAU Mountain&Sea"
+    },
+    {
+      "id": "robocup-hsl-2026-middle-1",
+      "disciplineId": "middle",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Booster K1",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "robotId": "booster_k1",
+      "oemId": "booster_k1",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "B-Human",
+      "notes": "Organization: Universität Bremen and DFKI, Germany.\nReported result: 6-0 in the final vs HTWK Robots.\nRobot platform from the DFKI/B-Human report.",
+      "displayMark": "6-0 in the final vs HTWK Robots"
+    },
+    {
+      "id": "robocup-hsl-2026-middle-2",
+      "disciplineId": "middle",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "HTWK Robots",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "HTWK Robots",
+      "notes": "Organization: Leipzig University of Applied Sciences, Germany.\nReported result: 0-6 in the final.",
+      "displayMark": "0-6 in the final"
+    },
+    {
+      "id": "robocup-hsl-2026-middle-3",
+      "disciplineId": "middle",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Rhoban",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Rhoban",
+      "notes": "Organization: University of Bordeaux, France.\nReported result: 9-2 in the 3rd-place match vs whIRLwind Amsterdam.",
+      "displayMark": "9-2 in the 3rd-place match vs whIRLwind Amsterdam"
+    },
+    {
+      "id": "robocup-hsl-2026-large-1",
+      "disciplineId": "large",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Tsinghua Hephaestus",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": true,
+      "teamName": "Tsinghua Hephaestus",
+      "notes": "Organization: Tsinghua University, China.\nReported result: 6-2 in the final vs CAU Mountain&Sea.\nRobot model not stated on the official 2026 results page.\nRobot model: Booster T1 (not confirmed).",
+      "displayMark": "6-2 in the final vs CAU Mountain&Sea"
+    },
+    {
+      "id": "robocup-hsl-2026-large-2",
+      "disciplineId": "large",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "CAU Mountain&Sea",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "CAU Mountain&Sea",
+      "notes": "Organization: China Agricultural University, China.\nReported result: 2-6 in the final.",
+      "displayMark": "2-6 in the final"
+    },
+    {
+      "id": "robocup-hsl-2026-large-3",
+      "disciplineId": "large",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Water",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Water",
+      "notes": "Organization: Beijing Information Science & Technology University, China.\nReported result: 2-1 in the 3rd-place match vs UT AustinVilla.",
+      "displayMark": "2-1 in the 3rd-place match vs UT AustinVilla"
+    },
+    {
+      "id": "robocup-hsl-2026-awards-1",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "HERoEHS",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "HERoEHS",
+      "notes": "Reported result: Best Customized Humanoid Award (ALICE 4th version).",
+      "displayMark": "Best Customized Humanoid Award (ALICE 4th version)"
+    },
+    {
+      "id": "robocup-hsl-2026-awards-2",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "B-Human",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "oemKey": "booster",
+      "unlistedRobot": true,
+      "teamName": "B-Human",
+      "notes": "Organization: Universität Bremen and DFKI.\nReported result: Best Humanoid Software Award (Game Controller).",
+      "displayMark": "Best Humanoid Software Award (Game Controller)"
+    },
+    {
+      "id": "robocup-hsl-2026-awards-3",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Ruhrbot Devils",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://hsl.robocup.org/robocup-2026/results/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Ruhrbot Devils",
+      "notes": "Reported result: Open Research Challenge.",
+      "displayMark": "Open Research Challenge"
+    }
+  ],
+  "edition": "2026",
+  "timezone": "Asia/Seoul",
+  "url": "https://hsl.robocup.org/robocup-2026/results/",
+  "notes": "First year of the Humanoid Soccer League (merger of Humanoid League and Standard Platform League). Divisions: Small, Middle, Large.\nDFKI: B-Human used the Booster K1 in Middle Division; they also won an unofficial 11-v-11 exhibition 4-0 vs HTWK Robots after the tournament — exhibition is not listed as an official HSL result.\nOpen gaps: Robot models for most teams other than B-Human's K1 are not on the official results page.\nDates confirmed against the official Humanoid Soccer League pages and robocup.org: 30 Jun–6 Jul 2026, Songdo Convensia, Incheon (https://hsl.robocup.org/robocup-2026/ and https://www.robocup.org/events/80)."
+}

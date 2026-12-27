@@ -1,0 +1,180 @@
+{
+  "id": "robo-one-44-2025",
+  "name": "MISUMI presents 第44回ROBO-ONE (44th ROBO-ONE)",
+  "seriesId": "robo-one",
+  "seriesName": "ROBO-ONE",
+  "edition": "44th",
+  "year": 2025,
+  "startDate": "2025-09-20",
+  "endDate": "2025-09-21",
+  "timezone": "Asia/Tokyo",
+  "location": {
+    "city": "Yokohama",
+    "country": "JP",
+    "venue": "神奈川県立青少年センター (Kanagawa Prefectural Youth Center)"
+  },
+  "organizers": [
+    "一般社団法人二足歩行ロボット協会 (Biped Robot Association)"
+  ],
+  "url": "https://robo-one.com/roboones/index/81",
+  "sources": [
+    {
+      "label": "ROBO-ONE official, 44th ROBO-ONE results",
+      "url": "https://robo-one.com/roboones/index/81"
+    },
+    {
+      "label": "MISUMI press release, 25 Sep 2025",
+      "url": "https://www.misumi.co.jp/news/news_250925"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "fight",
+      "name": "Fight division (final tournament)",
+      "category": "combat"
+    },
+    {
+      "id": "awards",
+      "name": "Special awards",
+      "category": "other"
+    }
+  ],
+  "results": [
+    {
+      "id": "robo-one-44-2025-fight-1",
+      "disciplineId": "fight",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "コビス",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 44th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/81"
+        },
+        {
+          "label": "MISUMI press release, 25 Sep 2025",
+          "url": "https://www.misumi.co.jp/news/news_250925"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ビスコ",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-44-2025-fight-2",
+      "disciplineId": "fight",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "JokeMaker",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 44th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/81"
+        },
+        {
+          "label": "MISUMI press release, 25 Sep 2025",
+          "url": "https://www.misumi.co.jp/news/news_250925"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "JRH ROBOTICS",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-44-2025-fight-3",
+      "disciplineId": "fight",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Neutrino-Blue",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 44th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/81"
+        },
+        {
+          "label": "MISUMI press release, 25 Sep 2025",
+          "url": "https://www.misumi.co.jp/news/news_250925"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "飛騨神岡高校(ﾋダｶﾐﾛボ部)",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-44-2025-fight-4",
+      "disciplineId": "fight",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "HurtMaker",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 44th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/81"
+        },
+        {
+          "label": "MISUMI press release, 25 Sep 2025",
+          "url": "https://www.misumi.co.jp/news/news_250925"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "HurtMaker",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-44-2025-awards-1",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Neutrino-Blue",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 44th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/81"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "飛騨神岡高校(ﾋダｶﾐﾛボ部)",
+      "displayMark": "技術賞 (technical award)"
+    },
+    {
+      "id": "robo-one-44-2025-awards-2",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Mircle",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 44th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/81"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "WETD",
+      "displayMark": "デザイン賞 (design award)"
+    },
+    {
+      "id": "robo-one-44-2025-awards-3",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "黒狐",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 44th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/81"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "加速研究会",
+      "displayMark": "自律ロボット賞 (autonomous robot award)"
+    }
+  ],
+  "notes": "ROBO-ONE is a bipedal humanoid robot fighting contest held since 2002; robots are small, hand-built bipeds operated by their builders. Results list robot name / team. Day 1 qualifying battles, day 2 final tournament.\nMISUMI: 46 robots in the final tournament; コビス won for the second time in a row; runner-up JokeMaker is from Taiwan. About 88,000 Twitch viewers over two days."
+}

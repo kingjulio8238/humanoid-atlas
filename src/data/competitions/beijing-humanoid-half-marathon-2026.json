@@ -1,0 +1,125 @@
+{
+  "id": "beijing-humanoid-half-marathon-2026",
+  "name": "Beijing E-Town Half-Marathon and Humanoid Robot Half-Marathon 2026",
+  "seriesId": "beijing-humanoid-half-marathon",
+  "seriesName": "Beijing Humanoid Robot Half Marathon",
+  "year": 2026,
+  "startDate": "2026-04-19",
+  "endDate": "2026-04-19",
+  "location": {
+    "city": "Beijing",
+    "country": "CN",
+    "venue": "Beijing E-Town (亦庄)"
+  },
+  "organizers": [
+    "People's Government of Beijing Municipality (北京市人民政府)",
+    "China Media Group (中央广播电视总台)",
+    "Chinese Institute of Electronics (中国电子学会)",
+    "World Robot Cooperation Organization (世界机器人合作组织)"
+  ],
+  "sources": [
+    {
+      "label": "Official race site, 19 Apr 2026",
+      "url": "https://etown-halfmarathon.ejplay.com.cn/archives/guan-ya-ji-jun-dan-sheng-2026bei-jing-yi-zhuang-ba"
+    },
+    {
+      "label": "english.beijing.gov.cn, 19 Apr 2026",
+      "url": "https://english.beijing.gov.cn/latest/news/202604/t20260419_4593508.html"
+    },
+    {
+      "label": "Reuters, 19 Apr 2026",
+      "url": "https://www.reuters.com/sports/humanoid-robots-race-past-humans-beijing-half-marathon-showing-rapid-advances-2026-04-19/"
+    },
+    {
+      "label": "Official race information",
+      "url": "https://etown-halfmarathon.ejplay.com.cn/1766247075832"
+    },
+    {
+      "label": "Beijing E-Town, 19 Apr 2026",
+      "url": "https://kfqgw.beijing.gov.cn/zwgkkfq/ztzl/lqztkfq/lqzx/zxxx/202604/t20260421_4598777.html"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "half-marathon",
+      "name": "Half marathon (21.0975 km)",
+      "category": "track",
+      "unit": "s"
+    }
+  ],
+  "results": [
+    {
+      "id": "beijing-humanoid-half-marathon-2026-half-marathon-1",
+      "disciplineId": "half-marathon",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "HONOR Robotics D1 / 闪电 (Shandian)",
+      "sources": [
+        {
+          "label": "Official race site",
+          "url": "https://etown-halfmarathon.ejplay.com.cn/archives/guan-ya-ji-jun-dan-sheng-2026bei-jing-yi-zhuang-ba"
+        }
+      ],
+      "value": 3026,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "齐天大圣队 / Team Monkey King",
+      "notes": "Start number / bib: 自主-009.",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "beijing-humanoid-half-marathon-2026-half-marathon-2",
+      "disciplineId": "half-marathon",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "HONOR Robotics D1 / 闪电",
+      "sources": [
+        {
+          "label": "Official race site",
+          "url": "https://etown-halfmarathon.ejplay.com.cn/archives/guan-ya-ji-jun-dan-sheng-2026bei-jing-yi-zhuang-ba"
+        }
+      ],
+      "value": 3056,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "雷霆闪电队",
+      "notes": "Start number / bib: 自主-011.",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "beijing-humanoid-half-marathon-2026-half-marathon-3",
+      "disciplineId": "half-marathon",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "HONOR Robotics D1 / 闪电",
+      "sources": [
+        {
+          "label": "Official race site",
+          "url": "https://etown-halfmarathon.ejplay.com.cn/archives/guan-ya-ji-jun-dan-sheng-2026bei-jing-yi-zhuang-ba"
+        }
+      ],
+      "value": 3181,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Honor",
+      "oemKey": "honor",
+      "unlistedRobot": true,
+      "teamName": "星火燎原队",
+      "notes": "Start number / bib: 自主-008.",
+      "autonomy": "autonomous"
+    }
+  ],
+  "edition": "2026",
+  "timezone": "Asia/Shanghai",
+  "url": "https://etown-halfmarathon.ejplay.com.cn/archives/guan-ya-ji-jun-dan-sheng-2026bei-jing-yi-zhuang-ba",
+  "notes": "Chinese name: 2026北京亦庄半程马拉松暨人形机器人半程马拉松.\nenglish.beijing.gov.cn: fully autonomous and remotely controlled robots shared one ranking but were timed separately; remote times × 1.2. Starts every 30 seconds.\nThe official race site lists all three podium teams as using the Honor '闪电' / HONOR Robotics D1, all in the autonomous class (自主-009/011/008).\nOpen gaps: Full finish list beyond the podium was not captured. Honor has no Atlas OEM id.\nHosted (主办) as listed. Organised / 承办, per the official race site and the Beijing E-Town report: Beijing Municipal Sports Bureau, Beijing Municipal Bureau of Economy and Information Technology, Administrative Committee of Beijing Economic-Technological Development Area, CMG Beijing Station, and Beijing Radio & Television Station."
+}

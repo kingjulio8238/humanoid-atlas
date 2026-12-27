@@ -1,0 +1,64 @@
+{
+  "id": "irc-2026-mart-humanoid",
+  "name": "21st International Robot Contest 2026: Mart-Environment Humanoid Robot Competition",
+  "seriesId": "international-robot-contest-korea",
+  "seriesName": "International Robot Contest (국제로봇콘테스트)",
+  "edition": "21st",
+  "year": 2026,
+  "startDate": "2026-11-13",
+  "endDate": "2026-11-14",
+  "timezone": "Asia/Seoul",
+  "location": {
+    "city": "Daegu",
+    "country": "KR",
+    "venue": "EXCO"
+  },
+  "organizers": [
+    "Ministry of Trade and Industry (Korea)",
+    "Daegu Metropolitan City",
+    "Korea Institute for Robot Industry Advancement (KIRIA)",
+    "Soongsil University (event operation)"
+  ],
+  "sources": [
+    {
+      "label": "Seoul National University Robotics Institute",
+      "url": "https://robotics.snu.ac.kr/updates/shape-humanoid-win/"
+    },
+    {
+      "label": "Electronic Times (전자신문), 4 Dec 2026",
+      "url": "https://www.etnews.com/20261204000094"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "overall",
+      "name": "Overall (simulation + real robot; delivery, shelving, checkout)",
+      "category": "scenario"
+    }
+  ],
+  "results": [
+    {
+      "id": "irc-2026-mart-humanoid-overall-1",
+      "disciplineId": "overall",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Humanoid robot (model not named)",
+      "sources": [
+        {
+          "label": "Seoul National University Robotics Institute",
+          "url": "https://robotics.snu.ac.kr/updates/shape-humanoid-win/"
+        },
+        {
+          "label": "Electronic Times (전자신문), 4 Dec 2026",
+          "url": "https://www.etnews.com/20261204000094"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "SHAPE",
+      "notes": "Organization: Seoul National University (8 undergraduates). Minister's award. The robot model is not named in the sources.",
+      "displayMark": "1st in simulation (293.8/300) and real-robot rounds"
+    }
+  ],
+  "notes": "New category in 2026; 6 teams in the final. Other places not published in the sources found."
+}

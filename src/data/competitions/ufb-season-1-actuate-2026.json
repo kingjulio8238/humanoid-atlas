@@ -1,0 +1,78 @@
+{
+  "id": "ufb-season-1-actuate-2026",
+  "name": "Ultimate Bots Season 1: Actuate x UFB",
+  "seriesId": "ultimate-fighting-bots",
+  "seriesName": "Ultimate Fighting Bots (UFB)",
+  "edition": "Season 1, Actuate",
+  "year": 2026,
+  "startDate": "2026-08-18",
+  "endDate": "2026-08-19",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "venue": "Fort Mason (Foxglove Actuate 26)"
+  },
+  "organizers": [
+    "Ultimate Fighting Bots (Ultimate Bots / UFB), San Francisco",
+    "Foxglove (Actuate 26 host)"
+  ],
+  "url": "https://www.ultimatebots.com/schedule",
+  "sources": [
+    {
+      "label": "Ultimate Bots, official schedule",
+      "url": "https://www.ultimatebots.com/schedule"
+    },
+    {
+      "label": "Xenia Bulatov (UFB CEO) on LinkedIn, Sep 2026",
+      "url": "https://www.linkedin.com/posts/kseniakupriyanova_two-weeks-ago-we-ran-ultimate-bots-ufb-activity-7501706165127368722-BkFm"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "final",
+      "name": "Final (company teams piloting humanoids)",
+      "category": "combat"
+    }
+  ],
+  "results": [
+    {
+      "id": "ufb-season-1-actuate-2026-final-1",
+      "disciplineId": "final",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Robot not named",
+      "sources": [
+        {
+          "label": "Xenia Bulatov (UFB CEO) on LinkedIn, Sep 2026",
+          "url": "https://www.linkedin.com/posts/kseniakupriyanova_two-weeks-ago-we-ran-ultimate-bots-ufb-activity-7501706165127368722-BkFm"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Innate",
+      "autonomy": "remote",
+      "notes": "UFB CEO: pilots were founders and engineers from Foxglove, LiveKit, Lightwheel, Antioch, Waymo, Nebius, 'with a final between Innate and Orangewood'. No winner named.",
+      "displayMark": "Finalist (winner not published)"
+    },
+    {
+      "id": "ufb-season-1-actuate-2026-final-2",
+      "disciplineId": "final",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Robot not named",
+      "sources": [
+        {
+          "label": "Xenia Bulatov (UFB CEO) on LinkedIn, Sep 2026",
+          "url": "https://www.linkedin.com/posts/kseniakupriyanova_two-weeks-ago-we-ran-ultimate-bots-ufb-activity-7501706165127368722-BkFm"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Orangewood",
+      "autonomy": "remote",
+      "displayMark": "Finalist (winner not published)"
+    }
+  ],
+  "notes": "About 1,500 people at the venue and about 300,000 on Twitch (UFB). Rank left empty because the winner is not published.\nSeason 2 stops are recorded as their own events: IEEE Humanoids 2026, CES Las Vegas 2027, Big Game Weekend 2027, and Nvidia GTC 2027."
+}

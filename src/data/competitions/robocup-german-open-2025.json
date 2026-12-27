@@ -1,0 +1,190 @@
+{
+  "id": "robocup-german-open-2025",
+  "name": "RoboCup German Open 2025 (humanoid leagues)",
+  "seriesId": "robocup-german-open",
+  "seriesName": "RoboCup German Open",
+  "edition": "22nd",
+  "year": 2025,
+  "startDate": "2025-03-12",
+  "endDate": "2025-03-16",
+  "timezone": "Europe/Berlin",
+  "location": {
+    "city": "Nuremberg",
+    "country": "DE",
+    "venue": "Messe Nürnberg (Frankenhalle)"
+  },
+  "organizers": [
+    "RoboCup-Komitee Deutschland",
+    "TU Darmstadt",
+    "TH Nürnberg Georg Simon Ohm",
+    "WorldSkills Germany",
+    "Robotics Institute Germany"
+  ],
+  "url": "https://robocup.org/events/63",
+  "sources": [
+    {
+      "label": "RoboCup Germany, German Open 2025 results, 17 Mar 2025",
+      "url": "https://old.robocup.de/robocup-german-open-2025-erfolgreicher-abschluss/"
+    },
+    {
+      "label": "RoboCup Federation, German Open 2025 event page",
+      "url": "https://robocup.org/events/63"
+    },
+    {
+      "label": "Beijing Municipal Government (首都之窗), 1 Jul 2025",
+      "url": "https://www.beijing.gov.cn/ywdt/gzdt/202507/t20250701_4138509.html"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "hl-kidsize",
+      "name": "Humanoid League KidSize",
+      "category": "football"
+    },
+    {
+      "id": "hl-adultsize",
+      "name": "Humanoid League AdultSize",
+      "category": "football"
+    },
+    {
+      "id": "spl",
+      "name": "Standard Platform League (NAO)",
+      "category": "football"
+    }
+  ],
+  "results": [
+    {
+      "id": "robocup-german-open-2025-hl-kidsize-1",
+      "disciplineId": "hl-kidsize",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Hamburg Bit-Bots",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2025 results, 17 Mar 2025",
+          "url": "https://old.robocup.de/robocup-german-open-2025-erfolgreicher-abschluss/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Hamburg Bit-Bots",
+      "autonomy": "autonomous",
+      "notes": "Organization: Universität Hamburg. Only 1st place published for this league."
+    },
+    {
+      "id": "robocup-german-open-2025-hl-adultsize-1",
+      "disciplineId": "hl-adultsize",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Hephaestus",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2025 results, 17 Mar 2025",
+          "url": "https://old.robocup.de/robocup-german-open-2025-erfolgreicher-abschluss/"
+        },
+        {
+          "label": "Beijing Municipal Government (首都之窗), 1 Jul 2025",
+          "url": "https://www.beijing.gov.cn/ywdt/gzdt/202507/t20250701_4138509.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Hephaestus (火神队)",
+      "autonomy": "autonomous",
+      "notes": "Organization: Tsinghua University, China. Final score from the Beijing government report on RoBoLeague.",
+      "displayMark": "Won the final 9-0 vs Sweaty"
+    },
+    {
+      "id": "robocup-german-open-2025-hl-adultsize-2",
+      "disciplineId": "hl-adultsize",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Sweaty",
+      "sources": [
+        {
+          "label": "Beijing Municipal Government (首都之窗), 1 Jul 2025",
+          "url": "https://www.beijing.gov.cn/ywdt/gzdt/202507/t20250701_4138509.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Sweaty",
+      "autonomy": "autonomous",
+      "notes": "Host-country (German) team per the Beijing report. Rank 2 is read from the final; RoboCup Germany publishes only the winner.",
+      "displayMark": "Lost the final 0-9"
+    },
+    {
+      "id": "robocup-german-open-2025-spl-1",
+      "disciplineId": "spl",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2025 results, 17 Mar 2025",
+          "url": "https://old.robocup.de/robocup-german-open-2025-erfolgreicher-abschluss/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "B-Human",
+      "autonomy": "autonomous",
+      "notes": "Organization: Universität Bremen and DFKI."
+    },
+    {
+      "id": "robocup-german-open-2025-spl-2",
+      "disciplineId": "spl",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2025 results, 17 Mar 2025",
+          "url": "https://old.robocup.de/robocup-german-open-2025-erfolgreicher-abschluss/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "HULKs",
+      "autonomy": "autonomous",
+      "notes": "Organization: TU Hamburg (TUHH)."
+    },
+    {
+      "id": "robocup-german-open-2025-spl-3",
+      "disciplineId": "spl",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2025 results, 17 Mar 2025",
+          "url": "https://old.robocup.de/robocup-german-open-2025-erfolgreicher-abschluss/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "SPQR",
+      "autonomy": "autonomous",
+      "notes": "Organization: Sapienza Università di Roma, Italy."
+    }
+  ],
+  "notes": "Setup 12 Mar, competitions 13-16 Mar, finals 16 Mar 2025 (RoboCup Federation event page). Non-humanoid leagues are left out.\nOpen gaps: robot models of the HL teams; places 2-3 of HL KidSize."
+}

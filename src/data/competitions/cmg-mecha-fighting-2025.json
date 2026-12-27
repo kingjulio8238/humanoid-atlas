@@ -1,0 +1,135 @@
+{
+  "id": "cmg-mecha-fighting-2025",
+  "name": "CMG World Robot Competition: Mecha Fighting Arena (机甲格斗擂台赛)",
+  "seriesId": "cmg-world-robot-competition",
+  "seriesName": "CMG World Robot Competition Series",
+  "edition": "2025",
+  "year": 2025,
+  "startDate": "2025-05-25",
+  "endDate": "2025-05-25",
+  "timezone": "Asia/Shanghai",
+  "location": {
+    "city": "Hangzhou",
+    "country": "CN"
+  },
+  "organizers": [
+    "China Media Group (CMG)"
+  ],
+  "sources": [
+    {
+      "label": "CGTN, 27 May 2025",
+      "url": "https://news.cgtn.com/news/2025-05-27/-AI-Strategist-wins-CMG-s-humanoid-robot-fighting-competition-1DId4cqqLmw/index.html"
+    },
+    {
+      "label": "Securities Times (证券时报网), 26 May 2025",
+      "url": "https://www.stcn.com/article/detail/1846236.html"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "tournament",
+      "name": "Four-robot knockout (Unitree G1)",
+      "category": "combat",
+      "scoringNotes": "3 rounds of 2 min; 1 point per arm strike, 3 per leg strike to head or torso; knockdown -5; not up within 8 s -10 and disqualification (CGTN)."
+    }
+  ],
+  "results": [
+    {
+      "id": "cmg-mecha-fighting-2025-tournament-1",
+      "disciplineId": "tournament",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Unitree G1 'AI Strategist' (AI策算师)",
+      "sources": [
+        {
+          "label": "CGTN, 27 May 2025",
+          "url": "https://news.cgtn.com/news/2025-05-27/-AI-Strategist-wins-CMG-s-humanoid-robot-fighting-competition-1DId4cqqLmw/index.html"
+        },
+        {
+          "label": "Securities Times (证券时报网), 26 May 2025",
+          "url": "https://www.stcn.com/article/detail/1846236.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "Lu Xin (operator)",
+      "autonomy": "remote",
+      "notes": "Operated remotely by a human pilot; the four fighters were Unitree G1s (Securities Times).",
+      "displayMark": "Champion; final won with knockdowns in all three rounds vs Energy Guardian"
+    },
+    {
+      "id": "cmg-mecha-fighting-2025-tournament-2",
+      "disciplineId": "tournament",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Unitree G1 'Energy Guardian'",
+      "sources": [
+        {
+          "label": "CGTN, 27 May 2025",
+          "url": "https://news.cgtn.com/news/2025-05-27/-AI-Strategist-wins-CMG-s-humanoid-robot-fighting-competition-1DId4cqqLmw/index.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "Hu Yunqian (operator)",
+      "autonomy": "remote",
+      "notes": "Operated remotely by a human pilot; the four fighters were Unitree G1s (Securities Times).",
+      "displayMark": "Runner-up"
+    },
+    {
+      "id": "cmg-mecha-fighting-2025-tournament-3",
+      "disciplineId": "tournament",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1 'Silk Artisan'",
+      "sources": [
+        {
+          "label": "CGTN, 27 May 2025",
+          "url": "https://news.cgtn.com/news/2025-05-27/-AI-Strategist-wins-CMG-s-humanoid-robot-fighting-competition-1DId4cqqLmw/index.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "Jiao Tianqi (operator)",
+      "autonomy": "remote",
+      "notes": "Operated remotely by a human pilot; the four fighters were Unitree G1s (Securities Times). No third-place bout reported, so no rank.",
+      "displayMark": "Lost semi-final vs AI Strategist"
+    },
+    {
+      "id": "cmg-mecha-fighting-2025-tournament-4",
+      "disciplineId": "tournament",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1 'Armored Mulan'",
+      "sources": [
+        {
+          "label": "CGTN, 27 May 2025",
+          "url": "https://news.cgtn.com/news/2025-05-27/-AI-Strategist-wins-CMG-s-humanoid-robot-fighting-competition-1DId4cqqLmw/index.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "Chen Liangyu (operator)",
+      "autonomy": "remote",
+      "notes": "Operated remotely by a human pilot; the four fighters were Unitree G1s (Securities Times). No third-place bout reported, so no rank.",
+      "displayMark": "Lost semi-final vs Energy Guardian"
+    }
+  ],
+  "notes": "Billed as the world's first humanoid robot fighting competition (CGTN, Securities Times). Opened with a performance match; live-streamed."
+}

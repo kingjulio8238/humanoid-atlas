@@ -1,0 +1,160 @@
+{
+  "id": "robo-one-45-2026",
+  "name": "Plant Life Systems presents 第45回ROBO-ONE (45th ROBO-ONE)",
+  "seriesId": "robo-one",
+  "seriesName": "ROBO-ONE",
+  "edition": "45th",
+  "year": 2026,
+  "startDate": "2026-09-26",
+  "endDate": "2026-09-27",
+  "timezone": "Asia/Tokyo",
+  "location": {
+    "city": "Yokohama",
+    "country": "JP",
+    "venue": "神奈川県立青少年センター (Kanagawa Prefectural Youth Center)"
+  },
+  "organizers": [
+    "一般社団法人二足歩行ロボット協会 (Biped Robot Association)"
+  ],
+  "url": "https://robo-one.com/roboones/index/93",
+  "sources": [
+    {
+      "label": "ROBO-ONE official, 45th ROBO-ONE results",
+      "url": "https://robo-one.com/roboones/index/93"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "fight",
+      "name": "Fight division (final tournament)",
+      "category": "combat"
+    },
+    {
+      "id": "awards",
+      "name": "Special awards",
+      "category": "other"
+    }
+  ],
+  "results": [
+    {
+      "id": "robo-one-45-2026-fight-1",
+      "disciplineId": "fight",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Metallic Fighter",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 45th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/93"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "チーム森永",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-45-2026-fight-2",
+      "disciplineId": "fight",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Neutrino-Verde",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 45th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/93"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "飛騨神岡高校(ﾋダｶﾐﾛボ部)",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-45-2026-fight-3",
+      "disciplineId": "fight",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Serenadeus",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 45th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/93"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ニジガクロボ部 せんこー",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-45-2026-fight-4",
+      "disciplineId": "fight",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "クロムキッド",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 45th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/93"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Kupakuma",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-45-2026-awards-1",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Typerion",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 45th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/93"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ニジガクロボ部 ミナカワ",
+      "displayMark": "技術賞 (technical award)"
+    },
+    {
+      "id": "robo-one-45-2026-awards-2",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "JokeMaker",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 45th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/93"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "JRH ROBOTICS",
+      "displayMark": "デザイン賞 (design award)"
+    },
+    {
+      "id": "robo-one-45-2026-awards-3",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "DELTA-V 強化学習制御試験仕様",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 45th ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/93"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "野分機械",
+      "displayMark": "自律ロボット賞 (autonomous robot award)"
+    }
+  ],
+  "notes": "ROBO-ONE is a bipedal humanoid robot fighting contest held since 2002; robots are small, hand-built bipeds operated by their builders. Results list robot name / team. Day 1 qualifying battles, day 2 final tournament."
+}

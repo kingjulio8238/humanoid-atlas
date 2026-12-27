@@ -33,6 +33,14 @@ Humanoid Atlas is an interactive data tool tracking the full humanoid robotics e
 - World Models (19): Including DreamDojo, 1X World Model, Dreamer V4, NVIDIA Cosmos, V-JEPA 2, Field AI, Rhoda AI, and 12 more
 - Visualization Tools (10): Including Foxglove, Rerun, RViz2, PlotJuggler, and 6 more — with interactive capability comparison matrix
 
+### News
+- Short summaries of humanoid news, competition coverage, products, and research
+- Each item links to the original publisher. Stories about an atlas robot link to that company's page
+
+### Competitions
+- Curated results from the World Humanoid Robot Games, the Beijing Humanoid Robot Half Marathon, and RoboCup humanoid leagues
+- Each result keeps its source links. Times are stored in seconds. Robots link to an OEM page only when the model is already in the atlas
+
 ### Human-Robot Interaction (HRI)
 - Display Designs (17): Head/face designs across all major OEMs categorized by type — OLED screen, status screen, LED indicator, no display, concealed
 - Camera configurations, depth approaches, LiDAR usage, audio systems, and interactive features per robot

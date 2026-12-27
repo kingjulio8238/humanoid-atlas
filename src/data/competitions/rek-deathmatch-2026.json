@@ -1,0 +1,95 @@
+{
+  "id": "rek-deathmatch-2026",
+  "name": "REK Deathmatch",
+  "seriesId": "rek",
+  "seriesName": "REK (Robot Entertainment Kombat)",
+  "edition": "Deathmatch",
+  "year": 2026,
+  "startDate": "2026-10-09",
+  "endDate": "2026-10-09",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "venue": "REK Arena, 1415 Van Ness Avenue"
+  },
+  "organizers": [
+    "REK (Robot Entertainment Kombat), San Francisco"
+  ],
+  "url": "https://rek.com/deathmatch",
+  "sources": [
+    {
+      "label": "REK, Deathmatch event page",
+      "url": "https://rek.com/deathmatch"
+    },
+    {
+      "label": "The San Francisco Standard, 11 Oct 2026",
+      "url": "https://sfstandard.com/2026/10/11/humanoid-robot-weapon-fight-sf/"
+    },
+    {
+      "label": "MrEricSir.com eyewitness report, 11 Oct 2026",
+      "url": "https://www.mrericsir.com/blog/local/humanoid-robot-deathmatch-at-rek-arena/"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "main-event",
+      "name": "Main event: Rektile vs T-REK (blade weapons)",
+      "category": "combat",
+      "scoringNotes": "Card of three fights per REK: G1 weapon fight, T800 fight, Rektile vs T-REK."
+    }
+  ],
+  "results": [
+    {
+      "id": "rek-deathmatch-2026-main-event-1",
+      "disciplineId": "main-event",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "T-REK (modified EngineAI T800)",
+      "sources": [
+        {
+          "label": "MrEricSir.com eyewitness report, 11 Oct 2026",
+          "url": "https://www.mrericsir.com/blog/local/humanoid-robot-deathmatch-at-rek-arena/"
+        },
+        {
+          "label": "REK, Deathmatch event page",
+          "url": "https://rek.com/deathmatch"
+        }
+      ],
+      "robotId": "engineai",
+      "oemId": "engineai",
+      "oemName": "EngineAI",
+      "oemKey": "engineai",
+      "unlistedRobot": false,
+      "teamName": "REK",
+      "autonomy": "remote",
+      "notes": "Eyewitness report: Rektile was knocked down repeatedly and ended immobilised; T-REK won and danced. REK's event page shows T-REK as a T800 endoskeleton with 'Spartan Blades'. The winner comes from one eyewitness blog; SF Standard confirms the bout but not the winner by name.",
+      "displayMark": "Won vs Rektile"
+    },
+    {
+      "id": "rek-deathmatch-2026-main-event-2",
+      "disciplineId": "main-event",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Rektile",
+      "sources": [
+        {
+          "label": "MrEricSir.com eyewitness report, 11 Oct 2026",
+          "url": "https://www.mrericsir.com/blog/local/humanoid-robot-deathmatch-at-rek-arena/"
+        },
+        {
+          "label": "The San Francisco Standard, 11 Oct 2026",
+          "url": "https://sfstandard.com/2026/10/11/humanoid-robot-weapon-fight-sf/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "REK",
+      "autonomy": "remote",
+      "notes": "SF Standard: 6 ft 2 in, 180 lb, steel claw blades. Base model not stated in the sources.",
+      "displayMark": "Lost vs T-REK"
+    }
+  ],
+  "notes": "REK is a San Francisco league founded in 2025 by Cix Liv. Human pilots drive the humanoids (VR headset or gamepad); the robots do not fight on their own. REK publishes one winner per event on rek.com/fights and no per-bout result sheet.\nBilled as the world's first humanoid weapon fight. Open gaps: results of the G1 weapon fight and the T800 fight."
+}

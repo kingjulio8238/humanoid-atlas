@@ -1,0 +1,226 @@
+{
+  "id": "robocup-german-open-2026",
+  "name": "RoboCup German Open 2026 Humanoid Soccer League",
+  "seriesId": "robocup-german-open",
+  "seriesName": "RoboCup German Open",
+  "edition": "2026",
+  "year": 2026,
+  "startDate": "2026-03-10",
+  "endDate": "2026-03-14",
+  "timezone": "Europe/Berlin",
+  "location": {
+    "city": "Cologne",
+    "country": "DE",
+    "venue": "Koelnmesse (alongside didacta)"
+  },
+  "organizers": [
+    "RoboCup-Komitee Deutschland"
+  ],
+  "url": "https://robocup.de/en/germanopen-2026/ergebnisse/major/humanoid-soccer-league",
+  "sources": [
+    {
+      "label": "RoboCup Germany, German Open 2026 official HSL results",
+      "url": "https://robocup.de/en/germanopen-2026/ergebnisse/major/humanoid-soccer-league"
+    },
+    {
+      "label": "DFKI press release, 16 Mar 2026",
+      "url": "https://www.dfki.de/en/web/news/b-human-wins-the-robocup-german-open-2026-in-the-humanoid-soccer-league"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "small",
+      "name": "Small Division",
+      "category": "football"
+    },
+    {
+      "id": "middle",
+      "name": "Middle Division",
+      "category": "football"
+    },
+    {
+      "id": "large",
+      "name": "Large Division",
+      "category": "football"
+    }
+  ],
+  "results": [
+    {
+      "id": "robocup-german-open-2026-small-1",
+      "disciplineId": "small",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "ZJUDancer",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2026 official HSL results",
+          "url": "https://robocup.de/en/germanopen-2026/ergebnisse/major/humanoid-soccer-league"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ZJUDancer",
+      "autonomy": "autonomous",
+      "notes": "Organization: Zhejiang University.",
+      "displayMark": "Won the final 4-0 vs Hamburg Bit-Bots"
+    },
+    {
+      "id": "robocup-german-open-2026-small-2",
+      "disciplineId": "small",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Hamburg Bit-Bots",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2026 official HSL results",
+          "url": "https://robocup.de/en/germanopen-2026/ergebnisse/major/humanoid-soccer-league"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Hamburg Bit-Bots",
+      "autonomy": "autonomous",
+      "notes": "Organization: Universität Hamburg.",
+      "displayMark": "Lost the final 0-4"
+    },
+    {
+      "id": "robocup-german-open-2026-small-3",
+      "disciplineId": "small",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Berlin United",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2026 official HSL results",
+          "url": "https://robocup.de/en/germanopen-2026/ergebnisse/major/humanoid-soccer-league"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Berlin United",
+      "autonomy": "autonomous",
+      "notes": "Organization: Humboldt-Universität zu Berlin.",
+      "displayMark": "Won 3rd-place match 2-0 vs R-ZWEI KICKERS"
+    },
+    {
+      "id": "robocup-german-open-2026-middle-1",
+      "disciplineId": "middle",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Booster K1",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2026 official HSL results",
+          "url": "https://robocup.de/en/germanopen-2026/ergebnisse/major/humanoid-soccer-league"
+        },
+        {
+          "label": "DFKI press release, 16 Mar 2026",
+          "url": "https://www.dfki.de/en/web/news/b-human-wins-the-robocup-german-open-2026-in-the-humanoid-soccer-league"
+        }
+      ],
+      "robotId": "booster_k1",
+      "oemId": "booster_k1",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "B-Human",
+      "autonomy": "autonomous",
+      "notes": "Organization: Universität Bremen and DFKI. DFKI: first tournament on the Booster K1; won all seven matches.",
+      "displayMark": "Won the final 6-1 vs HTWK Robots"
+    },
+    {
+      "id": "robocup-german-open-2026-middle-2",
+      "disciplineId": "middle",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Booster K1",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2026 official HSL results",
+          "url": "https://robocup.de/en/germanopen-2026/ergebnisse/major/humanoid-soccer-league"
+        },
+        {
+          "label": "DFKI press release, 16 Mar 2026",
+          "url": "https://www.dfki.de/en/web/news/b-human-wins-the-robocup-german-open-2026-in-the-humanoid-soccer-league"
+        }
+      ],
+      "robotId": "booster_k1",
+      "oemId": "booster_k1",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "HTWK Robots",
+      "autonomy": "autonomous",
+      "notes": "Organization: HTWK Leipzig. DFKI: HTWK also played with Booster K1 robots.",
+      "displayMark": "Lost the final 1-6"
+    },
+    {
+      "id": "robocup-german-open-2026-middle-3",
+      "disciplineId": "middle",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "whIRLwind Amsterdam",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2026 official HSL results",
+          "url": "https://robocup.de/en/germanopen-2026/ergebnisse/major/humanoid-soccer-league"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "whIRLwind Amsterdam",
+      "autonomy": "autonomous",
+      "notes": "Organization: University of Amsterdam (UvA).",
+      "displayMark": "Won 3rd-place match 5-0 vs Ruhrbot Devils"
+    },
+    {
+      "id": "robocup-german-open-2026-large-1",
+      "disciplineId": "large",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Booster K1",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2026 official HSL results",
+          "url": "https://robocup.de/en/germanopen-2026/ergebnisse/major/humanoid-soccer-league"
+        },
+        {
+          "label": "DFKI press release, 16 Mar 2026",
+          "url": "https://www.dfki.de/en/web/news/b-human-wins-the-robocup-german-open-2026-in-the-humanoid-soccer-league"
+        }
+      ],
+      "robotId": "booster_k1",
+      "oemId": "booster_k1",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "B-Human",
+      "autonomy": "autonomous",
+      "notes": "DFKI: B-Human competed on the Booster K1 and entered both the Middle and Large Divisions.",
+      "displayMark": "Won the final 4-1 vs HTWK Robots"
+    },
+    {
+      "id": "robocup-german-open-2026-large-2",
+      "disciplineId": "large",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "HTWK Robots",
+      "sources": [
+        {
+          "label": "RoboCup Germany, German Open 2026 official HSL results",
+          "url": "https://robocup.de/en/germanopen-2026/ergebnisse/major/humanoid-soccer-league"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "HTWK Robots",
+      "autonomy": "autonomous",
+      "notes": "Rank 2 read from the official final; the official podium lists only 1st place in this three-team division (B-Human, HTWK Robots, SPQR). Robot in this division not stated.",
+      "displayMark": "Lost the final 1-4"
+    }
+  ],
+  "notes": "First German Open of the merged Humanoid Soccer League. Full match tables are on the official page."
+}

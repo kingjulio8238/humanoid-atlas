@@ -1,0 +1,38 @@
+{
+  "id": "beijing-humanoid-half-marathon-2027",
+  "name": "Beijing E-Town Half-Marathon and Humanoid Robot Half-Marathon 2027",
+  "seriesId": "beijing-humanoid-half-marathon",
+  "seriesName": "Beijing Humanoid Robot Half Marathon",
+  "year": 2027,
+  "startDate": "2027-04-18",
+  "endDate": "2027-04-18",
+  "timezone": "Asia/Shanghai",
+  "location": {
+    "city": "Beijing",
+    "country": "CN",
+    "venue": "Beijing E-Town"
+  },
+  "organizers": [
+    "Beijing E-Town humanoid half-marathon organisers"
+  ],
+  "sources": [
+    {
+      "label": "english.beijing.gov.cn, 17 Dec 2026",
+      "url": "https://english.beijing.gov.cn/whatson/events/sports/202612/t20261217_4997968.html"
+    },
+    {
+      "label": "Global Times, 14 Dec 2026",
+      "url": "https://www.globaltimes.cn/page/202612/1376225.shtml"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "half-marathon",
+      "name": "Half marathon (21.0975 km)",
+      "category": "track",
+      "unit": "s"
+    }
+  ],
+  "results": [],
+  "notes": "Upcoming. Registration is open. New rules: no robot swaps during the race, and robot height must be between 1.4 m and 2 m."
+}

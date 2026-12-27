@@ -1,0 +1,63 @@
+{
+  "id": "rek-america-2025",
+  "name": "REK America (four-city tour)",
+  "seriesId": "rek",
+  "seriesName": "REK (Robot Entertainment Kombat)",
+  "edition": "REK America 01-04",
+  "year": 2025,
+  "startDate": "2025-11-11",
+  "endDate": "2025-11-25",
+  "location": {
+    "city": "Los Angeles",
+    "country": "US",
+    "venue": "Nocturne Theatre (stop 01)",
+    "additionalVenues": [
+      "Las Vegas, Peppermint Hippo (stop 02, 13 Nov 2025)",
+      "Austin, Come and Take It Live (stop 03, 18 Nov 2025)",
+      "New York City, 25 Park Place (stop 04, 25 Nov 2025)"
+    ]
+  },
+  "organizers": [
+    "REK (Robot Entertainment Kombat), San Francisco"
+  ],
+  "url": "https://rek.com/fights",
+  "sources": [
+    {
+      "label": "REK, official fights archive (winner per event)",
+      "url": "https://rek.com/fights"
+    },
+    {
+      "label": "Mike Kalil, 8 Nov 2025",
+      "url": "https://mikekalil.com/blog/rek-robot-combat-us-tour/"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "tour",
+      "name": "Tour winner",
+      "category": "combat"
+    }
+  ],
+  "results": [
+    {
+      "id": "rek-america-2025-tour-1",
+      "disciplineId": "tour",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "REK humanoid (model not named per bout)",
+      "sources": [
+        {
+          "label": "REK, official fights archive (winner per event)",
+          "url": "https://rek.com/fights"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Eugene Chung (pilot)",
+      "autonomy": "remote",
+      "notes": "REK's archive names Eugene Chung as winner of the four-city tour. Dates and venues come from the same archive. The robot model per bout is not published (REK fought on Unitree G1s in 2025).",
+      "displayMark": "REK America tour winner"
+    }
+  ],
+  "notes": "REK is a San Francisco league founded in 2025 by Cix Liv. Human pilots drive the humanoids (VR headset or gamepad); the robots do not fight on their own. REK publishes one winner per event on rek.com/fights and no per-bout result sheet.\nMike Kalil's preview also mentions a Miami stop; REK's own archive lists only LA, Las Vegas, Austin and NYC.\nOpen gaps: no bout list or per-city results."
+}

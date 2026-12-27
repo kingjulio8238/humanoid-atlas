@@ -1,0 +1,275 @@
+{
+  "id": "fira-hurocup-2026",
+  "name": "FIRA RoboWorld Cup & Summit 2026: HuroCup",
+  "seriesId": "fira-hurocup",
+  "seriesName": "FIRA HuroCup",
+  "edition": "2026",
+  "year": 2026,
+  "startDate": "2026-07-17",
+  "endDate": "2026-07-21",
+  "timezone": "America/Toronto",
+  "location": {
+    "city": "Markham",
+    "country": "CA",
+    "venue": "Markham Pan Am Centre / York University Markham Campus"
+  },
+  "organizers": [
+    "FIRA (Federation of International Robot-soccer Association)"
+  ],
+  "sources": [
+    {
+      "label": "Tamkang Times (TKU), 2 Sep 2026",
+      "url": "https://tkutimes.tku.edu.tw/dtl.aspx?no=60677"
+    },
+    {
+      "label": "Laurentian SnoBots (Meng-Cheng Lau / Anna Livinska) on LinkedIn, Jul 2026",
+      "url": "https://www.linkedin.com/posts/anna-livinska_laurentianuniversity-robotics-hurocup-activity-7486041805029920768-9qtn"
+    },
+    {
+      "label": "York University News, 19 Mar 2025 (venue announcement)",
+      "url": "https://www.yorku.ca/news/2025/03/19/york-u-markham-campus-to-be-a-venue-for-prestigious-international-robotics-championship-next-year/"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "adult-allround",
+      "name": "HuroCup Adult Size All-Round",
+      "category": "other"
+    },
+    {
+      "id": "adult-mobility",
+      "name": "HuroCup Adult Size Mobility",
+      "category": "track"
+    },
+    {
+      "id": "adult-manipulation",
+      "name": "HuroCup Adult Size Manipulation",
+      "category": "field"
+    },
+    {
+      "id": "adult-hybrid",
+      "name": "HuroCup Adult Size Hybrid",
+      "category": "other"
+    },
+    {
+      "id": "kid-allround",
+      "name": "HuroCup Kid Size All-Round",
+      "category": "other"
+    },
+    {
+      "id": "kid-mobility",
+      "name": "HuroCup Kid Size Mobility",
+      "category": "track"
+    },
+    {
+      "id": "kid-manipulation",
+      "name": "HuroCup Kid Size Manipulation",
+      "category": "field"
+    },
+    {
+      "id": "kid-hybrid",
+      "name": "HuroCup Kid Size Hybrid",
+      "category": "other"
+    },
+    {
+      "id": "u19-allround",
+      "name": "HuroCup U19 All-Round",
+      "category": "other"
+    }
+  ],
+  "results": [
+    {
+      "id": "fira-hurocup-2026-adult-allround-1",
+      "disciplineId": "adult-allround",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU adult-size humanoid (118 cm, 29 DoF)",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU), 2 Sep 2026",
+          "url": "https://tkutimes.tku.edu.tw/dtl.aspx?no=60677"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "TKU Adult",
+      "autonomy": "autonomous",
+      "notes": "Organization: Tamkang University, Taiwan. First Adult All-Round title; 5 teams in the division."
+    },
+    {
+      "id": "fira-hurocup-2026-adult-allround-3",
+      "disciplineId": "adult-allround",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "SnoBots adult-size",
+      "sources": [
+        {
+          "label": "Laurentian SnoBots (Meng-Cheng Lau / Anna Livinska) on LinkedIn, Jul 2026",
+          "url": "https://www.linkedin.com/posts/anna-livinska_laurentianuniversity-robotics-hurocup-activity-7486041805029920768-9qtn"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "SnoBots",
+      "autonomy": "autonomous",
+      "notes": "Organization: Laurentian University, Canada ('Adult-size Pro Overall 3rd Place')."
+    },
+    {
+      "id": "fira-hurocup-2026-adult-mobility-1",
+      "disciplineId": "adult-mobility",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU adult-size humanoid (118 cm, 29 DoF)",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU), 2 Sep 2026",
+          "url": "https://tkutimes.tku.edu.tw/dtl.aspx?no=60677"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "TKU Adult",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2026-adult-manipulation-1",
+      "disciplineId": "adult-manipulation",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU adult-size humanoid (118 cm, 29 DoF)",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU), 2 Sep 2026",
+          "url": "https://tkutimes.tku.edu.tw/dtl.aspx?no=60677"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "TKU Adult",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2026-adult-hybrid-1",
+      "disciplineId": "adult-hybrid",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU adult-size humanoid (118 cm, 29 DoF)",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU), 2 Sep 2026",
+          "url": "https://tkutimes.tku.edu.tw/dtl.aspx?no=60677"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "TKU Adult",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2026-kid-allround-1",
+      "disciplineId": "kid-allround",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU 12th-generation kid-size humanoid",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU), 2 Sep 2026",
+          "url": "https://tkutimes.tku.edu.tw/dtl.aspx?no=60677"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "TKU KID",
+      "autonomy": "autonomous",
+      "notes": "15th Kid Size All-Round title; 11 teams; new robot with NVIDIA Jetson Orin NX (TKU)."
+    },
+    {
+      "id": "fira-hurocup-2026-kid-allround-2",
+      "disciplineId": "kid-allround",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "SnoBots kid-size",
+      "sources": [
+        {
+          "label": "Laurentian SnoBots (Meng-Cheng Lau / Anna Livinska) on LinkedIn, Jul 2026",
+          "url": "https://www.linkedin.com/posts/anna-livinska_laurentianuniversity-robotics-hurocup-activity-7486041805029920768-9qtn"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "SnoBots",
+      "autonomy": "autonomous",
+      "notes": "'Kid-sized Pro Overall Runner-up' (Laurentian)."
+    },
+    {
+      "id": "fira-hurocup-2026-kid-mobility-1",
+      "disciplineId": "kid-mobility",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU 12th-generation kid-size humanoid",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU), 2 Sep 2026",
+          "url": "https://tkutimes.tku.edu.tw/dtl.aspx?no=60677"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "TKU KID",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2026-kid-manipulation-1",
+      "disciplineId": "kid-manipulation",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU 12th-generation kid-size humanoid",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU), 2 Sep 2026",
+          "url": "https://tkutimes.tku.edu.tw/dtl.aspx?no=60677"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "TKU KID",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2026-kid-hybrid-1",
+      "disciplineId": "kid-hybrid",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU 12th-generation kid-size humanoid",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU), 2 Sep 2026",
+          "url": "https://tkutimes.tku.edu.tw/dtl.aspx?no=60677"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "TKU KID",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2026-u19-allround-1",
+      "disciplineId": "u19-allround",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "SnoBots Jr.",
+      "sources": [
+        {
+          "label": "Laurentian SnoBots (Meng-Cheng Lau / Anna Livinska) on LinkedIn, Jul 2026",
+          "url": "https://www.linkedin.com/posts/anna-livinska_laurentianuniversity-robotics-hurocup-activity-7486041805029920768-9qtn"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "SnoBots Jr.",
+      "autonomy": "autonomous",
+      "notes": "Sudbury U19 team (Laurentian)."
+    }
+  ],
+  "notes": "HuroCup is FIRA's autonomous humanoid robot decathlon. Since 2025 its 10 events are grouped into Mobility, Manipulation and Hybrid; the All-Round ranking uses the total score (TKU).\nTKU's report says 'held in Toronto'; the venues are in Markham, Greater Toronto Area (York University).\nEvents 2026: archery, basketball, marathon, rock climbing, obstacle run, sprint, Spartan race, united teleoperation, weightlifting, plus united soccer (kid) or penalty kick (adult).\nOpen gaps: official FIRA result lists; 2nd place Adult All-Round, 3rd place Kid All-Round."
+}

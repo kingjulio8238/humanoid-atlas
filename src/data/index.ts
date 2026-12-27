@@ -12,4 +12,7 @@ export { companyProduction, factoryDirectory, manufacturingPartners } from './fa
 export { simPlatforms } from './simPlatforms';
 export { safetyStandards, oemSafetyProfiles } from './safety';
 export { scenarios } from './scenarios';
-export type { Company, SupplyRelationship, ComponentCategory, RobotSpecs, EntityType, Country, VLAModel, RewardModel, RewardModelType, WorldModel, WorldModelType, VizTool, VizToolType, HeadDesign, FaceDisplayType, FundingStatus, CompanyFunding, InvestorProfile, FactoryStatus, Factory, CompanyProduction, ManufacturingPartner, SimPlatformType, SimPlatform, SafetyComplianceLevel, SafetyStandard, OemSafetyProfile, RewardModelScores, RewardComparison, Scenario, ScenarioCategory } from './types';
+export { competitions, competitionRecordForRobot, competitionCopy, eventCategories, COMPETITION_CATEGORIES, COMPETITION_CATEGORY_LABEL } from './competitions';
+export type { CompetitionAppearance, CompetitionCategoryId, CompetitionCopy } from './competitions';
+export { newsItems } from './news';
+export type { Company, SupplyRelationship, ComponentCategory, RobotSpecs, EntityType, Country, VLAModel, RewardModel, RewardModelType, WorldModel, WorldModelType, VizTool, VizToolType, HeadDesign, FaceDisplayType, FundingStatus, CompanyFunding, InvestorProfile, FactoryStatus, Factory, CompanyProduction, ManufacturingPartner, SimPlatformType, SimPlatform, SafetyComplianceLevel, SafetyStandard, OemSafetyProfile, RewardModelScores, RewardComparison, Scenario, ScenarioCategory, SourceRef, CompetitionMedal, ResultStatus, AutonomyMode, DisciplineCategory, ResultValueKind, CompetitionLocation, Discipline, CompetitionResult, CompetitionEvent, NewsCategory, NewsVia, NewsItem } from './types';

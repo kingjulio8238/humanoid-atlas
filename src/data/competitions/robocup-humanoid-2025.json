@@ -1,0 +1,210 @@
+{
+  "id": "robocup-humanoid-2025",
+  "name": "RoboCup 2025 Humanoid League",
+  "seriesId": "robocup-humanoid-league",
+  "seriesName": "RoboCup Humanoid League",
+  "year": 2025,
+  "startDate": "2025-07-15",
+  "endDate": "2025-07-21",
+  "location": {
+    "city": "Salvador",
+    "country": "BR"
+  },
+  "organizers": [
+    "RoboCup Federation",
+    "RoboCup Humanoid League"
+  ],
+  "sources": [
+    {
+      "label": "Official Humanoid League results",
+      "url": "https://humanoid.robocup.org/robocup-2025/schedule-and-results-rc-hl-2025/"
+    },
+    {
+      "label": "HTWK Leipzig, 22 Jul 2025",
+      "url": "https://www.htwk-leipzig.de/en/research-1/news-from-research/detailed-view/article/roboterfussball-booster-htwk-robots-weltmeister"
+    },
+    {
+      "label": "Global Times, 21 Jul 2025",
+      "url": "https://www.globaltimes.cn/page/202507/1338913.shtml"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "kidsize",
+      "name": "KidSize soccer",
+      "category": "football"
+    },
+    {
+      "id": "adultsize",
+      "name": "AdultSize soccer",
+      "category": "football"
+    },
+    {
+      "id": "awards",
+      "name": "League awards",
+      "category": "other"
+    }
+  ],
+  "results": [
+    {
+      "id": "robocup-humanoid-2025-kidsize-1",
+      "disciplineId": "kidsize",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Booster K1",
+      "sources": [
+        {
+          "label": "Official plus team",
+          "url": "https://www.htwk-leipzig.de/en/research-1/news-from-research/detailed-view/article/roboterfussball-booster-htwk-robots-weltmeister"
+        }
+      ],
+      "robotId": "booster_k1",
+      "oemId": "booster_k1",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "Boosted HTWK",
+      "notes": "Organization: Leipzig University of Applied Sciences (HTWK Leipzig).\nReported result: 11-0 in the final vs THMOS.\nOfficial results list the order; HTWK Leipzig and Global Times report the 11-0 final. Global Times says both Boosted HTWK and TH-MOS used the K1.",
+      "displayMark": "11-0 in the final vs THMOS"
+    },
+    {
+      "id": "robocup-humanoid-2025-kidsize-2",
+      "disciplineId": "kidsize",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Booster K1",
+      "sources": [
+        {
+          "label": "Press report",
+          "url": "https://www.globaltimes.cn/page/202507/1338913.shtml"
+        }
+      ],
+      "robotId": "booster_k1",
+      "oemId": "booster_k1",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "THMOS",
+      "notes": "Organization: Tsinghua (as commonly reported; official page lists THMOS).\nReported result: 0-11 in the final.",
+      "displayMark": "0-11 in the final"
+    },
+    {
+      "id": "robocup-humanoid-2025-kidsize-3",
+      "disciplineId": "kidsize",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "NUbots",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://humanoid.robocup.org/robocup-2025/schedule-and-results-rc-hl-2025/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "NUbots"
+    },
+    {
+      "id": "robocup-humanoid-2025-adultsize-1",
+      "disciplineId": "adultsize",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Official plus press",
+          "url": "https://www.globaltimes.cn/page/202507/1338913.shtml"
+        }
+      ],
+      "robotId": "booster",
+      "oemId": "booster",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "Tsinghua Hephaestus",
+      "notes": "Organization: Tsinghua University.\nReported result: 5-3 in the final vs CAU Mountain&Sea.\nOfficial page lists the order (no third place). Global Times reports the 5-3 score and T1 robots.",
+      "displayMark": "5-3 in the final vs CAU Mountain&Sea"
+    },
+    {
+      "id": "robocup-humanoid-2025-adultsize-2",
+      "disciplineId": "adultsize",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "CAU Mountain&Sea",
+      "sources": [
+        {
+          "label": "Official plus press",
+          "url": "https://www.globaltimes.cn/page/202507/1338913.shtml"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "CAU Mountain&Sea",
+      "notes": "Organization: China Agricultural University.\nReported result: 3-5 in the final.",
+      "displayMark": "3-5 in the final"
+    },
+    {
+      "id": "robocup-humanoid-2025-awards-1",
+      "disciplineId": "awards",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Tsinghua Hephaestus",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://humanoid.robocup.org/robocup-2025/schedule-and-results-rc-hl-2025/"
+        }
+      ],
+      "oemKey": "booster",
+      "unlistedRobot": true,
+      "teamName": "Tsinghua Hephaestus",
+      "notes": "Organization: Tsinghua University.\nReported result: Best Humanoid.",
+      "displayMark": "Best Humanoid"
+    },
+    {
+      "id": "robocup-humanoid-2025-awards-2",
+      "disciplineId": "awards",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Boosted HTWK",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://humanoid.robocup.org/robocup-2025/schedule-and-results-rc-hl-2025/"
+        }
+      ],
+      "oemKey": "booster",
+      "unlistedRobot": true,
+      "teamName": "Boosted HTWK",
+      "notes": "Organization: HTWK Leipzig.\nReported result: Best Humanoid, 2nd.",
+      "displayMark": "Best Humanoid, 2nd"
+    },
+    {
+      "id": "robocup-humanoid-2025-awards-3",
+      "disciplineId": "awards",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Rhoban",
+      "sources": [
+        {
+          "label": "Official results",
+          "url": "https://humanoid.robocup.org/robocup-2025/schedule-and-results-rc-hl-2025/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Rhoban",
+      "notes": "Reported result: Software Challenge winner.",
+      "displayMark": "Software Challenge winner"
+    }
+  ],
+  "edition": "2025",
+  "timezone": "America/Bahia",
+  "url": "https://humanoid.robocup.org/robocup-2025/schedule-and-results-rc-hl-2025/",
+  "notes": "Exact first/last competition day not copied from the schedule page; the KidSize final date is given as 20 Jul 2025 by HTWK Leipzig. End date follows Global Times (Sunday 21 Jul 2025 for the finals write-up).\nThis is still the Humanoid League (KidSize / AdultSize), before the 2026 merger into the Humanoid Soccer League.\nOpen gaps: Full match tables exist on the official page but are not fully copied here; this file is the official winner list plus sourced final scores and robots."
+}

@@ -1,0 +1,115 @@
+{
+  "id": "beijing-humanoid-half-marathon-2025",
+  "name": "Beijing Humanoid Robot Half Marathon 2025",
+  "seriesId": "beijing-humanoid-half-marathon",
+  "seriesName": "Beijing Humanoid Robot Half Marathon",
+  "year": 2025,
+  "startDate": "2025-04-19",
+  "endDate": "2025-04-19",
+  "location": {
+    "city": "Beijing",
+    "country": "CN",
+    "venue": "Beijing E-Town (亦庄)"
+  },
+  "organizers": [
+    "Beijing Municipal Sports Bureau (北京市体育局)",
+    "Beijing Municipal Bureau of Economy and Information Technology (北京市经济和信息化局)",
+    "China Media Group Beijing Station (中央广播电视总台北京总站)",
+    "Beijing Radio & Television Station (北京广播电视台)",
+    "Administrative Committee of Beijing Economic-Technological Development Area (北京经济技术开发区管理委员会)"
+  ],
+  "sources": [
+    {
+      "label": "Xinhua English, 19 Apr 2025",
+      "url": "https://english.news.cn/20250419/90fc05c7531c4714ac69bb3e9fac7630/c.html"
+    },
+    {
+      "label": "Xinhua Chinese, 20 Apr 2025",
+      "url": "https://www.news.cn/tech/20250420/50b01306e54942a19f96717f17e950fc/c.html"
+    },
+    {
+      "label": "IT Home, 19 Apr 2025",
+      "url": "https://www.ithome.com/0/846/448.htm"
+    },
+    {
+      "label": "Beijing Municipal Government, 22 Apr 2025",
+      "url": "https://www.beijing.gov.cn/ywdt/gzdt/202504/t20250422_4071551.html"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "half-marathon",
+      "name": "Half marathon (21.0975 km)",
+      "category": "track",
+      "unit": "s"
+    }
+  ],
+  "results": [
+    {
+      "id": "beijing-humanoid-half-marathon-2025-half-marathon-1",
+      "disciplineId": "half-marathon",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Tiangong Ultra",
+      "sources": [
+        {
+          "label": "Wire report",
+          "url": "https://english.news.cn/20250419/90fc05c7531c4714ac69bb3e9fac7630/c.html"
+        }
+      ],
+      "value": 9642,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工队",
+      "notes": "Organization: 北京人形机器人创新中心有限公司."
+    },
+    {
+      "id": "beijing-humanoid-half-marathon-2025-half-marathon-2",
+      "disciplineId": "half-marathon",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Noetix N2",
+      "sources": [
+        {
+          "label": "Press report",
+          "url": "https://www.ithome.com/0/846/448.htm"
+        }
+      ],
+      "robotId": "noetix",
+      "oemId": "noetix",
+      "oemName": "Noetix Robotics",
+      "oemKey": "noetix",
+      "unlistedRobot": false,
+      "teamName": "松延动力小顽童队",
+      "notes": "Organization: 松延动力.\nTime not given in the Xinhua report.\nXinhua names the team; IT Home names the N2 model."
+    },
+    {
+      "id": "beijing-humanoid-half-marathon-2025-half-marathon-3",
+      "disciplineId": "half-marathon",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "行者二号",
+      "sources": [
+        {
+          "label": "Press report",
+          "url": "https://www.ithome.com/0/846/448.htm"
+        }
+      ],
+      "oemName": "上海卓益得机器人",
+      "oemKey": "xingzhe",
+      "unlistedRobot": true,
+      "teamName": "行者二号队",
+      "notes": "Organization: 上海卓益得机器人 (as reported by Chinese press).\nTime not given in the Xinhua report.\nBased on press reports."
+    }
+  ],
+  "edition": "2025",
+  "timezone": "Asia/Shanghai",
+  "teamCount": 20,
+  "notes": "Chinese name: 2025北京亦庄人形机器人半程马拉松（世界首次人机共跑半马）.\nPostponed from 13 Apr 2025 because of a wind warning (Xinhua).\n20 robot teams started; 6 finished (Xinhua Chinese).\nRobots ran the same route as humans but in a physically separated lane. Up to 3 support staff on course; battery or robot changes at aid stations counted in the time, with a penalty for changing the robot.\nOpen gaps: Places 4–6 of the six finishers were not captured here. Official full results list not found."
+}

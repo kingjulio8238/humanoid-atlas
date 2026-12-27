@@ -1,0 +1,160 @@
+{
+  "id": "robo-one-43-2024",
+  "name": "MISUMI presents 第43回ROBO-ONE (43th ROBO-ONE)",
+  "seriesId": "robo-one",
+  "seriesName": "ROBO-ONE",
+  "edition": "43th",
+  "year": 2024,
+  "startDate": "2024-09-21",
+  "endDate": "2024-09-22",
+  "timezone": "Asia/Tokyo",
+  "location": {
+    "city": "Yokohama",
+    "country": "JP",
+    "venue": "神奈川県立青少年センター (Kanagawa Prefectural Youth Center)"
+  },
+  "organizers": [
+    "一般社団法人二足歩行ロボット協会 (Biped Robot Association)"
+  ],
+  "url": "https://robo-one.com/roboones/index/74",
+  "sources": [
+    {
+      "label": "ROBO-ONE official, 43rd ROBO-ONE results",
+      "url": "https://robo-one.com/roboones/index/74"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "fight",
+      "name": "Fight division (final tournament)",
+      "category": "combat"
+    },
+    {
+      "id": "awards",
+      "name": "Special awards",
+      "category": "other"
+    }
+  ],
+  "results": [
+    {
+      "id": "robo-one-43-2024-fight-1",
+      "disciplineId": "fight",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "コビス",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 43rd ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/74"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ビスコ",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-43-2024-fight-2",
+      "disciplineId": "fight",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "フェムト",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 43rd ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/74"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "いんしゅろっく",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-43-2024-fight-3",
+      "disciplineId": "fight",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "＜",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 43rd ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/74"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ニジガクロボ部 ぷくたい",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-43-2024-fight-4",
+      "disciplineId": "fight",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Raptor-COLZA",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 43rd ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/74"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "カトジュン",
+      "autonomy": "remote"
+    },
+    {
+      "id": "robo-one-43-2024-awards-1",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Raptor-COLZA",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 43rd ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/74"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "カトジュン",
+      "displayMark": "技術賞 (technical award)"
+    },
+    {
+      "id": "robo-one-43-2024-awards-2",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Taiwan No.1",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 43rd ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/74"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "台湾No.1",
+      "displayMark": "デザイン賞 (design award)"
+    },
+    {
+      "id": "robo-one-43-2024-awards-3",
+      "disciplineId": "awards",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "BigHead_HO",
+      "sources": [
+        {
+          "label": "ROBO-ONE official, 43rd ROBO-ONE results",
+          "url": "https://robo-one.com/roboones/index/74"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "WETD KLN",
+      "displayMark": "自律ロボット賞 (autonomous robot award)"
+    }
+  ],
+  "notes": "ROBO-ONE is a bipedal humanoid robot fighting contest held since 2002; robots are small, hand-built bipeds operated by their builders. Results list robot name / team. Day 1 qualifying battles, day 2 final tournament.\nThe 3rd-place robot's name is the single character '＜' as printed on the official page."
+}

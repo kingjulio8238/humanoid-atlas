@@ -1,0 +1,92 @@
+{
+  "id": "humanoid-hack-tokyo-2-2026",
+  "name": "Humanoid Hack Tokyo 2",
+  "seriesId": "humanoid-hack-tokyo",
+  "seriesName": "Humanoid Hack Tokyo",
+  "edition": "2",
+  "year": 2026,
+  "startDate": "2026-07-11",
+  "endDate": "2026-07-12",
+  "timezone": "Asia/Tokyo",
+  "location": {
+    "city": "Tokyo",
+    "country": "JP",
+    "venue": "GMO Humanoid Lab Shibuya Showroom"
+  },
+  "organizers": [
+    "Orboh-Japan",
+    "RobotMateHub (Yamariki Edge)",
+    "GMO AI & Robotics (support)",
+    "Unitree Robotics (technical support)"
+  ],
+  "sources": [
+    {
+      "label": "Orboh press release (PR TIMES), 24 Jul 2026",
+      "url": "https://prtimes.jp/main/html/rd/p/000000001.000187244.html"
+    },
+    {
+      "label": "Robostart (ロボスタ), 19 Jul 2026",
+      "url": "https://robotstart.info/article/2026/07/19/382167.html"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "hackathon",
+      "name": "Hackathon final judging (6 teams, real Unitree G1 demos)",
+      "category": "scenario"
+    }
+  ],
+  "results": [
+    {
+      "id": "humanoid-hack-tokyo-2-2026-hackathon-1",
+      "disciplineId": "hackathon",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1 EDU",
+      "sources": [
+        {
+          "label": "Orboh press release (PR TIMES), 24 Jul 2026",
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000187244.html"
+        },
+        {
+          "label": "Robostart (ロボスタ), 19 Jul 2026",
+          "url": "https://robotstart.info/article/2026/07/19/382167.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "Rescue G1",
+      "displayMark": "最優秀賞 (top prize): disaster-rescue search demo"
+    },
+    {
+      "id": "humanoid-hack-tokyo-2-2026-hackathon-2",
+      "disciplineId": "hackathon",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1 EDU",
+      "sources": [
+        {
+          "label": "Orboh press release (PR TIMES), 24 Jul 2026",
+          "url": "https://prtimes.jp/main/html/rd/p/000000001.000187244.html"
+        },
+        {
+          "label": "Robostart (ロボスタ), 19 Jul 2026",
+          "url": "https://robotstart.info/article/2026/07/19/382167.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "Snow Guard",
+      "displayMark": "準優秀賞 (2nd prize): snow-clearing assistant"
+    }
+  ],
+  "notes": "236 pre-registrations, 6 finalist teams (24 people) from 19 applicant teams; 3 Unitree G1 EDU shared by the teams (Orboh).\nOnly two places were awarded. The first edition (May 2026) is not included: no ranked result found."
+}

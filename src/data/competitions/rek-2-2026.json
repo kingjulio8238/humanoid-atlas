@@ -1,0 +1,90 @@
+{
+  "id": "rek-2-2026",
+  "name": "REK 2",
+  "seriesId": "rek",
+  "seriesName": "REK (Robot Entertainment Kombat)",
+  "edition": "REK 2",
+  "year": 2026,
+  "startDate": "2026-08-15",
+  "endDate": "2026-08-15",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "venue": "REK Arena, 1415 Van Ness Avenue"
+  },
+  "organizers": [
+    "REK (Robot Entertainment Kombat), San Francisco"
+  ],
+  "url": "https://rek.com/fights",
+  "sources": [
+    {
+      "label": "REK, official fights archive (winner per event)",
+      "url": "https://rek.com/fights"
+    },
+    {
+      "label": "Denfaminicogamer, 17 Aug 2026",
+      "url": "https://news.denfaminicogamer.jp/news/260817r"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "final",
+      "name": "Final (piloted EngineAI T800, about 180 cm)",
+      "category": "combat",
+      "scoringNotes": "Two-minute rounds, first to two rounds; rounds won by judges' decision or knockout (Denfaminicogamer)."
+    }
+  ],
+  "results": [
+    {
+      "id": "rek-2-2026-final-1",
+      "disciplineId": "final",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "EngineAI T800",
+      "sources": [
+        {
+          "label": "REK, official fights archive (winner per event)",
+          "url": "https://rek.com/fights"
+        },
+        {
+          "label": "Denfaminicogamer, 17 Aug 2026",
+          "url": "https://news.denfaminicogamer.jp/news/260817r"
+        }
+      ],
+      "robotId": "engineai",
+      "oemId": "engineai",
+      "oemName": "EngineAI",
+      "oemKey": "engineai",
+      "unlistedRobot": false,
+      "teamName": "Hiroyuki Osone / 大曽根宏幸 (pilot, Japan)",
+      "autonomy": "remote",
+      "notes": "Round 1: SUSLIKE's robot lost balance and did not get up. Round 2: both robots fell together; only Osone's got back up (Denfaminicogamer). Billed by REK as the first six-foot robot fight in US history.",
+      "displayMark": "Won the final 2-0 in rounds vs SUSLIKE"
+    },
+    {
+      "id": "rek-2-2026-final-2",
+      "disciplineId": "final",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "EngineAI T800",
+      "sources": [
+        {
+          "label": "Denfaminicogamer, 17 Aug 2026",
+          "url": "https://news.denfaminicogamer.jp/news/260817r"
+        }
+      ],
+      "robotId": "engineai",
+      "oemId": "engineai",
+      "oemName": "EngineAI",
+      "oemKey": "engineai",
+      "unlistedRobot": false,
+      "teamName": "SUSLIKE (pilot)",
+      "autonomy": "remote",
+      "displayMark": "Lost the final vs Hiroyuki Osone"
+    }
+  ],
+  "notes": "REK is a San Francisco league founded in 2025 by Cix Liv. Human pilots drive the humanoids (VR headset or gamepad); the robots do not fight on their own. REK publishes one winner per event on rek.com/fights and no per-bout result sheet.\nOpen gaps: semi-finals and bracket size not published by REK."
+}

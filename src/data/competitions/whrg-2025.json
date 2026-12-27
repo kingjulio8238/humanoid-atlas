@@ -1,0 +1,1980 @@
+{
+  "id": "whrg-2025",
+  "name": "1st World Humanoid Robot Games",
+  "seriesId": "whrg",
+  "seriesName": "World Humanoid Robot Games",
+  "year": 2025,
+  "startDate": "2025-08-15",
+  "endDate": "2025-08-17",
+  "location": {
+    "city": "Beijing",
+    "country": "CN",
+    "venue": "National Speed Skating Oval (Ice Ribbon)"
+  },
+  "organizers": [
+    "World Humanoid Robot Games Organizing Committee"
+  ],
+  "sources": [
+    {
+      "label": "Official site",
+      "url": "https://www.whrgoc.com/"
+    },
+    {
+      "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+      "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+    },
+    {
+      "label": "Beijing Youth Daily via Beijing Science Commission, 18 Aug 2025",
+      "url": "https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202508/t20250818_4175274.html"
+    },
+    {
+      "label": "CCTV via 京报网, 20 Aug 2025",
+      "url": "https://news.bjd.com.cn/2025/08/20/11277838.shtml"
+    },
+    {
+      "label": "X-Humanoid recap, 17 Aug 2025",
+      "url": "https://www.x-humanoid.com/news-view-237.html"
+    },
+    {
+      "label": "Unitree recap via IT Home, 19 Aug 2025",
+      "url": "https://www.ithome.com/0/876/504.htm"
+    },
+    {
+      "label": "SCMP, 18 Aug 2025",
+      "url": "https://www.scmp.com/tech/tech-trends/article/3322251/chinas-unitree-x-humanoid-top-medal-total-worlds-first-humanoid-robot-games"
+    },
+    {
+      "label": "Gizmodo, 18 Aug 2025",
+      "url": "https://gizmodo.com/the-biggest-winners-of-chinas-world-humanoid-robot-games-2000644284"
+    },
+    {
+      "label": "智东西, 18 Aug 2025",
+      "url": "https://www.zhidx.com/p/497894.html"
+    },
+    {
+      "label": "新京报, 31 Aug 2025 (Noetix N2 / E1)",
+      "url": "https://www.bjnews.com.cn/detail/1756638847129333.html"
+    },
+    {
+      "label": "新京报, 17 Aug 2025 (3v3 final)",
+      "url": "https://www.bjnews.com.cn/detail/1755424281129086.html"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "athletics-100m",
+      "name": "100 metres",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 田径-100米决赛.\nNo 2025 results PDF is on the current whrgoc.com list; the podium comes from the official medal table image.\nBeijing Youth Daily (republished by the Beijing Science Commission) names 天工 first in 21.50 s, 灵翌科技 second and 高羿科技 third. It says four finalists: Tiangong and Tianxiao fully autonomous, two teleoperated; Tianxiao fell and recorded no result; official times used an autonomy conversion.\nCCTV (via 京报网) states the rule: teleoperated time × 1.0, fully autonomous time × 0.8.\nX-Humanoid's own post confirms 具身天工Ultra won in 21.50 s.\nRESOLVED in v0.4 by the official medal table (北京经信, 19 Aug 2025): 1 天工 / Tiangong Ultra 21.50 s, 2 灵翌科技 / Unitree H1 22.08 s, 3 高羿科技 / Unitree H1 24.53 s. The earlier conflict was between Beijing Youth Daily (team names, no times) and English ledgers (H1 times, no teams); the official table gives both together."
+    },
+    {
+      "id": "athletics-400m",
+      "name": "400 metres",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 田径-400米.\nUnitree, via IT Home, lists an official-style time of 1:28.03 and a 'undiscounted stopwatch' time of 1:23.03. Both are recorded; do not treat them as interchangeable.\nX-Humanoid says Tiangong Ultra took 2nd, 3rd and 4th in the 400 m (three of the top four). Individual times for those places were not given.\nCCTV/京报网: Unitree H1 won the 400 m in 1:28 (first-day gold, with the 1,500 m).\nv0.4: official medal table gives silver 天卓 1:35.92 and bronze 天骁 1:40.92 (both Tiangong Ultra)."
+    },
+    {
+      "id": "athletics-1500m",
+      "name": "1,500 metres",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 田径-1500米.\nv0.4: official medal table: 1 灵翌科技 / Unitree H1 6:34, 2 天骄 / Tiangong Ultra 6:55, 3 宇树科技 / Unitree H1 7:10."
+    },
+    {
+      "id": "athletics-4x100",
+      "name": "4 × 100 metres relay",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 4×100米接力.\nv0.4: official medal table: 1 宇树科技 / Unitree H1 1:48.78, 2 天工 / Tiangong Ultra 2:22.79, 3 行者泰山 2:37.68."
+    },
+    {
+      "id": "athletics-100m-obstacle",
+      "name": "100 metres obstacle race",
+      "category": "track",
+      "unit": "s",
+      "scoringNotes": "Chinese name: 100米障碍赛.\nEnglish name is 'obstacle race' (100米障碍赛), not sprint hurdles. Robots complete a course of obstacles (gravel, uneven ground, steps, slalom, spiral stairs)."
+    },
+    {
+      "id": "football-5v5",
+      "name": "Five-a-side football",
+      "category": "football",
+      "scoringNotes": "Chinese name: 足球5V5.\nv0.4: official medal table: 1 清华火神队, 2 HTWK Robots+Nao Devils, 3 农大工院队, all on 加速进化T1 (Booster T1). Final 1:0 (Beijing Youth Daily). RoboRadar (secondary) lists HTWK first; the official table and Tsinghua say Tsinghua won."
+    },
+    {
+      "id": "athletics-standing-long-jump",
+      "name": "Standing long jump",
+      "category": "field",
+      "unit": "m",
+      "scoringNotes": "Chinese name: 立定跳远.\nSource: official medal table. 智东西 (18 Aug 2025) reports the winning jump as 1.2 m; the official table and 新京报 give 1.25 m (used)."
+    },
+    {
+      "id": "athletics-standing-high-jump",
+      "name": "Standing high jump",
+      "category": "field",
+      "unit": "m",
+      "scoringNotes": "Chinese name: 原地跳高.\nSource: official medal table (values in metres, 0.95 / 0.87 / 0.52). 智东西 quotes the winning jump as 95.641 cm; the table figure 0.95 m is stored."
+    },
+    {
+      "id": "gymnastics-floor",
+      "name": "Freestyle gymnastics (floor)",
+      "category": "performance",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 自由体操.\nSource: official medal table. RoboRadar (secondary) lists the same three teams in a different order; the official table is used."
+    },
+    {
+      "id": "football-3v3",
+      "name": "Three-a-side football",
+      "category": "football",
+      "unit": "Chinese name: 足球3v3.\nOfficial medal table: gold 中国农业大学山海队, silver Sweaty队, bronze GeoHBots, all on 加速进化T1. Final 3:0 (新京报, ncsti.gov.cn). CONFLICT NOTED: RoboRadar (secondary) lists Sweaty first; the official table and two press reports say China Agricultural University won, so the official table is used."
+    },
+    {
+      "id": "dance-solo",
+      "name": "Solo dance",
+      "category": "performance",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 单机舞蹈.\nSource: official medal table.\nCONFLICT: 智东西 says the winning robot was a Unitree H1; the official table says G1. Gold row left unlinked because of this conflict."
+    },
+    {
+      "id": "dance-group",
+      "name": "Group dance",
+      "category": "performance",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 群体舞蹈.\nSource: official medal table."
+    },
+    {
+      "id": "wushu",
+      "name": "Wushu",
+      "category": "performance",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 武术.\nSource: official medal table (scores to three decimals). The robots mainly showed upper-body movement (智东西)."
+    },
+    {
+      "id": "improvisation-popularity",
+      "name": "Improvisation (灵机一动) — best popularity awards",
+      "category": "performance",
+      "scoringNotes": "Chinese name: 灵机一动 最佳人气奖.\nThree best-popularity awards, no ranking and no scores published; rows are status 'exhibition' with rank null."
+    },
+    {
+      "id": "scenario-factory-material-handling",
+      "name": "Factory scenario — material handling",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 工厂场景 物料搬运.\nSource: official medal table; scores as printed. Robot names are the table's robot column; none is an exact Atlas model."
+    },
+    {
+      "id": "scenario-factory-material-organizing",
+      "name": "Factory scenario — material organizing",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 工厂场景 物料整理.\nSource: official medal table; scores as printed. Second and third both 762.00; table order kept. Robot names are the table's robot column; none is an exact Atlas model."
+    },
+    {
+      "id": "scenario-warehouse-mixed-sorting",
+      "name": "Warehouse scenario — mixed-material sorting",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 仓储中心场景 混料分拣.\nSource: official medal table; scores as printed. Robot names are the table's robot column; none is an exact Atlas model."
+    },
+    {
+      "id": "scenario-pharmacy-medicine-sorting",
+      "name": "Pharmacy scenario — medicine sorting",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 医药场景 药品分拣.\nSource: official medal table; scores as printed. Robot names are the table's robot column; none is an exact Atlas model."
+    },
+    {
+      "id": "scenario-pharmacy-unpacking-dispensing",
+      "name": "Pharmacy scenario — unpacking and dispensing",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 医药场景 拆药分装.\nSource: official medal table; scores as printed. Robot names are the table's robot column; none is an exact Atlas model."
+    },
+    {
+      "id": "scenario-hotel-greeting",
+      "name": "Hotel scenario — greeting service",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 酒店场景 迎宾服务.\nSource: official medal table; scores as printed. Robot names are the table's robot column; none is an exact Atlas model."
+    },
+    {
+      "id": "scenario-hotel-cleaning",
+      "name": "Hotel scenario — cleaning service",
+      "category": "scenario",
+      "unit": "pts",
+      "scoringNotes": "Chinese name: 酒店场景 清洁服务.\nSource: official medal table; scores as printed. Robot names are the table's robot column; none is an exact Atlas model."
+    },
+    {
+      "id": "table-tennis",
+      "name": "Table tennis (exhibition award)",
+      "category": "other",
+      "scoringNotes": "Chinese name: 乒乓球 最佳互动奖.\nOnly a best-interaction award is listed in the official medal table; no ranking published."
+    },
+    {
+      "id": "combat-free",
+      "name": "Freestyle combat",
+      "category": "combat",
+      "scoringNotes": "Chinese name: 自由搏击.\nThe table lists places 1–3 (第1名…) for the peripheral events and not 冠军/亚军/季军; no medal is assigned. RoboRadar (secondary) lists a different order; the official table is used."
+    },
+    {
+      "id": "combat-kungfu",
+      "name": "Kung fu combat",
+      "category": "combat",
+      "scoringNotes": "Chinese name: 功夫搏击.\nPlaces 1–3 as printed in the official medal table; no medal assigned. RoboRadar (secondary) lists the first two in the opposite order; the official table is used."
+    },
+    {
+      "id": "basketball",
+      "name": "Basketball",
+      "category": "other",
+      "scoringNotes": "Chinese name: 篮球.\nPlaces 1–3 as printed in the official medal table (robots 自研); no medal assigned. RoboRadar lists the first two in the opposite order; the official table is used."
+    },
+    {
+      "id": "dance-ensemble",
+      "name": "Ensemble dance",
+      "category": "performance",
+      "scoringNotes": "Chinese name: 集体舞蹈.\nPlaces 1–3 as printed in the official medal table; no medal assigned. RoboRadar lists the first two in the opposite order; the official table is used."
+    }
+  ],
+  "results": [
+    {
+      "id": "whrg-2025-athletics-100m-1",
+      "disciplineId": "athletics-100m",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Tiangong Ultra",
+      "sources": [
+        {
+          "label": "Company plus press",
+          "url": "https://www.x-humanoid.com/news-view-237.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 21.5,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Organization: 北京人形机器人创新中心有限公司.\nOfficial/reported time after autonomy conversion, per Beijing press and X-Humanoid.\nAlso reported by Beijing Youth Daily / kw.beijing.gov.cn and 京报网/CCTV.\nOfficial medal table (北京经信) confirms 天工 / Tiangong Ultra / 21.50 s."
+    },
+    {
+      "id": "whrg-2025-athletics-100m-2",
+      "disciplineId": "athletics-100m",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Unitree H1",
+      "sources": [
+        {
+          "label": "Press report",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202508/t20250818_4175274.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "智东西, 18 Aug 2025",
+          "url": "https://www.zhidx.com/p/497894.html"
+        }
+      ],
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "unlistedRobot": true,
+      "teamName": "灵翌科技",
+      "notes": "Organization: 北京灵翌科技有限公司 (Unitree subsidiary).\nOfficial medal table lists silver 灵翌科技 / 宇树H1 / 22秒08. Beijing Youth Daily gave the team names without times, English ledgers gave the H1 times without teams; the official table gives both together.",
+      "value": 22.08,
+      "unit": "s",
+      "valueKind": "time"
+    },
+    {
+      "id": "whrg-2025-athletics-100m-3",
+      "disciplineId": "athletics-100m",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Unitree H1",
+      "sources": [
+        {
+          "label": "Press report",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202508/t20250818_4175274.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "智东西, 18 Aug 2025",
+          "url": "https://www.zhidx.com/p/497894.html"
+        }
+      ],
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "unlistedRobot": true,
+      "teamName": "高羿科技",
+      "notes": "Organization: 高羿科技 (Unitree subsidiary).\nOfficial medal table lists bronze 高羿科技 / 宇树H1 / 24秒53.",
+      "value": 24.53,
+      "unit": "s",
+      "valueKind": "time"
+    },
+    {
+      "id": "whrg-2025-athletics-400m-1",
+      "disciplineId": "athletics-400m",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Unitree H1",
+      "sources": [
+        {
+          "label": "Company via press",
+          "url": "https://www.ithome.com/0/876/504.htm"
+        },
+        {
+          "label": "IT Home, 17 Aug 2025 (Unitree recap)",
+          "url": "https://www.ithome.com/0/875/944.htm"
+        },
+        {
+          "label": "Baoshan District (English), 20 Aug 2025",
+          "url": "https://www.shbsq.gov.cn/shbs/en/newscenter/20250826/416201.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 88.03,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "unlistedRobot": true,
+      "teamName": "上海高羿科技 / Shanghai Gaoyi Technology",
+      "notes": "Official result is 1:28.03 (88.03 s). IT Home reports this as the scored time and 1:23.03 as the undiscounted stopwatch time (无折扣真实秒表计时); the two must not be swapped. Baoshan District and IT Home name Shanghai Gaoyi Technology (Unitree wholly-owned subsidiary) as the winning team, on a Unitree H1.\nOrganization: 宇树科技.\nUnitree/IT Home also cite a raw stopwatch time of 1:23.03."
+    },
+    {
+      "id": "whrg-2025-athletics-400m-2",
+      "disciplineId": "athletics-400m",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Tiangong Ultra",
+      "sources": [
+        {
+          "label": "Company",
+          "url": "https://www.x-humanoid.com/news-view-237.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天卓",
+      "notes": "Official medal table: silver 天卓 / 天工Ultra / 1分35秒92.",
+      "value": 95.92,
+      "unit": "s",
+      "valueKind": "time"
+    },
+    {
+      "id": "whrg-2025-athletics-1500m-1",
+      "disciplineId": "athletics-1500m",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Unitree H1",
+      "sources": [
+        {
+          "label": "Company via press",
+          "url": "https://www.ithome.com/0/876/504.htm"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "智东西, 18 Aug 2025",
+          "url": "https://www.zhidx.com/p/497894.html"
+        }
+      ],
+      "value": 394.4,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "unlistedRobot": true,
+      "teamName": "灵翌科技",
+      "notes": "Official medal table lists gold 灵翌科技 / 宇树H1 / 6分34秒 (rounded); IT Home (Unitree recap) gives 6:34.40.\nTeam naming differs: IT Home credits 宇树科技, the official table and 智东西 credit 灵翌科技 (Unitree's Beijing subsidiary); the team name follows the official table."
+    },
+    {
+      "id": "whrg-2025-athletics-1500m-2",
+      "disciplineId": "athletics-1500m",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Tiangong Ultra",
+      "sources": [
+        {
+          "label": "Company",
+          "url": "https://www.x-humanoid.com/news-view-237.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天骄",
+      "notes": "Official medal table: silver 天骄 / 天工Ultra / 6分55秒.",
+      "value": 415.0,
+      "unit": "s",
+      "valueKind": "time"
+    },
+    {
+      "id": "whrg-2025-athletics-4x100-1",
+      "disciplineId": "athletics-4x100",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Unitree H1",
+      "sources": [
+        {
+          "label": "Company via press",
+          "url": "https://www.ithome.com/0/876/504.htm"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 108.78,
+      "unit": "s",
+      "valueKind": "time",
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "unlistedRobot": true,
+      "teamName": "宇树科技",
+      "notes": "Organization: 宇树科技.\nUnitree/IT Home describe this as a raw stopwatch time (真实秒表计时).\nRobot model for the relay is not explicitly restated in the IT Home list beyond Unitree's medal recap; CCTV confirms Unitree won the relay.\nOfficial medal table: gold 宇树科技 / 宇树H1 / 1分48秒78."
+    },
+    {
+      "id": "whrg-2025-athletics-4x100-2",
+      "disciplineId": "athletics-4x100",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Tiangong Ultra",
+      "sources": [
+        {
+          "label": "Company",
+          "url": "https://www.x-humanoid.com/news-view-237.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "oemKey": "tiangong",
+      "unlistedRobot": true,
+      "teamName": "天工",
+      "notes": "Official medal table: silver 天工 / 天工Ultra / 2分22秒79.",
+      "value": 142.79,
+      "unit": "s",
+      "valueKind": "time"
+    },
+    {
+      "id": "whrg-2025-athletics-100m-obstacle-1",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "IT Home, 17 Aug 2025",
+          "url": "https://www.ithome.com/0/875/944.htm"
+        },
+        {
+          "label": "Baoshan District (English), 20 Aug 2025",
+          "url": "https://www.shbsq.gov.cn/shbs/en/newscenter/20250826/416201.html"
+        },
+        {
+          "label": "新京报, 16 Aug 2025",
+          "url": "https://www.bjnews.com.cn/detail/1755336345129698.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 33.71,
+      "unit": "s",
+      "valueKind": "time",
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "上海高羿科技 / Shanghai Gaoyi Technology",
+      "notes": "Organization: 上海高羿科技有限公司, a wholly-owned Unitree subsidiary.\nIT Home (citing Unitree) and the Baoshan District government name a Unitree G1 as the winner in 33.71 s. This is a different model from Unitree's H1 golds in the 400 m, 1,500 m and 4×100 m. SCMP (18 Aug 2025) bundled four track golds as H1 including '100-metre hurdles'; that wording is treated as a likely mix-up with 100米障碍赛 and is not used to override the G1 attribution.\n北京新闻 / 新京报 (16 Aug 2025) also states that the three podium teams in this event all used the Unitree G1."
+    },
+    {
+      "id": "whrg-2025-football-5v5-1",
+      "disciplineId": "football-5v5",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Press report",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202508/t20250818_4175274.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "清华火神队 / Tsinghua Hephaestus",
+      "notes": "Organization: Tsinghua University.\nReported result: 1-0.\nBeijing Youth Daily: first half Tsinghua scored after HTWK 'helped' an own goal; second half 0-0. The T1 robot model is reported in some Chinese coverage of the same tournament, but not in this Beijing Youth Daily article.\nOfficial medal table lists the robot as 加速进化T1 (Booster T1).",
+      "displayMark": "1-0",
+      "robotId": "booster",
+      "oemId": "booster"
+    },
+    {
+      "id": "whrg-2025-football-5v5-2",
+      "disciplineId": "football-5v5",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Press report",
+          "url": "https://kw.beijing.gov.cn/xwdt/kcyx/kcyxkchd/202508/t20250818_4175274.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": false,
+      "teamName": "HTWK Robots + Nao Devils",
+      "notes": "Organization: Germany (as reported).\nReported result: 0-1.\nOfficial medal table lists the robot as 加速进化T1 (Booster T1).",
+      "displayMark": "0-1",
+      "robotId": "booster",
+      "oemId": "booster",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster"
+    },
+    {
+      "id": "whrg-2025-athletics-100m-obstacle-2",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "value": 38.46,
+      "unit": "s",
+      "valueKind": "time",
+      "robotId": "unitree",
+      "robotName": "Unitree G1",
+      "oemId": "unitree",
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "teamName": "灵翌科技",
+      "unlistedRobot": false,
+      "notes": "Organization: 北京灵翌科技有限公司.\nTime and place from 新京报 (16 Aug 2025). The same report says all three podium teams used the Unitree G1.",
+      "sources": [
+        {
+          "label": "新京报, 16 Aug 2025",
+          "url": "https://www.bjnews.com.cn/detail/1755336345129698.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ]
+    },
+    {
+      "id": "whrg-2025-athletics-100m-obstacle-3",
+      "disciplineId": "athletics-100m-obstacle",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "value": 62.75,
+      "unit": "s",
+      "valueKind": "time",
+      "robotId": "unitree",
+      "robotName": "Unitree G1",
+      "oemId": "unitree",
+      "oemName": "Unitree",
+      "oemKey": "unitree",
+      "teamName": "宇树科技",
+      "unlistedRobot": false,
+      "notes": "Organization: 杭州宇树科技股份有限公司.\nTime and place from 新京报 (16 Aug 2025). The same report says all three podium teams used the Unitree G1.",
+      "sources": [
+        {
+          "label": "新京报, 16 Aug 2025",
+          "url": "https://www.bjnews.com.cn/detail/1755336345129698.html"
+        },
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ]
+    },
+    {
+      "id": "whrg-2025-athletics-400m-3",
+      "disciplineId": "athletics-400m",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Tiangong Ultra",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 100.92,
+      "unit": "s",
+      "valueKind": "time",
+      "unlistedRobot": true,
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "teamName": "天骁",
+      "notes": "Official medal table: bronze 天骁 / 天工Ultra / 1分40秒92."
+    },
+    {
+      "id": "whrg-2025-athletics-1500m-3",
+      "disciplineId": "athletics-1500m",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Unitree H1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 430.0,
+      "unit": "s",
+      "valueKind": "time",
+      "unlistedRobot": true,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "宇树科技",
+      "notes": "Official medal table: bronze 宇树科技 / 宇树H1 / 7分10秒."
+    },
+    {
+      "id": "whrg-2025-athletics-4x100-3",
+      "disciplineId": "athletics-4x100",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "行者泰山",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 157.68,
+      "unit": "s",
+      "valueKind": "time",
+      "unlistedRobot": true,
+      "oemKey": "xingzhe",
+      "oemName": "上海卓益得机器人",
+      "teamName": "行者泰山",
+      "notes": "Official medal table: bronze 行者泰山 / 行者泰山 (robot column repeats the team name) / 2分37秒68. Model not named."
+    },
+    {
+      "id": "whrg-2025-football-5v5-3",
+      "disciplineId": "football-5v5",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "robotId": "booster",
+      "oemId": "booster",
+      "unlistedRobot": false,
+      "oemKey": "booster",
+      "oemName": "Booster Robotics",
+      "teamName": "农大工院队",
+      "notes": "Official medal table: bronze 农大工院队 / 加速进化T1 (Booster T1); no score listed."
+    },
+    {
+      "id": "whrg-2025-athletics-standing-long-jump-1",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Noetix E1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "新京报, 31 Aug 2025 (Noetix N2 / E1)",
+          "url": "https://www.bjnews.com.cn/detail/1756638847129333.html"
+        }
+      ],
+      "value": 1.25,
+      "unit": "m",
+      "valueKind": "distance",
+      "unlistedRobot": true,
+      "oemKey": "noetix",
+      "oemName": "Noetix Robotics",
+      "teamName": "松延动力小顽童",
+      "notes": "Robot model: 新京报 (31 Aug 2025) states Noetix's E1 won the standing long jump with 1.25 m, not the N2."
+    },
+    {
+      "id": "whrg-2025-athletics-standing-long-jump-2",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 1.2,
+      "unit": "m",
+      "valueKind": "distance",
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "unlistedRobot": false,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "宇树科技",
+      "notes": "Official medal table: 宇树G1."
+    },
+    {
+      "id": "whrg-2025-athletics-standing-long-jump-3",
+      "disciplineId": "athletics-standing-long-jump",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 1.13,
+      "unit": "m",
+      "valueKind": "distance",
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "unlistedRobot": false,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "灵翌科技",
+      "notes": "Official medal table: 宇树G1 (Unitree subsidiary 灵翌科技)."
+    },
+    {
+      "id": "whrg-2025-athletics-standing-high-jump-1",
+      "disciplineId": "athletics-standing-high-jump",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "RobotEra L7",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "智东西, 18 Aug 2025",
+          "url": "https://www.zhidx.com/p/497894.html"
+        }
+      ],
+      "value": 0.95,
+      "unit": "m",
+      "valueKind": "distance",
+      "robotId": "robotera",
+      "oemId": "robotera",
+      "unlistedRobot": false,
+      "oemKey": "robotera",
+      "oemName": "RobotEra",
+      "teamName": "星动纪元",
+      "notes": "Official medal table: 星动L7.\n智东西 gives 95.641 cm for this jump."
+    },
+    {
+      "id": "whrg-2025-athletics-standing-high-jump-2",
+      "disciplineId": "athletics-standing-high-jump",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "启江",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 0.87,
+      "unit": "m",
+      "valueKind": "distance",
+      "unlistedRobot": true,
+      "teamName": "江淮中心凌空行者队",
+      "notes": "Official medal table: robot 启江. Model not named further."
+    },
+    {
+      "id": "whrg-2025-athletics-standing-high-jump-3",
+      "disciplineId": "athletics-standing-high-jump",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "MagicBot Z1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 0.52,
+      "unit": "m",
+      "valueKind": "distance",
+      "unlistedRobot": true,
+      "oemKey": "magiclab",
+      "oemName": "MagicLab",
+      "teamName": "魔法原子MagicLab",
+      "notes": "Official medal table: 魔法原子 MagicBot Z1."
+    },
+    {
+      "id": "whrg-2025-gymnastics-floor-1",
+      "disciplineId": "gymnastics-floor",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Noetix N2",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "新京报, 31 Aug 2025 (Noetix N2 / E1)",
+          "url": "https://www.bjnews.com.cn/detail/1756638847129333.html"
+        },
+        {
+          "label": "智东西, 18 Aug 2025",
+          "url": "https://www.zhidx.com/p/497894.html"
+        }
+      ],
+      "value": 41.6,
+      "unit": "pts",
+      "valueKind": "points",
+      "robotId": "noetix",
+      "oemId": "noetix",
+      "unlistedRobot": false,
+      "oemKey": "noetix",
+      "oemName": "Noetix Robotics",
+      "teamName": "松延动力小顽童",
+      "notes": "新京报 (31 Aug 2025): Noetix N2 won the freestyle gymnastics."
+    },
+    {
+      "id": "whrg-2025-gymnastics-floor-2",
+      "disciplineId": "gymnastics-floor",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 14.04,
+      "unit": "pts",
+      "valueKind": "points",
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "unlistedRobot": false,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "北京海百川科技",
+      "notes": "Official medal table: 宇树G1."
+    },
+    {
+      "id": "whrg-2025-gymnastics-floor-3",
+      "disciplineId": "gymnastics-floor",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "松延动力 (model not named)",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 13.62,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "noetix",
+      "oemName": "Noetix Robotics",
+      "teamName": "博远智行1队",
+      "notes": "Official medal table: robot column 松延动力 without a model."
+    },
+    {
+      "id": "whrg-2025-football-3v3-1",
+      "disciplineId": "football-3v3",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "新京报, 17 Aug 2025 (3v3 final)",
+          "url": "https://www.bjnews.com.cn/detail/1755424281129086.html"
+        },
+        {
+          "label": "ncsti.gov.cn, 18 Aug 2025 (3v3 final)",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250818_216386.html"
+        }
+      ],
+      "displayMark": "3-0 (final vs Sweaty)",
+      "robotId": "booster",
+      "oemId": "booster",
+      "unlistedRobot": false,
+      "oemKey": "booster",
+      "oemName": "Booster Robotics",
+      "teamName": "中国农业大学山海队 / CAU Mountain&Sea",
+      "notes": "Final: 3:0 over Sweaty (Germany), reported by 新京报 and ncsti.gov.cn."
+    },
+    {
+      "id": "whrg-2025-football-3v3-2",
+      "disciplineId": "football-3v3",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "新京报, 17 Aug 2025 (3v3 final)",
+          "url": "https://www.bjnews.com.cn/detail/1755424281129086.html"
+        }
+      ],
+      "displayMark": "0-3 (final)",
+      "robotId": "booster",
+      "oemId": "booster",
+      "unlistedRobot": false,
+      "oemKey": "booster",
+      "oemName": "Booster Robotics",
+      "teamName": "Sweaty",
+      "notes": "Organization: Germany (as reported)."
+    },
+    {
+      "id": "whrg-2025-football-3v3-3",
+      "disciplineId": "football-3v3",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "robotId": "booster",
+      "oemId": "booster",
+      "unlistedRobot": false,
+      "oemKey": "booster",
+      "oemName": "Booster Robotics",
+      "teamName": "GeoHBots",
+      "notes": "Official medal table: 加速进化T1; no score listed."
+    },
+    {
+      "id": "whrg-2025-dance-solo-1",
+      "disciplineId": "dance-solo",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "智东西, 18 Aug 2025",
+          "url": "https://www.zhidx.com/p/497894.html"
+        }
+      ],
+      "value": 95.4,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "BIGAI-UniTree (北京通用人工智能研究院)",
+      "notes": "Sources conflict: the official medal table says 宇树G1, 智东西 says H1. The robot name follows the official table."
+    },
+    {
+      "id": "whrg-2025-dance-solo-2",
+      "disciplineId": "dance-solo",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Noetix N2",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "新京报, 31 Aug 2025 (Noetix N2 / E1)",
+          "url": "https://www.bjnews.com.cn/detail/1756638847129333.html"
+        }
+      ],
+      "value": 95.3,
+      "unit": "pts",
+      "valueKind": "points",
+      "robotId": "noetix",
+      "oemId": "noetix",
+      "unlistedRobot": false,
+      "oemKey": "noetix",
+      "oemName": "Noetix Robotics",
+      "teamName": "北京舞蹈学院&松延动力联合代表队",
+      "notes": "Official medal table: robot 松延动力. 新京报 (31 Aug 2025) states the N2 took the solo dance silver."
+    },
+    {
+      "id": "whrg-2025-dance-solo-3",
+      "disciplineId": "dance-solo",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 94.42,
+      "unit": "pts",
+      "valueKind": "points",
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "unlistedRobot": false,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "南科-别学我跳舞 (南方科技大学)",
+      "notes": "Official medal table: 宇树G1."
+    },
+    {
+      "id": "whrg-2025-dance-group-1",
+      "disciplineId": "dance-group",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "光谷东智",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 92.54,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "北京舞蹈学院与湖北光谷东智具身智能技术有限公司联合代表队",
+      "notes": "Official medal table robot column: 光谷东智; model not named."
+    },
+    {
+      "id": "whrg-2025-dance-group-2",
+      "disciplineId": "dance-group",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "鹿明",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 89.06,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "lumos",
+      "oemName": "Lumos Robotics (鹿明机器人)",
+      "teamName": "鹿明机器人科技（深圳）有限公司",
+      "notes": "Official medal table robot column: 鹿明; model not named."
+    },
+    {
+      "id": "whrg-2025-dance-group-3",
+      "disciplineId": "dance-group",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Unitree H1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 87.6,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "常州海毅欧智能科技有限公司",
+      "notes": "Official medal table: 宇树H1."
+    },
+    {
+      "id": "whrg-2025-wushu-1",
+      "disciplineId": "wushu",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "PNDbotics Adam",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "智东西, 18 Aug 2025",
+          "url": "https://www.zhidx.com/p/497894.html"
+        }
+      ],
+      "value": 31.05,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "PNDBOTICS",
+      "notes": "Official medal table: Adam."
+    },
+    {
+      "id": "whrg-2025-wushu-2",
+      "disciplineId": "wushu",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Unitree H1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 26.683,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "深图灵·智竞队",
+      "notes": "Official medal table: 宇树H1."
+    },
+    {
+      "id": "whrg-2025-wushu-3",
+      "disciplineId": "wushu",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "视界H1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 24.717,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "视界H1",
+      "notes": "Official medal table robot column: 视界H1 (not the Unitree H1; same-name model of the team)."
+    },
+    {
+      "id": "whrg-2025-improvisation-popularity-award-1",
+      "disciplineId": "improvisation-popularity",
+      "rank": null,
+      "medal": null,
+      "status": "exhibition",
+      "robotName": "自研 (in-house robot)",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "智东西, 18 Aug 2025",
+          "url": "https://www.zhidx.com/p/497894.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "广州城市理工学院机器人野狼队",
+      "notes": "Best Popularity Award (最佳人气奖). Robot listed as 自研 (self-developed)."
+    },
+    {
+      "id": "whrg-2025-improvisation-popularity-award-2",
+      "disciplineId": "improvisation-popularity",
+      "rank": null,
+      "medal": null,
+      "status": "exhibition",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "智东西, 18 Aug 2025",
+          "url": "https://www.zhidx.com/p/497894.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "unlistedRobot": false,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "驰稳",
+      "notes": "Best Popularity Award (最佳人气奖). Official medal table: 宇树G1. 智东西 names the team 北京建筑大学驰稳."
+    },
+    {
+      "id": "whrg-2025-improvisation-popularity-award-3",
+      "disciplineId": "improvisation-popularity",
+      "rank": null,
+      "medal": null,
+      "status": "exhibition",
+      "robotName": "自研 (in-house robot)",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        },
+        {
+          "label": "智东西, 18 Aug 2025",
+          "url": "https://www.zhidx.com/p/497894.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "盛通教育AI人形",
+      "notes": "Best Popularity Award (最佳人气奖). Robot listed as 自研."
+    },
+    {
+      "id": "whrg-2025-scenario-factory-material-handling-1",
+      "disciplineId": "scenario-factory-material-handling",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "领跃",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 313.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "领智战队",
+      "notes": "Official medal table: robot column '领跃'."
+    },
+    {
+      "id": "whrg-2025-scenario-factory-material-handling-2",
+      "disciplineId": "scenario-factory-material-handling",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "天轶2.0",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 310.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "teamName": "天工",
+      "notes": "Official medal table: robot column '天轶2.0'."
+    },
+    {
+      "id": "whrg-2025-scenario-factory-material-handling-3",
+      "disciplineId": "scenario-factory-material-handling",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "天轶2.0",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 175.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "teamName": "天卓",
+      "notes": "Official medal table: robot column '天轶2.0'."
+    },
+    {
+      "id": "whrg-2025-scenario-factory-material-organizing-1",
+      "disciplineId": "scenario-factory-material-organizing",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "天轶2.0",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 823.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "teamName": "天卓",
+      "notes": "Official medal table: robot column '天轶2.0'. X-Humanoid's own post counts this as one of its two golds."
+    },
+    {
+      "id": "whrg-2025-scenario-factory-material-organizing-2",
+      "disciplineId": "scenario-factory-material-organizing",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "天轶2.0",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 762.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "tiangong",
+      "oemName": "Beijing Humanoid Robot Innovation Center (X-Humanoid / Tiangong)",
+      "teamName": "天工",
+      "notes": "Official medal table: robot column '天轶2.0'. X-Humanoid's own post counts this as one of its two golds."
+    },
+    {
+      "id": "whrg-2025-scenario-factory-material-organizing-3",
+      "disciplineId": "scenario-factory-material-organizing",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "领跃",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 762.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "领智战队",
+      "notes": "Official medal table: robot column '领跃'. X-Humanoid's own post counts this as one of its two golds."
+    },
+    {
+      "id": "whrg-2025-scenario-warehouse-mixed-sorting-1",
+      "disciplineId": "scenario-warehouse-mixed-sorting",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "领跃",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 102.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "领智战队",
+      "notes": "Official medal table: robot column '领跃'."
+    },
+    {
+      "id": "whrg-2025-scenario-warehouse-mixed-sorting-2",
+      "disciplineId": "scenario-warehouse-mixed-sorting",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "自研",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 68.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "达尔文进化队",
+      "notes": "Official medal table: robot column '自研'."
+    },
+    {
+      "id": "whrg-2025-scenario-warehouse-mixed-sorting-3",
+      "disciplineId": "scenario-warehouse-mixed-sorting",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Mantis",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 30.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "蓝虫具身",
+      "notes": "Official medal table: robot column 'Mantis'."
+    },
+    {
+      "id": "whrg-2025-scenario-pharmacy-medicine-sorting-1",
+      "disciplineId": "scenario-pharmacy-medicine-sorting",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "银河通用",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 336.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "galbot",
+      "oemName": "Galbot",
+      "teamName": "银河通用 Galbot",
+      "notes": "Official medal table: robot column '银河通用'."
+    },
+    {
+      "id": "whrg-2025-scenario-pharmacy-medicine-sorting-2",
+      "disciplineId": "scenario-pharmacy-medicine-sorting",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "银河通用",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 172.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "galbot",
+      "oemName": "Galbot",
+      "teamName": "北矿梦之队",
+      "notes": "Official medal table: robot column '银河通用'."
+    },
+    {
+      "id": "whrg-2025-scenario-pharmacy-medicine-sorting-3",
+      "disciplineId": "scenario-pharmacy-medicine-sorting",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "dax机器人",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 141.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "DAX战队",
+      "notes": "Official medal table: robot column 'dax机器人'."
+    },
+    {
+      "id": "whrg-2025-scenario-pharmacy-unpacking-dispensing-1",
+      "disciplineId": "scenario-pharmacy-unpacking-dispensing",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "启江",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 1389.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "江淮中心灵巧先锋队",
+      "notes": "Official medal table: robot column '启江'."
+    },
+    {
+      "id": "whrg-2025-scenario-pharmacy-unpacking-dispensing-2",
+      "disciplineId": "scenario-pharmacy-unpacking-dispensing",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "松灵机器人",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 896.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "RUC-HuHa战队",
+      "notes": "Official medal table: robot column '松灵机器人'."
+    },
+    {
+      "id": "whrg-2025-scenario-pharmacy-unpacking-dispensing-3",
+      "disciplineId": "scenario-pharmacy-unpacking-dispensing",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "星海图",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 380.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "智能凌峰",
+      "notes": "Official medal table: robot column '星海图'."
+    },
+    {
+      "id": "whrg-2025-scenario-hotel-greeting-1",
+      "disciplineId": "scenario-hotel-greeting",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Unix AI",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 310.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "unix-ai",
+      "oemName": "UniX AI",
+      "teamName": "旺达未来战士队",
+      "notes": "Official medal table: robot column 'Unix AI'."
+    },
+    {
+      "id": "whrg-2025-scenario-hotel-greeting-2",
+      "disciplineId": "scenario-hotel-greeting",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "天翼",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 295.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "智迎者",
+      "notes": "Official medal table: robot column '天翼'."
+    },
+    {
+      "id": "whrg-2025-scenario-hotel-greeting-3",
+      "disciplineId": "scenario-hotel-greeting",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "白龙",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 207.0,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "teamName": "青春致胜",
+      "notes": "Official medal table: robot column '白龙'."
+    },
+    {
+      "id": "whrg-2025-scenario-hotel-cleaning-1",
+      "disciplineId": "scenario-hotel-cleaning",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "优理奇机器人",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 140.25,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "unix-ai",
+      "oemName": "UniX AI",
+      "teamName": "旺达未来战士队",
+      "notes": "Official medal table: robot column '优理奇机器人'."
+    },
+    {
+      "id": "whrg-2025-scenario-hotel-cleaning-2",
+      "disciplineId": "scenario-hotel-cleaning",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "优理奇机器人",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 137.25,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "unix-ai",
+      "oemName": "UniX AI",
+      "teamName": "旺达暗码觉醒队",
+      "notes": "Official medal table: robot column '优理奇机器人'."
+    },
+    {
+      "id": "whrg-2025-scenario-hotel-cleaning-3",
+      "disciplineId": "scenario-hotel-cleaning",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "睿尔曼",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "value": 133.5,
+      "unit": "pts",
+      "valueKind": "points",
+      "unlistedRobot": true,
+      "oemKey": "realman",
+      "oemName": "Realman",
+      "teamName": "VIPLAB机器人组",
+      "notes": "Official medal table: robot column '睿尔曼'."
+    },
+    {
+      "id": "whrg-2025-table-tennis-award-1",
+      "disciplineId": "table-tennis",
+      "rank": null,
+      "medal": null,
+      "status": "exhibition",
+      "robotName": "自研 (in-house robot)",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "探索极限队",
+      "notes": "Best Interaction Award (最佳互动奖); no placing."
+    },
+    {
+      "id": "whrg-2025-combat-free-1",
+      "disciplineId": "combat-free",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "unlistedRobot": false,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "奥林1队",
+      "notes": "Official medal table: 宇树G1."
+    },
+    {
+      "id": "whrg-2025-combat-free-2",
+      "disciplineId": "combat-free",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "unlistedRobot": false,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "华电铁甲钢拳队",
+      "notes": "Official medal table: 宇树G1."
+    },
+    {
+      "id": "whrg-2025-combat-free-3",
+      "disciplineId": "combat-free",
+      "rank": 3,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "unlistedRobot": false,
+      "oemKey": "unitree",
+      "oemName": "Unitree",
+      "teamName": "北信科队",
+      "notes": "Official medal table: 宇树G1."
+    },
+    {
+      "id": "whrg-2025-combat-kungfu-1",
+      "disciplineId": "combat-kungfu",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "华馨京",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "匠心队",
+      "notes": "Official medal table robot column: 华馨京; model not named."
+    },
+    {
+      "id": "whrg-2025-combat-kungfu-2",
+      "disciplineId": "combat-kungfu",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "SASU机器人",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "炸裂小队",
+      "notes": "Official medal table robot column: SASU机器人; model not named."
+    },
+    {
+      "id": "whrg-2025-combat-kungfu-3",
+      "disciplineId": "combat-kungfu",
+      "rank": 3,
+      "medal": null,
+      "status": "finished",
+      "robotName": "华馨京",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "无敌队",
+      "notes": "Official medal table robot column: 华馨京; model not named."
+    },
+    {
+      "id": "whrg-2025-basketball-1",
+      "disciplineId": "basketball",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "自研 (in-house robot)",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "UPRE机器人团队",
+      "notes": "Official medal table robot column: 自研."
+    },
+    {
+      "id": "whrg-2025-basketball-2",
+      "disciplineId": "basketball",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "自研 (in-house robot)",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "HUSTROBOCON机器人队",
+      "notes": "Official medal table robot column: 自研."
+    },
+    {
+      "id": "whrg-2025-basketball-3",
+      "disciplineId": "basketball",
+      "rank": 3,
+      "medal": null,
+      "status": "finished",
+      "robotName": "自研 (in-house robot)",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "北航机器人队",
+      "notes": "Official medal table robot column: 自研."
+    },
+    {
+      "id": "whrg-2025-dance-ensemble-1",
+      "disciplineId": "dance-ensemble",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "ROBONOVA-2",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "北京信息科技大学",
+      "notes": "Official medal table robot column: ROBONOVA-2 智能机器人."
+    },
+    {
+      "id": "whrg-2025-dance-ensemble-2",
+      "disciplineId": "dance-ensemble",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "ROBONOVA-2",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "北京石油化工学院",
+      "notes": "Official medal table robot column: ROBONOVA-2 智能机器人."
+    },
+    {
+      "id": "whrg-2025-dance-ensemble-3",
+      "disciplineId": "dance-ensemble",
+      "rank": 3,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Yanshee (偃师)",
+      "sources": [
+        {
+          "label": "Official medal table 2025 (北京经信 / Beijing Commission of Economy and IT, image), via ncsti.gov.cn, 19 Aug 2025",
+          "url": "https://www.ncsti.gov.cn/kjdt/ztbd/2025sjrxjqrydh/202508/t20250819_216546.html"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "集宁师范学院",
+      "notes": "Official medal table robot column: Yanshee (偃师) 机器人."
+    }
+  ],
+  "edition": "1",
+  "timezone": "Asia/Shanghai",
+  "url": "https://www.whrgoc.com/",
+  "teamCount": 280,
+  "countryCount": 16,
+  "officialDisciplineCount": 26,
+  "notes": "Chinese name: 首届世界人形机器人运动会.\nOpening is sometimes given as 14 Aug 2025 (ceremony) with competition 15–17 Aug. 280 teams, 16 countries, 26 events, 487 matches (committee-adjacent press).\nv0.4 source: the official medal table 2025世界人形机器人运动会奖牌榜 published by 北京经信 (Beijing Commission of Economy and IT) on 19 Aug 2025 and republished on ncsti.gov.cn. It is a tall image (1242×9782 px) listing team, robot and result for the podium of every event; values were read visually. All 26 disciplines now have rows.\nDisciplines (26): 100 m, 400 m, 1500 m, 4×100 m, 100 m obstacle race, standing long jump, standing high jump, floor gymnastics, football 3v3, football 5v5, solo dance, group dance, wushu, improvisation (best popularity awards), 7 scenario events (material handling, material organizing, warehouse mixed sorting, medicine sorting, unpacking/dispensing, hotel greeting, hotel cleaning), table tennis (best interaction award only), freestyle combat, kung fu combat, basketball, ensemble dance.\nMedals: events in the 竞技赛, 表演赛 and 场景赛 blocks use 冠军/亚军/季军 and rows carry medals. The peripheral events (外围赛: free combat, kung fu combat, basketball, ensemble dance, table tennis) list 第1/2/3名 only, so those rows have a rank and no medal. Popularity and interaction awards are rows with rank null and status exhibition.\nAutonomy scoring: CCTV reports official time = raw × 0.8 if fully autonomous, × 1.0 if teleoperated, for 100/400/1500/4x100/100 m obstacle race. Times in the medal table are the official (converted) times.\nPress medal-table figures (not the official table): Unitree 4 gold / 11 total, X-Humanoid / Beijing Humanoid Robot Innovation Center 2 gold / 10 total (SCMP, 智东西). The official table image has no totals.\nSource conflicts (kept, not merged): 100 m silver/bronze — Beijing Youth Daily gave team names (灵翌科技, 高羿科技) without times, English ledgers gave Unitree H1 times 22.08 s and 24.53 s without teams; the official medal table lists both together, which resolves it (see the 100 m rows). Solo dance gold robot — official table says Unitree G1, 智东西 says H1 (row left unlinked). 1500 m gold team — IT Home 宇树科技 vs official table 灵翌科技. Standing long jump gold distance — 智东西 1.2 m vs official table and 新京报 1.25 m. RoboRadar's secondary ledger orders several podiums differently from the official table (3v3 football, combat, kung fu, basketball, ensemble dance); the official table was used.\nRemaining gaps: 100 m obstacle-race and 5v5 football time/score details beyond the podium; individual match scores are only listed where a press report gave them (3v3 football final 3:0, 5v5 final 1:0); the medal table has no start numbers or organisations.\nCompany spelling is standardised to 高羿 (Shanghai Gaoyi Technology / 上海高羿科技), not 高弈."
+}

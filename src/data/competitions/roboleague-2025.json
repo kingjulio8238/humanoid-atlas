@@ -1,0 +1,133 @@
+{
+  "id": "roboleague-2025",
+  "name": "2025 RoBoLeague Robot Football League Final (机超)",
+  "seriesId": "roboleague",
+  "seriesName": "RoBoLeague (机超)",
+  "edition": "2025",
+  "year": 2025,
+  "startDate": "2025-06-28",
+  "endDate": "2025-06-28",
+  "timezone": "Asia/Shanghai",
+  "location": {
+    "city": "Beijing",
+    "country": "CN",
+    "venue": "Beijing Smart E-sports Event Center, Beijing E-Town (北京亦庄)"
+  },
+  "organizers": [
+    "尚亦城（北京）科技文化集团",
+    "Booster Robotics (北京加速进化科技)",
+    "Beijing E-Town Administrative Committee (guidance)"
+  ],
+  "sources": [
+    {
+      "label": "Beijing Municipal Government (首都之窗), 1 Jul 2025",
+      "url": "https://www.beijing.gov.cn/ywdt/gzdt/202507/t20250701_4138509.html"
+    },
+    {
+      "label": "AP News, Jun 2025",
+      "url": "https://apnews.com/article/robots-foootball-china-ai-d49a4308930f49537b17f463afef5043"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "football-3v3",
+      "name": "3v3 autonomous humanoid football",
+      "category": "football"
+    }
+  ],
+  "results": [
+    {
+      "id": "roboleague-2025-football-3v3-1",
+      "disciplineId": "football-3v3",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Beijing Municipal Government (首都之窗), 1 Jul 2025",
+          "url": "https://www.beijing.gov.cn/ywdt/gzdt/202507/t20250701_4138509.html"
+        }
+      ],
+      "robotId": "booster",
+      "oemId": "booster",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "火神队 (THU Robotics / Hephaestus)",
+      "autonomy": "autonomous",
+      "notes": "Organization: Tsinghua University. All teams used the Booster T1 (加速T1) as the standard platform; robots played fully autonomously (Beijing government report).",
+      "displayMark": "Won the final 5-3 vs 山海队"
+    },
+    {
+      "id": "roboleague-2025-football-3v3-2",
+      "disciplineId": "football-3v3",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Beijing Municipal Government (首都之窗), 1 Jul 2025",
+          "url": "https://www.beijing.gov.cn/ywdt/gzdt/202507/t20250701_4138509.html"
+        }
+      ],
+      "robotId": "booster",
+      "oemId": "booster",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "山海队 (Mountain & Sea)",
+      "autonomy": "autonomous",
+      "notes": "Organization: China Agricultural University. All teams used the Booster T1 (加速T1) as the standard platform; robots played fully autonomously (Beijing government report).",
+      "displayMark": "Lost the final 3-5"
+    },
+    {
+      "id": "roboleague-2025-football-3v3-3",
+      "disciplineId": "football-3v3",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Beijing Municipal Government (首都之窗), 1 Jul 2025",
+          "url": "https://www.beijing.gov.cn/ywdt/gzdt/202507/t20250701_4138509.html"
+        }
+      ],
+      "robotId": "booster",
+      "oemId": "booster",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "Blaze光炽队",
+      "autonomy": "autonomous",
+      "notes": "Organization: Beijing Information Science and Technology University (joint team of its Water and I-Kid teams). No third-place match reported.",
+      "displayMark": "Lost semi-final 3-9 vs 火神队"
+    },
+    {
+      "id": "roboleague-2025-football-3v3-4",
+      "disciplineId": "football-3v3",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Booster T1",
+      "sources": [
+        {
+          "label": "Beijing Municipal Government (首都之窗), 1 Jul 2025",
+          "url": "https://www.beijing.gov.cn/ywdt/gzdt/202507/t20250701_4138509.html"
+        }
+      ],
+      "robotId": "booster",
+      "oemId": "booster",
+      "oemName": "Booster Robotics",
+      "oemKey": "booster",
+      "unlistedRobot": false,
+      "teamName": "Power智能队",
+      "autonomy": "autonomous",
+      "notes": "Organization: Tsinghua University Future Lab. No third-place match reported.",
+      "displayMark": "Lost semi-final 2-4 vs 山海队"
+    }
+  ],
+  "notes": "First test event of the 2025 World Humanoid Robot Games and China's first 3v3 AI robot football match (Beijing government)."
+}

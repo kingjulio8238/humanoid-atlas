@@ -209,6 +209,44 @@ body {
   display: none;
 }
 
+.component-nav--scroll {
+  min-width: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  touch-action: pan-x;
+  cursor: grab;
+}
+
+.component-nav--scroll:active {
+  cursor: grabbing;
+}
+
+.component-nav--wrap {
+  flex-wrap: wrap;
+  overflow-x: visible;
+  overflow-y: visible;
+  scrollbar-width: none;
+  cursor: default;
+  row-gap: 0;
+}
+
+.component-nav--wrap::-webkit-scrollbar {
+  display: none;
+}
+
+.flag {
+  display: inline-block;
+  width: 1.5em;
+  height: 1em;
+  flex-shrink: 0;
+  vertical-align: -0.12em;
+  border: 1px solid var(--border);
+  border-radius: 1px;
+}
+
 .component-btn {
   font-family: 'Share Tech Mono', monospace;
   font-size: 11px;
@@ -226,6 +264,7 @@ body {
   gap: 6px;
   flex-shrink: 0;
   white-space: nowrap;
+  text-decoration: none;
 }
 
 .component-btn:hover {
@@ -599,6 +638,7 @@ body {
   font-family: inherit;
   text-align: left;
   color: var(--text);
+  text-decoration: none;
   transition: all 0.15s;
   padding: 0;
 }
@@ -632,12 +672,16 @@ body {
   gap: 8px;
   padding: 10px 14px;
   border-top: 1px solid var(--border);
+  text-decoration: none;
+  color: inherit;
 }
 
 .oem-image-card__name {
   flex: 1;
   font-size: 12px;
   font-weight: 500;
+  text-decoration: none;
+  color: var(--text);
 }
 
 .oem-image-card__country {
@@ -645,6 +689,7 @@ body {
   font-size: 9px;
   color: var(--text-dim);
   letter-spacing: 0.5px;
+  text-decoration: none;
 }
 
 /* Heart like button (inline in info bar) */
@@ -688,6 +733,7 @@ body {
 /* ========== COMPONENT VIEW ========== */
 .component-view {
   flex: 1;
+  min-width: 0;
   overflow-y: auto;
   padding: 0;
 }
@@ -1671,6 +1717,7 @@ body {
   border-radius: 3px;
   padding: 4px 10px;
   cursor: pointer;
+  text-decoration: none;
   transition: all 0.15s;
 }
 
@@ -1725,6 +1772,7 @@ body {
   font-family: inherit;
   font-size: 12px;
   text-align: left;
+  text-decoration: none;
   transition: all 0.15s;
   color: var(--text);
 }
@@ -4578,6 +4626,7 @@ body {
   font-size: 13px;
   font-weight: 600;
   color: var(--text);
+  text-decoration: none;
 }
 
 .funding-investor-card__meta {
@@ -4601,6 +4650,7 @@ body {
   font-size: 11px;
   font-family: 'Share Tech Mono', monospace;
   color: var(--text);
+  text-decoration: none;
   cursor: pointer;
   transition: border-color 0.15s, background 0.15s;
 }
@@ -7866,4 +7916,497 @@ body:has(.se-page)::-webkit-scrollbar { display: none; }
 }
 @media (max-width: 620px) {
   .hpjm-detail__mount-row { grid-template-columns: 1fr; gap: 0.2rem; }
+}
+
+/* ========== COMPETITIONS FLAGSHIP ========== */
+.comp-page {
+  width: 100%;
+  padding: 32px;
+  padding-bottom: 88px;
+}
+
+.comp-page .component-nav {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.comp-hero {
+  padding: 8px 0 28px;
+}
+
+.comp-hero--index {
+  padding-bottom: 12px;
+}
+
+.comp-hero__badges,
+.comp-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.comp-badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 4px 9px;
+  background: var(--bg-card);
+}
+
+.comp-badge--sub {
+  color: var(--text);
+  border-color: var(--border-hover);
+}
+
+.comp-badge--upcoming {
+  color: var(--text);
+  background: var(--bg-muted);
+  border-color: var(--border-hover);
+}
+
+.comp-hero__title {
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 500;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  margin: 0 0 8px;
+}
+
+.comp-hero__original,
+.comp-card__original {
+  font-size: 13px;
+  color: var(--text-dim);
+  margin: 0 0 10px;
+}
+
+.comp-hero__summary {
+  max-width: 46rem;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin: 0 0 12px;
+}
+
+.comp-hero__meta,
+.comp-card__meta {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 12px;
+  color: var(--text-secondary);
+  letter-spacing: 0.3px;
+}
+
+.comp-hero__official {
+  margin-top: 14px;
+}
+
+.comp-hero__official a,
+.comp-sources a {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: var(--text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.comp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.comp-card,
+.comp-card__summary,
+.comp-card__title {
+  min-width: 0;
+}
+
+.comp-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 100%;
+  padding: 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.comp-card:hover {
+  border-color: var(--border-hover);
+  box-shadow: 0 8px 24px rgba(26, 26, 26, 0.06);
+}
+
+.comp-card__title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+.comp-card__summary {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.comp-winner {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.comp-thumb {
+  object-fit: cover;
+  background: var(--bg-muted);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.comp-thumb--card { width: 56px; height: 56px; }
+.comp-thumb--podium { width: 72px; height: 72px; }
+.comp-thumb--hero { width: 100%; height: 168px; object-fit: contain; background: var(--bg); }
+
+.comp-thumb--fallback {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: var(--text-secondary);
+}
+
+.comp-thumb--hero.comp-thumb--fallback {
+  font-size: 28px;
+}
+
+.comp-winner__meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.comp-winner__kicker,
+.comp-podium__place,
+.comp-matchup__place {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+
+.comp-winner__robot,
+.comp-podium__robot,
+.comp-matchup__name {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.comp-winner__team,
+.comp-podium__team,
+.comp-matchup__team,
+.comp-podium__mark,
+.comp-matchup__mark {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.comp-section-title {
+  font-size: 20px;
+  font-weight: 500;
+  margin: 0 0 12px;
+}
+
+.comp-podium {
+  margin: 8px 0 28px;
+}
+
+.comp-podium__grid {
+  display: grid;
+  gap: 14px;
+}
+
+.comp-podium__grid--1 { grid-template-columns: minmax(0, 280px); }
+.comp-podium__grid--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.comp-podium__grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+.comp-podium__card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.comp-podium__card--gold {
+  border-color: var(--border-hover);
+}
+
+.comp-podium__robot,
+.comp-podium__team,
+.comp-podium__mark,
+.comp-podium__place {
+  margin-top: 6px;
+}
+
+.comp-jump,
+.comp-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0 16px;
+  align-items: center;
+}
+
+.comp-jump__label {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-right: 4px;
+}
+
+.comp-jump__link {
+  font-size: 12px;
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.comp-tab {
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.4px;
+  color: var(--text-secondary);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 6px 10px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.comp-jump__link--active,
+.comp-tab--active {
+  color: var(--text);
+}
+
+.comp-tab--active {
+  border-color: var(--text);
+}
+
+.comp-track {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.comp-track--focused {
+  border-color: var(--text);
+}
+
+.comp-note {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  margin: 0 0 8px;
+}
+
+.comp-matchup {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.comp-matchup__side {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.comp-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.comp-accordion__item {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+
+.comp-accordion__item summary {
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.comp-notes {
+  margin-top: 24px;
+}
+
+.comp-notes summary {
+  cursor: pointer;
+  font-family: 'Share Tech Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--text-secondary);
+}
+
+.comp-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+}
+
+.comp-notes__sources {
+  margin-top: 16px;
+}
+
+.cap-matrix--results {
+  overflow-x: auto;
+}
+
+.cap-matrix--results .cap-matrix__table {
+  min-width: 760px;
+}
+
+.cap-matrix--results .cap-matrix__person-header,
+.cap-matrix--results .cap-matrix__person {
+  min-width: 160px;
+}
+
+.cap-matrix--results .cap-matrix__note-row td {
+  padding: 0 0 10px;
+  text-align: left;
+}
+
+.comp-podium__robot a,
+.comp-matchup__name a,
+.comp-winner__robot a,
+.cap-matrix--results a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.comp-podium__robot a:hover,
+.comp-matchup__name a:hover,
+.cap-matrix--results a:hover {
+  text-decoration: underline;
+}
+
+.cap-matrix--results .cap-matrix__person-name,
+.cap-matrix--results .cap-matrix__person-name a {
+  display: block;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: var(--text);
+  text-align: left;
+}
+
+.cap-matrix--results .cap-matrix__note {
+  display: block;
+  margin-top: 4px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  line-height: 1.4;
+  color: var(--text-secondary);
+  text-align: left;
+}
+
+.news-source {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+@media (max-width: 768px) {
+  .comp-page { padding: 16px 16px 96px; }
+  .comp-grid { grid-template-columns: minmax(0, 1fr); }
+  .comp-podium__grid--2,
+  .comp-podium__grid--3 { grid-template-columns: 1fr; }
+  .comp-hero__title { font-size: 28px; }
+  .comp-card__summary { white-space: nowrap; }
+
+  .cap-matrix--results .cap-matrix__table {
+    min-width: 0;
+  }
+
+  .cap-matrix--results thead {
+    display: none;
+  }
+
+  .cap-matrix--results tbody,
+  .cap-matrix--results tr,
+  .cap-matrix--results td {
+    display: block;
+    width: 100%;
+  }
+
+  .cap-matrix--results .cap-matrix__row {
+    padding: 10px 0 4px;
+  }
+
+  .cap-matrix--results .cap-matrix__cell,
+  .cap-matrix--results .cap-matrix__tool-name {
+    display: grid;
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 8px;
+    text-align: left;
+    padding: 3px 0;
+    white-space: normal;
+  }
+
+  .cap-matrix--results .cap-matrix__cell::before,
+  .cap-matrix--results .cap-matrix__tool-name::before {
+    content: attr(data-label);
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    color: var(--text-dim);
+  }
+
+  .cap-matrix--results .cap-matrix__person-name,
+  .cap-matrix--results .cap-matrix__person-name a {
+    font-size: 15px;
+  }
+
+  .cap-matrix--results .comp-sources {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .comp-page { padding: 12px 12px 96px; }
 }

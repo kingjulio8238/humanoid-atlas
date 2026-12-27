@@ -1,0 +1,137 @@
+{
+  "userAgent": "HumanoidAtlasNewsBot/0.1 (prototype; research pipeline)",
+  "timeoutSeconds": 25,
+  "maxSummaryChars": 280,
+  "maxItems": 200,
+  "sources": [
+    {
+      "id": "robot-news",
+      "name": "Robot News",
+      "country": null,
+      "url": "https://robot-new.com/api/news/?category=humanoids&limit=50",
+      "type": "robot_news_api",
+      "alreadyFiltered": true,
+      "defaultCategory": "news",
+      "notes": "JSON-API, kein Key. Kategorie humanoids. Quelle/Credit ist der Original-Publisher (source.name + url)."
+    },
+    {
+      "id": "ieee-spectrum-robotics",
+      "name": "IEEE Spectrum Robotics",
+      "country": "US",
+      "url": "https://spectrum.ieee.org/feeds/topic/robotics.rss",
+      "type": "rss",
+      "alreadyFiltered": false,
+      "defaultCategory": "news"
+    },
+    {
+      "id": "the-robot-report",
+      "name": "The Robot Report",
+      "country": "US",
+      "url": "https://www.therobotreport.com/feed/",
+      "type": "rss",
+      "alreadyFiltered": false,
+      "defaultCategory": "news"
+    },
+    {
+      "id": "robotics-world-news",
+      "name": "Robotics.world News",
+      "country": "IT",
+      "url": "https://robotics.world/rss/news.xml",
+      "type": "rss",
+      "alreadyFiltered": false,
+      "defaultCategory": "news"
+    },
+    {
+      "id": "robotics-world-events",
+      "name": "Robotics.world Events",
+      "country": "IT",
+      "url": "https://robotics.world/rss/events.xml",
+      "type": "rss",
+      "alreadyFiltered": false,
+      "defaultCategory": "competition"
+    },
+    {
+      "id": "robocup-hsl",
+      "name": "RoboCup Humanoid Soccer League",
+      "country": null,
+      "url": "https://hsl.robocup.org/feed",
+      "type": "rss",
+      "alreadyFiltered": true,
+      "defaultCategory": "competition",
+      "notes": "Offizielle HSL-News. robocup.org selbst hat keinen RSS-Feed."
+    },
+    {
+      "id": "humanoids-daily",
+      "name": "Humanoids Daily",
+      "country": "SE",
+      "url": "https://www.humanoidsdaily.com/feed.xml",
+      "type": "rss",
+      "alreadyFiltered": true,
+      "defaultCategory": "news",
+      "notes": "Spezialisierter Humanoid-Feed (öffentlich verlinkt). Terms of Use (Stand 14.04.2026) schränken systematisches Abrufen und Zweitveröffentlichung ein — vor Live-Einsatz klären."
+    },
+    {
+      "id": "arxiv-cs-ro-humanoid",
+      "name": "arXiv cs.RO (humanoid)",
+      "country": "US",
+      "url": "https://export.arxiv.org/api/query?search_query=all:humanoid+AND+cat:cs.RO&start=0&max_results=25&sortBy=submittedDate&sortOrder=descending",
+      "type": "atom",
+      "alreadyFiltered": true,
+      "defaultCategory": "research",
+      "notes": "API statt rss.arxiv.org, weil der RSS-Kanal am Wochenende leer ist (skipDays Sa/So)."
+    },
+    {
+      "id": "nvidia-robotics-blog",
+      "name": "NVIDIA Robotics Blog",
+      "country": "US",
+      "url": "https://blogs.nvidia.com/blog/tag/robotics/feed/",
+      "type": "rss",
+      "alreadyFiltered": false,
+      "defaultCategory": "product"
+    },
+    {
+      "id": "electrek-tesla-optimus",
+      "name": "Electrek (Tesla Optimus)",
+      "country": "US",
+      "url": "https://electrek.co/guides/tesla-optimus/feed/",
+      "type": "rss",
+      "alreadyFiltered": false,
+      "defaultCategory": "news",
+      "maxItems": 10,
+      "maxAgeDays": 180,
+      "notes": "Official public WordPress RSS for Electrek's Tesla Optimus guide. Live-tested 2026-12-07 (50 items, most Optimus/humanoid-related). Relevance filter still applied because the guide occasionally includes related non-Optimus stories. Only title, short summary and link are stored, not full text. The 9to5 network asks that licensing/reprint requests go to ads@9to5mac.com (https://9to5mac.com/about/)."
+    },
+    {
+      "id": "not-a-tesla-app",
+      "name": "Not a Tesla App",
+      "country": "US",
+      "url": "https://www.notateslaapp.com/rss",
+      "type": "rss",
+      "alreadyFiltered": false,
+      "defaultCategory": "news",
+      "maxItems": 15,
+      "maxAgeDays": 180,
+      "notes": "Official public RSS. The feed is mostly Tesla car/FSD news; the humanoid relevance filter keeps Optimus items only. Live-tested 2026-12-07 (recent Optimus coverage, e.g. 2026 shareholder meeting). No terms page forbidding headline reuse was found; privacy policy is at https://www.notateslaapp.com/privacy-policy. Title, short summary and link only."
+    }
+  ],
+  "maxItemsPerSource": 40,
+  "publisherCountries": {
+    "_comment": "Country of the original publisher named in item.source (ISO 3166-1 alpha-2). The Robot News API credits the original publisher, so its items use this table. null = unclear or international.",
+    "IEEE Spectrum Robotics": "US",
+    "The Robot Report": "US",
+    "Robotics.world News": "IT",
+    "Robotics.world Events": "IT",
+    "RoboCup Humanoid Soccer League": null,
+    "Humanoids Daily": "SE",
+    "arXiv cs.RO (humanoid)": "US",
+    "NVIDIA Robotics Blog": "US",
+    "Electrek (Tesla Optimus)": "US",
+    "Not a Tesla App": "US",
+    "Robotics & Automation News": "GB",
+    "RoboticsTomorrow": "US",
+    "Frontiers Robotics & AI": "CH",
+    "Tech Xplore Robotics": "IM",
+    "MIT News Robotics": "US",
+    "Robohub": "CH"
+  }
+}

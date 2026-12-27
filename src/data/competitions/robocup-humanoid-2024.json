@@ -1,0 +1,270 @@
+{
+  "id": "robocup-humanoid-2024",
+  "name": "RoboCup 2024 Humanoid League",
+  "seriesId": "robocup-humanoid-league",
+  "seriesName": "RoboCup Humanoid League",
+  "edition": "2024",
+  "year": 2024,
+  "startDate": "2024-07-15",
+  "endDate": "2024-07-21",
+  "timezone": "Europe/Amsterdam",
+  "location": {
+    "city": "Eindhoven",
+    "country": "NL"
+  },
+  "organizers": [
+    "RoboCup Federation",
+    "RoboCup Humanoid League"
+  ],
+  "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/",
+  "sources": [
+    {
+      "label": "Official RoboCup Humanoid League 2024 results",
+      "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+    },
+    {
+      "label": "RoboCup Federation, RoboCup 2024 event page",
+      "url": "https://robocup.org/events/61"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "kidsize",
+      "name": "KidSize soccer",
+      "category": "football"
+    },
+    {
+      "id": "adultsize",
+      "name": "AdultSize soccer",
+      "category": "football"
+    },
+    {
+      "id": "kidsize-technical-challenge",
+      "name": "KidSize technical challenge",
+      "category": "other"
+    },
+    {
+      "id": "adultsize-technical-challenge",
+      "name": "AdultSize technical challenge",
+      "category": "other"
+    },
+    {
+      "id": "awards",
+      "name": "League awards",
+      "category": "other"
+    }
+  ],
+  "results": [
+    {
+      "id": "robocup-humanoid-2024-kidsize-1",
+      "disciplineId": "kidsize",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "CIT Brains",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "CIT Brains",
+      "autonomy": "autonomous",
+      "notes": "Organization (team affiliation, not printed on the results page): Chiba Institute of Technology, Japan."
+    },
+    {
+      "id": "robocup-humanoid-2024-kidsize-2",
+      "disciplineId": "kidsize",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "KURA",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "KURA",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "robocup-humanoid-2024-kidsize-3",
+      "disciplineId": "kidsize",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "Barelang FC",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Barelang FC",
+      "autonomy": "autonomous",
+      "notes": "Organization (team affiliation, not printed on the results page): Politeknik Negeri Batam, Indonesia."
+    },
+    {
+      "id": "robocup-humanoid-2024-adultsize-1",
+      "disciplineId": "adultsize",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "RoMeLa UCLA",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "RoMeLa UCLA",
+      "autonomy": "autonomous",
+      "notes": "Organization (team affiliation, not printed on the results page): RoMeLa lab, University of California, Los Angeles, USA."
+    },
+    {
+      "id": "robocup-humanoid-2024-adultsize-2",
+      "disciplineId": "adultsize",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "NimbRo AdultSize",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "NimbRo AdultSize",
+      "autonomy": "autonomous",
+      "notes": "Organization (team affiliation, not printed on the results page): University of Bonn, Germany. Official page lists no third place."
+    },
+    {
+      "id": "robocup-humanoid-2024-kidsize-technical-challenge-1",
+      "disciplineId": "kidsize-technical-challenge",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "ICHIRO ITS",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ICHIRO ITS",
+      "autonomy": "autonomous",
+      "notes": "Organization (team affiliation, not printed on the results page): Institut Teknologi Sepuluh Nopember, Indonesia."
+    },
+    {
+      "id": "robocup-humanoid-2024-kidsize-technical-challenge-2",
+      "disciplineId": "kidsize-technical-challenge",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "ROBIT",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ROBIT",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "robocup-humanoid-2024-kidsize-technical-challenge-3",
+      "disciplineId": "kidsize-technical-challenge",
+      "rank": 3,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Barelang FC",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Barelang FC",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "robocup-humanoid-2024-adultsize-technical-challenge-1",
+      "disciplineId": "adultsize-technical-challenge",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "HERoEHS",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "HERoEHS",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "robocup-humanoid-2024-awards-1",
+      "disciplineId": "awards",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NimbRo AdultSize",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "NimbRo AdultSize",
+      "displayMark": "Best Humanoid"
+    },
+    {
+      "id": "robocup-humanoid-2024-awards-2",
+      "disciplineId": "awards",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "CIT Brains",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "CIT Brains",
+      "displayMark": "Best Humanoid, 2nd"
+    },
+    {
+      "id": "robocup-humanoid-2024-awards-3",
+      "disciplineId": "awards",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Hamburg Bit-Bots",
+      "sources": [
+        {
+          "label": "Official RoboCup Humanoid League 2024 results",
+          "url": "https://humanoid.robocup.org/hl-2024/results-rc-hl-2024/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Hamburg Bit-Bots",
+      "notes": "Organization (team affiliation, not printed on the results page): Universität Hamburg, Germany.",
+      "displayMark": "Software Challenge winner"
+    }
+  ],
+  "notes": "Competition days 17-21 Jul 2024 (setup 15-16 Jul, symposium 22 Jul) per RoboCup Federation; final day Sunday 21 Jul per the official HL games page.\nRobot models are not named on the results page (most HL teams build their own robots), so robotName repeats the team name and no OEM is set.\nOpen gaps: match scores are only on images on the official page; Best Referee award (a person) left out."
+}

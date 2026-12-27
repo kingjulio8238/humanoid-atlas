@@ -1,0 +1,99 @@
+{
+  "id": "agibot-world-challenge-2026",
+  "name": "AGIBOT World Challenge 2026 @ ICRA 2026: Reasoning to Action track",
+  "seriesId": "agibot-world-challenge",
+  "seriesName": "AGIBOT World Challenge",
+  "edition": "2026",
+  "year": 2026,
+  "startDate": "2026-06-01",
+  "endDate": "2026-06-05",
+  "timezone": "Europe/Vienna",
+  "location": {
+    "city": "Vienna",
+    "country": "AT",
+    "venue": "ICRA 2026"
+  },
+  "organizers": [
+    "AGIBOT"
+  ],
+  "sources": [
+    {
+      "label": "AGIBOT newsroom, 5 Jun 2026",
+      "url": "https://www.agibot.com/news/newsroom/agibot-world-challenge-2026-advances-emb-73"
+    },
+    {
+      "label": "IEEE ICRA 2026 official site",
+      "url": "https://2026.ieee-icra.org/"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "reasoning-to-action",
+      "name": "Reasoning to Action (R2A), final ranking",
+      "category": "scenario"
+    }
+  ],
+  "results": [
+    {
+      "id": "agibot-world-challenge-2026-reasoning-to-action-1",
+      "disciplineId": "reasoning-to-action",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "AGIBOT G2",
+      "sources": [
+        {
+          "label": "AGIBOT newsroom, 5 Jun 2026",
+          "url": "https://www.agibot.com/news/newsroom/agibot-world-challenge-2026-advances-emb-73"
+        }
+      ],
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "PrismBot (vivo)",
+      "autonomy": "autonomous",
+      "notes": "Offline final on the AGIBOT G2 humanoid (wheeled base) in Vienna."
+    },
+    {
+      "id": "agibot-world-challenge-2026-reasoning-to-action-2",
+      "disciplineId": "reasoning-to-action",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "AGIBOT G2",
+      "sources": [
+        {
+          "label": "AGIBOT newsroom, 5 Jun 2026",
+          "url": "https://www.agibot.com/news/newsroom/agibot-world-challenge-2026-advances-emb-73"
+        }
+      ],
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "RP-VLA (Shanghai RoboParty)",
+      "autonomy": "autonomous",
+      "notes": "Offline final on the AGIBOT G2 humanoid (wheeled base) in Vienna."
+    },
+    {
+      "id": "agibot-world-challenge-2026-reasoning-to-action-3",
+      "disciplineId": "reasoning-to-action",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "AGIBOT G2",
+      "sources": [
+        {
+          "label": "AGIBOT newsroom, 5 Jun 2026",
+          "url": "https://www.agibot.com/news/newsroom/agibot-world-challenge-2026-advances-emb-73"
+        }
+      ],
+      "oemName": "AGIBOT",
+      "oemKey": "agibot",
+      "unlistedRobot": true,
+      "teamName": "GreenVLA",
+      "autonomy": "autonomous",
+      "notes": "Offline final on the AGIBOT G2 humanoid (wheeled base) in Vienna."
+    }
+  ],
+  "notes": "526 teams from 27 countries across two tracks; online simulation rounds plus a real-robot final in Vienna. The World Model track is software-only and left out.\nDates are the ICRA 2026 week (1-5 Jun 2026); the exact final day is not stated."
+}

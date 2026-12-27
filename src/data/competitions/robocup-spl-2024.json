@@ -1,0 +1,413 @@
+{
+  "id": "robocup-spl-2024",
+  "name": "RoboCup 2024 Standard Platform League",
+  "seriesId": "robocup-spl",
+  "seriesName": "RoboCup Standard Platform League",
+  "edition": "2024",
+  "year": 2024,
+  "startDate": "2024-07-15",
+  "endDate": "2024-07-21",
+  "timezone": "Europe/Amsterdam",
+  "location": {
+    "city": "Eindhoven",
+    "country": "NL"
+  },
+  "organizers": [
+    "RoboCup Federation",
+    "RoboCup Standard Platform League"
+  ],
+  "url": "https://spl.robocup.org/results-2024/",
+  "sources": [
+    {
+      "label": "Official SPL 2024 results",
+      "url": "https://spl.robocup.org/results-2024/"
+    },
+    {
+      "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+      "url": "https://spl.robocup.org/"
+    },
+    {
+      "label": "RoboCup Federation, RoboCup 2024 event page",
+      "url": "https://robocup.org/events/61"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "champions-cup",
+      "name": "Champions Cup (final ranking 1-10)",
+      "category": "football"
+    },
+    {
+      "id": "challenge-shield",
+      "name": "Challenge Shield (final ranking 1-5)",
+      "category": "football"
+    }
+  ],
+  "results": [
+    {
+      "id": "robocup-spl-2024-champions-cup-1",
+      "disciplineId": "champions-cup",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "B-Human",
+      "autonomy": "autonomous",
+      "notes": "Organization: Universität Bremen and DFKI, Germany.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots).",
+      "displayMark": "Won the final 10-0 vs HTWK Robots"
+    },
+    {
+      "id": "robocup-spl-2024-champions-cup-2",
+      "disciplineId": "champions-cup",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "HTWK Robots",
+      "autonomy": "autonomous",
+      "notes": "Organization: Leipzig University of Applied Sciences, Germany.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots).",
+      "displayMark": "Lost the final 0-10"
+    },
+    {
+      "id": "robocup-spl-2024-champions-cup-3",
+      "disciplineId": "champions-cup",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "RoboEireann",
+      "autonomy": "autonomous",
+      "notes": "Organization: Maynooth University, Ireland.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots).",
+      "displayMark": "Won 3rd-place match 3-0 vs HULKs"
+    },
+    {
+      "id": "robocup-spl-2024-champions-cup-4",
+      "disciplineId": "champions-cup",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "HULKs",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2024-champions-cup-5",
+      "disciplineId": "champions-cup",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "SPQR Team",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2024-champions-cup-6",
+      "disciplineId": "champions-cup",
+      "rank": 6,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "Nao Devils",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2024-champions-cup-7",
+      "disciplineId": "champions-cup",
+      "rank": 7,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "Bembelbots",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2024-champions-cup-8",
+      "disciplineId": "champions-cup",
+      "rank": 8,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "rUNSWift",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2024-champions-cup-9",
+      "disciplineId": "champions-cup",
+      "rank": 9,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "Berlin United",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2024-champions-cup-10",
+      "disciplineId": "champions-cup",
+      "rank": 10,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "NomadZ",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2024-challenge-shield-1",
+      "disciplineId": "challenge-shield",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "WisTex United",
+      "autonomy": "autonomous",
+      "notes": "Organization: University of Wisconsin-Madison and The University of Texas at Austin, USA.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots).",
+      "displayMark": "Won the shield final 8-0 vs R-ZWEI KICKERS"
+    },
+    {
+      "id": "robocup-spl-2024-challenge-shield-2",
+      "disciplineId": "challenge-shield",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "R-ZWEI KICKERS",
+      "autonomy": "autonomous",
+      "notes": "Organization: University of Applied Sciences Kaiserslautern, Germany.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2024-challenge-shield-3",
+      "disciplineId": "challenge-shield",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "RedBackBots",
+      "autonomy": "autonomous",
+      "notes": "Organization: RMIT University, Melbourne, Australia.\nStandard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2024-challenge-shield-4",
+      "disciplineId": "challenge-shield",
+      "rank": 4,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "Naova",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    },
+    {
+      "id": "robocup-spl-2024-challenge-shield-5",
+      "disciplineId": "challenge-shield",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "NAO",
+      "sources": [
+        {
+          "label": "Official SPL 2024 results",
+          "url": "https://spl.robocup.org/results-2024/"
+        },
+        {
+          "label": "RoboCup SPL home page (standard platform: NAO by Aldebaran)",
+          "url": "https://spl.robocup.org/"
+        }
+      ],
+      "oemName": "Aldebaran",
+      "oemKey": "aldebaran",
+      "unlistedRobot": true,
+      "teamName": "Dutch Nao Team",
+      "autonomy": "autonomous",
+      "notes": "Standard platform: NAO by Aldebaran (all SPL teams use identical robots)."
+    }
+  ],
+  "notes": "Autonomous 5-a-side style soccer on identical NAO humanoids. In 2026 the SPL merged with the Humanoid League into the Humanoid Soccer League (already in robocup-hsl-2026).\nTechnical challenge results exist on the official page as a cross table and are not copied."
+}

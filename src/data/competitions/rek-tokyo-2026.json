@@ -1,0 +1,76 @@
+{
+  "id": "rek-tokyo-2026",
+  "name": "REK TOKYO 2026",
+  "seriesId": "rek",
+  "seriesName": "REK (Robot Entertainment Kombat)",
+  "edition": "REK Tokyo",
+  "year": 2026,
+  "startDate": "2026-07-25",
+  "endDate": "2026-07-25",
+  "timezone": "Asia/Tokyo",
+  "location": {
+    "city": "Tokyo",
+    "country": "JP",
+    "venue": "Belle Salle Akihabara B1F"
+  },
+  "organizers": [
+    "REK (Robot Entertainment Kombat), San Francisco",
+    "Robostadion (ロボスタディオン), local organiser"
+  ],
+  "url": "https://robostadion.com/rek-tokyo/report.html",
+  "sources": [
+    {
+      "label": "REK, official fights archive (winner per event)",
+      "url": "https://rek.com/fights"
+    },
+    {
+      "label": "Robostadion (local organiser), REK TOKYO 2026 report",
+      "url": "https://robostadion.com/rek-tokyo/report.html"
+    },
+    {
+      "label": "Emplif (winner's company), 25 Jul 2026",
+      "url": "https://emplif.ai/news/rek-tokyo-2026-winner"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "tournament",
+      "name": "Tournament (3 bouts + exhibition, piloted Unitree G1)",
+      "category": "combat"
+    }
+  ],
+  "results": [
+    {
+      "id": "rek-tokyo-2026-tournament-1",
+      "disciplineId": "tournament",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "REK, official fights archive (winner per event)",
+          "url": "https://rek.com/fights"
+        },
+        {
+          "label": "Robostadion (local organiser), REK TOKYO 2026 report",
+          "url": "https://robostadion.com/rek-tokyo/report.html"
+        },
+        {
+          "label": "Emplif (winner's company), 25 Jul 2026",
+          "url": "https://emplif.ai/news/rek-tokyo-2026-winner"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "Hiroyuki Osone / 大曽根宏幸 (pilot)",
+      "autonomy": "remote",
+      "notes": "Robostadion: three bouts plus a surprise exhibition; Unitree G1s piloted by humans with VR or gamepad in an octagon cage. Osone won the final in sudden death and qualified for REK 2.",
+      "displayMark": "Champion, won the final in sudden-death extra time"
+    }
+  ],
+  "notes": "REK is a San Francisco league founded in 2025 by Cix Liv. Human pilots drive the humanoids (VR headset or gamepad); the robots do not fight on their own. REK publishes one winner per event on rek.com/fights and no per-bout result sheet.\nFirst ticketed humanoid robot fight show in Japan (Robostadion); 251 check-ins, 295 tickets.\nOpen gaps: finalist and other bout results not published."
+}

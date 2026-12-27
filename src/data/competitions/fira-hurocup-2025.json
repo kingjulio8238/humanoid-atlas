@@ -1,0 +1,364 @@
+{
+  "id": "fira-hurocup-2025",
+  "name": "FIRA RoboWorld Cup & Summit 2025: HuroCup",
+  "seriesId": "fira-hurocup",
+  "seriesName": "FIRA HuroCup",
+  "edition": "2025 (30th FIRA)",
+  "year": 2025,
+  "startDate": "2025-08-11",
+  "endDate": "2025-08-15",
+  "timezone": "Asia/Seoul",
+  "location": {
+    "city": "Daegu",
+    "country": "KR",
+    "venue": "EXCO"
+  },
+  "organizers": [
+    "FIRA (Federation of International Robot-soccer Association)",
+    "Daegu Metropolitan City"
+  ],
+  "sources": [
+    {
+      "label": "Sports Donga, 17 Aug 2025",
+      "url": "https://sports.donga.com/region/article/all/20250817/132197255/1"
+    },
+    {
+      "label": "Tamkang Times (TKU)",
+      "url": "https://tkutimes.tku.edu.tw/edtl.aspx?no=59608"
+    },
+    {
+      "label": "ITS News, 18 Aug 2025",
+      "url": "https://www.its.ac.id/news/en/its-robotics-team-wins-16-awards-at-international-competition/"
+    },
+    {
+      "label": "Laurentian University, 1 Oct 2025",
+      "url": "https://laurentian.ca/about/news/students-excel-robotics-competition-south-korea"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "adult-allround",
+      "name": "HuroCup Adult Size All-Round",
+      "category": "other"
+    },
+    {
+      "id": "adult-mobility",
+      "name": "HuroCup Adult Size Mobility",
+      "category": "track"
+    },
+    {
+      "id": "adult-manipulation",
+      "name": "HuroCup Adult Size Manipulation",
+      "category": "field"
+    },
+    {
+      "id": "adult-hybrid",
+      "name": "HuroCup Adult Size Hybrid",
+      "category": "other"
+    },
+    {
+      "id": "kid-allround",
+      "name": "HuroCup Kid Size All-Round",
+      "category": "other"
+    },
+    {
+      "id": "kid-mobility",
+      "name": "HuroCup Kid Size Mobility",
+      "category": "track"
+    },
+    {
+      "id": "kid-manipulation",
+      "name": "HuroCup Kid Size Manipulation",
+      "category": "field"
+    },
+    {
+      "id": "kid-hybrid",
+      "name": "HuroCup Kid Size Hybrid",
+      "category": "other"
+    },
+    {
+      "id": "junior-allround",
+      "name": "HuroCup Junior League All-Round",
+      "category": "other"
+    }
+  ],
+  "results": [
+    {
+      "id": "fira-hurocup-2025-adult-allround-1",
+      "disciplineId": "adult-allround",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "ICHIRO-Adult",
+      "sources": [
+        {
+          "label": "ITS News, 18 Aug 2025",
+          "url": "https://www.its.ac.id/news/en/its-robotics-team-wins-16-awards-at-international-competition/"
+        },
+        {
+          "label": "Sports Donga, 17 Aug 2025",
+          "url": "https://sports.donga.com/region/article/all/20250817/132197255/1"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ICHIRO-Adult",
+      "autonomy": "autonomous",
+      "notes": "Organization: Institut Teknologi Sepuluh Nopember (ITS), Indonesia."
+    },
+    {
+      "id": "fira-hurocup-2025-adult-allround-3",
+      "disciplineId": "adult-allround",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "SnoBots",
+      "sources": [
+        {
+          "label": "Laurentian University, 1 Oct 2025",
+          "url": "https://laurentian.ca/about/news/students-excel-robotics-competition-south-korea"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "SnoBots",
+      "autonomy": "autonomous",
+      "notes": "Organization: Laurentian University, Canada. 2nd place not found."
+    },
+    {
+      "id": "fira-hurocup-2025-adult-mobility-1",
+      "disciplineId": "adult-mobility",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "ICHIRO-Adult",
+      "sources": [
+        {
+          "label": "ITS News, 18 Aug 2025",
+          "url": "https://www.its.ac.id/news/en/its-robotics-team-wins-16-awards-at-international-competition/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ICHIRO-Adult",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2025-adult-mobility-3",
+      "disciplineId": "adult-mobility",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "SnoBots",
+      "sources": [
+        {
+          "label": "Laurentian University, 1 Oct 2025",
+          "url": "https://laurentian.ca/about/news/students-excel-robotics-competition-south-korea"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "SnoBots",
+      "autonomy": "autonomous",
+      "notes": "Mobility = sprint, marathon, obstacle run (Laurentian)."
+    },
+    {
+      "id": "fira-hurocup-2025-adult-manipulation-1",
+      "disciplineId": "adult-manipulation",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "ICHIRO-Adult",
+      "sources": [
+        {
+          "label": "ITS News, 18 Aug 2025",
+          "url": "https://www.its.ac.id/news/en/its-robotics-team-wins-16-awards-at-international-competition/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ICHIRO-Adult",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2025-adult-manipulation-3",
+      "disciplineId": "adult-manipulation",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "SnoBots",
+      "sources": [
+        {
+          "label": "Laurentian University, 1 Oct 2025",
+          "url": "https://laurentian.ca/about/news/students-excel-robotics-competition-south-korea"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "SnoBots",
+      "autonomy": "autonomous",
+      "notes": "Manipulation = archery and basketball (Laurentian)."
+    },
+    {
+      "id": "fira-hurocup-2025-adult-hybrid-1",
+      "disciplineId": "adult-hybrid",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "ICHIRO-Adult",
+      "sources": [
+        {
+          "label": "ITS News, 18 Aug 2025",
+          "url": "https://www.its.ac.id/news/en/its-robotics-team-wins-16-awards-at-international-competition/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ICHIRO-Adult",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2025-kid-allround-1",
+      "disciplineId": "kid-allround",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU 11th-generation kid-size humanoid",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU)",
+          "url": "https://tkutimes.tku.edu.tw/edtl.aspx?no=59608"
+        },
+        {
+          "label": "Sports Donga, 17 Aug 2025",
+          "url": "https://sports.donga.com/region/article/all/20250817/132197255/1"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Team TKU",
+      "autonomy": "autonomous",
+      "notes": "Organization: Tamkang University, Taiwan. 14th All-Round title; robot designed in-house (23 DoF). 24 teams in the division."
+    },
+    {
+      "id": "fira-hurocup-2025-kid-allround-2",
+      "disciplineId": "kid-allround",
+      "rank": 2,
+      "medal": "silver",
+      "status": "finished",
+      "robotName": "ICHIRO (ITS) kid-size",
+      "sources": [
+        {
+          "label": "ITS News, 18 Aug 2025",
+          "url": "https://www.its.ac.id/news/en/its-robotics-team-wins-16-awards-at-international-competition/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ICHIRO (ITS), one of two kid-size teams",
+      "autonomy": "autonomous",
+      "notes": "ITS reports its two kid-size teams took 2nd and 3rd All-Round without saying which team took which."
+    },
+    {
+      "id": "fira-hurocup-2025-kid-allround-3",
+      "disciplineId": "kid-allround",
+      "rank": 3,
+      "medal": "bronze",
+      "status": "finished",
+      "robotName": "ICHIRO (ITS) kid-size",
+      "sources": [
+        {
+          "label": "ITS News, 18 Aug 2025",
+          "url": "https://www.its.ac.id/news/en/its-robotics-team-wins-16-awards-at-international-competition/"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "ICHIRO (ITS), the other kid-size team",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2025-kid-allround-5",
+      "disciplineId": "kid-allround",
+      "rank": 5,
+      "medal": null,
+      "status": "finished",
+      "robotName": "SnoBots kid-size",
+      "sources": [
+        {
+          "label": "Laurentian University, 1 Oct 2025",
+          "url": "https://laurentian.ca/about/news/students-excel-robotics-competition-south-korea"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "SnoBots",
+      "autonomy": "autonomous",
+      "notes": "Organization: Laurentian University, Canada."
+    },
+    {
+      "id": "fira-hurocup-2025-kid-mobility-1",
+      "disciplineId": "kid-mobility",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU 11th-generation kid-size humanoid",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU)",
+          "url": "https://tkutimes.tku.edu.tw/edtl.aspx?no=59608"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Team TKU",
+      "autonomy": "autonomous",
+      "displayMark": "Marathon record: 367 m in one hour"
+    },
+    {
+      "id": "fira-hurocup-2025-kid-manipulation-1",
+      "disciplineId": "kid-manipulation",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU 11th-generation kid-size humanoid",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU)",
+          "url": "https://tkutimes.tku.edu.tw/edtl.aspx?no=59608"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Team TKU",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2025-kid-hybrid-1",
+      "disciplineId": "kid-hybrid",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "TKU 11th-generation kid-size humanoid",
+      "sources": [
+        {
+          "label": "Tamkang Times (TKU)",
+          "url": "https://tkutimes.tku.edu.tw/edtl.aspx?no=59608"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Team TKU",
+      "autonomy": "autonomous"
+    },
+    {
+      "id": "fira-hurocup-2025-junior-allround-1",
+      "disciplineId": "junior-allround",
+      "rank": 1,
+      "medal": "gold",
+      "status": "finished",
+      "robotName": "Roboparks-LU",
+      "sources": [
+        {
+          "label": "Laurentian University, 1 Oct 2025",
+          "url": "https://laurentian.ca/about/news/students-excel-robotics-competition-south-korea"
+        },
+        {
+          "label": "Sports Donga, 17 Aug 2025",
+          "url": "https://sports.donga.com/region/article/all/20250817/132197255/1"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Roboparks-LU",
+      "autonomy": "autonomous",
+      "notes": "High-school team trained at Laurentian University's LIMRL, Canada."
+    }
+  ],
+  "notes": "HuroCup is FIRA's autonomous humanoid robot decathlon. Since 2025 its 10 events are grouped into Mobility, Manipulation and Hybrid; the All-Round ranking uses the total score (TKU).\n17 countries, 928 participants overall (Sports Donga). Next host announced at closing: Markham, Canada.\nOpen gaps: official FIRA result lists not found; teams build their own robots, so no OEM ids."
+}

@@ -1,0 +1,102 @@
+{
+  "id": "kitakyushu-physical-ai-hackathon-2026",
+  "name": "北九州フィジカルAIハッカソン2026 (Kitakyushu Physical AI Hackathon 2026)",
+  "seriesId": "kitakyushu-physical-ai-hackathon",
+  "seriesName": "Kitakyushu Physical AI Hackathon",
+  "edition": "2026",
+  "year": 2026,
+  "startDate": "2026-11-28",
+  "endDate": "2026-11-29",
+  "timezone": "Asia/Tokyo",
+  "location": {
+    "city": "Kitakyushu",
+    "country": "JP",
+    "venue": "Kyushu Institute of Technology, Tobata Campus, GYMLABO"
+  },
+  "organizers": [
+    "City of Kitakyushu",
+    "Kitakyushu Foundation for the Advancement of Industry, Science and Technology",
+    "Kyushu Institute of Technology",
+    "RobotMateHub (operations)"
+  ],
+  "sources": [
+    {
+      "label": "RobotMateHub press release (PR TIMES), 7 Dec 2026",
+      "url": "https://prtimes.jp/main/html/rd/p/000000029.000170120.html"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "hackathon",
+      "name": "Hackathon (6 teams, real Unitree G1 demos, 5 judges)",
+      "category": "scenario",
+      "scoringNotes": "Five judges scored technical implementation, originality, social implementation and presentation; ranking by total."
+    }
+  ],
+  "results": [
+    {
+      "id": "kitakyushu-physical-ai-hackathon-2026-hackathon-1",
+      "disciplineId": "hackathon",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "RobotMateHub press release (PR TIMES), 7 Dec 2026",
+          "url": "https://prtimes.jp/main/html/rd/p/000000029.000170120.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "モンキー・D・パッション",
+      "displayMark": "Assembly changeover assistant"
+    },
+    {
+      "id": "kitakyushu-physical-ai-hackathon-2026-hackathon-2",
+      "disciplineId": "hackathon",
+      "rank": 2,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "RobotMateHub press release (PR TIMES), 7 Dec 2026",
+          "url": "https://prtimes.jp/main/html/rd/p/000000029.000170120.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "にそくのわらじ",
+      "displayMark": "Sewage-plant gauge inspection"
+    },
+    {
+      "id": "kitakyushu-physical-ai-hackathon-2026-hackathon-3",
+      "disciplineId": "hackathon",
+      "rank": 3,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Unitree G1",
+      "sources": [
+        {
+          "label": "RobotMateHub press release (PR TIMES), 7 Dec 2026",
+          "url": "https://prtimes.jp/main/html/rd/p/000000029.000170120.html"
+        }
+      ],
+      "robotId": "unitree",
+      "oemId": "unitree",
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": false,
+      "teamName": "Mimicry",
+      "displayMark": "Crane signalling partner (also won the Ryosan Ryoyo TechLab prize)"
+    }
+  ],
+  "notes": "35 participants in 6 teams; 3 Unitree G1s."
+}

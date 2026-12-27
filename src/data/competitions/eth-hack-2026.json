@@ -1,0 +1,60 @@
+{
+  "id": "eth-hack-2026",
+  "name": "ETH Robotics Club HACK2026",
+  "seriesId": "eth-robotics-club-hack",
+  "seriesName": "ETH Robotics Club HACK",
+  "edition": "2026",
+  "year": 2026,
+  "startDate": "2026-03-22",
+  "endDate": "2026-03-22",
+  "timezone": "Europe/Zurich",
+  "location": {
+    "city": "Zurich",
+    "country": "CH"
+  },
+  "organizers": [
+    "ETH Robotics Club"
+  ],
+  "sources": [
+    {
+      "label": "ETH Robotics Club on LinkedIn (HACK2026 boxing finale)",
+      "url": "https://www.linkedin.com/posts/eth-robotics-club_hack2026-europes-first-humanoid-robot-activity-7441879273474326529-0YLM"
+    },
+    {
+      "label": "Winning team post on LinkedIn ('We won HACK2026')",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442552240806068224"
+    },
+    {
+      "label": "Sifted, 25 Mar 2026",
+      "url": "https://sifted.eu/articles/europes-first-robot-boxing-match"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "hackathon",
+      "name": "48-hour humanoid robotics hackathon",
+      "category": "scenario"
+    }
+  ],
+  "results": [
+    {
+      "id": "eth-hack-2026-hackathon-1",
+      "disciplineId": "hackathon",
+      "rank": 1,
+      "medal": null,
+      "status": "finished",
+      "robotName": "Humanoid robot (model not named)",
+      "sources": [
+        {
+          "label": "Winning team post on LinkedIn ('We won HACK2026')",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442552240806068224"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "Team of Cezar Solovastru",
+      "notes": "The winning team's post names the team members.",
+      "displayMark": "Overall winner: autonomous outdoor delivery humanoid ('delivers your pizza')"
+    }
+  ],
+  "notes": "Billed by the club as 'Europe's first humanoid robot boxing tournament' at the end of HACK2026, with Unitree G1s lent by ZHAW and Virtuals Protocol. No boxing winner published, so no row for that discipline.\nDate: only the closing Sunday is pinned (Sifted, 25 Mar 2026: 'last Sunday', i.e. 22 Mar 2026); the 48-hour hackathon started about two days earlier."
+}

@@ -1,0 +1,105 @@
+{
+  "id": "rek-human-vs-robot-2026",
+  "name": "REK Human vs Robot",
+  "seriesId": "rek",
+  "seriesName": "REK (Robot Entertainment Kombat)",
+  "edition": "Human vs Robot",
+  "year": 2026,
+  "startDate": "2026-09-18",
+  "endDate": "2026-09-18",
+  "timezone": "America/Los_Angeles",
+  "location": {
+    "city": "San Francisco",
+    "country": "US",
+    "venue": "REK Arena, 1415 Van Ness Avenue"
+  },
+  "organizers": [
+    "REK (Robot Entertainment Kombat), San Francisco"
+  ],
+  "url": "https://rek.com/fights",
+  "sources": [
+    {
+      "label": "Los Angeles Times, 13 Oct 2026",
+      "url": "https://www.latimes.com/sports/story/2026-10-13/human-vs-robot-cage-match-frankie-lapenna-rek-humanoids"
+    },
+    {
+      "label": "REK, official fights archive (winner per event)",
+      "url": "https://rek.com/fights"
+    }
+  ],
+  "disciplines": [
+    {
+      "id": "human-vs-robot",
+      "name": "Human (Frankie LaPenna) vs three piloted humanoids",
+      "category": "combat"
+    }
+  ],
+  "results": [
+    {
+      "id": "rek-human-vs-robot-2026-human-vs-robot-1",
+      "disciplineId": "human-vs-robot",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "'Child robot' (small humanoid)",
+      "sources": [
+        {
+          "label": "Los Angeles Times, 13 Oct 2026",
+          "url": "https://www.latimes.com/sports/story/2026-10-13/human-vs-robot-cage-match-frankie-lapenna-rek-humanoids"
+        }
+      ],
+      "oemName": "Unitree Robotics",
+      "oemKey": "unitree",
+      "unlistedRobot": true,
+      "teamName": "REK (robot operated remotely)",
+      "autonomy": "remote",
+      "notes": "LA Times: LaPenna 'dominated his first opponent, referred to at the fight as the child robot'. Other reports name it a Unitree G1.",
+      "displayMark": "Lost to Frankie LaPenna (bout 1)"
+    },
+    {
+      "id": "rek-human-vs-robot-2026-human-vs-robot-2",
+      "disciplineId": "human-vs-robot",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "'Terminator'-inspired humanoid (about 6 ft, 200 lb)",
+      "sources": [
+        {
+          "label": "Los Angeles Times, 13 Oct 2026",
+          "url": "https://www.latimes.com/sports/story/2026-10-13/human-vs-robot-cage-match-frankie-lapenna-rek-humanoids"
+        },
+        {
+          "label": "Interesting Engineering, 23 Nov 2026 (citing Chosun Ilbo)",
+          "url": "https://interestingengineering.com/ai-robotics/humanoid-robots-face-off"
+        }
+      ],
+      "oemName": "EngineAI",
+      "oemKey": "engineai",
+      "unlistedRobot": true,
+      "teamName": "REK (robot operated remotely)",
+      "autonomy": "remote",
+      "notes": "LA Times: the robot knocked LaPenna across the mat, then fell, lost its head, and LaPenna stood over it. Interesting Engineering says an EngineAI T800 fought at this event.",
+      "displayMark": "Lost to Frankie LaPenna (bout 2)"
+    },
+    {
+      "id": "rek-human-vs-robot-2026-human-vs-robot-3",
+      "disciplineId": "human-vs-robot",
+      "rank": null,
+      "medal": null,
+      "status": "finished",
+      "robotName": "'Predator'-like humanoid",
+      "sources": [
+        {
+          "label": "Los Angeles Times, 13 Oct 2026",
+          "url": "https://www.latimes.com/sports/story/2026-10-13/human-vs-robot-cage-match-frankie-lapenna-rek-humanoids"
+        }
+      ],
+      "unlistedRobot": true,
+      "teamName": "REK (robot operated remotely)",
+      "autonomy": "remote",
+      "notes": "LA Times: LaPenna became fatigued and called for the match to be ended. Model disputed (EngineAI T800 per English reports, a Unitree H2-like robot per a Chinese relay of Chosun Ilbo).",
+      "displayMark": "Beat Frankie LaPenna (bout 3, he asked to stop)"
+    }
+  ],
+  "notes": "REK is a San Francisco league founded in 2025 by Cix Liv. Human pilots drive the humanoids (VR headset or gamepad); the robots do not fight on their own. REK publishes one winner per event on rek.com/fights and no per-bout result sheet.\nLA Times: the human beat two of three robots. REK named no official per-bout winner.\nOn 23 Sep 2026 the California State Athletic Commission sent REK a cease-and-desist over human-vs-robot bouts; robot-vs-robot fights continue.\nRows are from the robots' side; rank is left empty because this is not a ranked contest."
+}
